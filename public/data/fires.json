@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21 03:05 UTC",
+  "updated_utc": "2026-12-21 03:14 UTC",
   "feeds_checked": 5,
   "incidents": [
     {
@@ -364,6 +364,17 @@
       "status_hint": "Reported",
       "title": "Alerte pluie en Algérie : les régions concernées",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEs1M0t0R0tXVktaMXRNVWhIUGpQcXJqZkh1TGtGTXNuMVV5YkZ1WDFrVVBOMHlrOXhJV3VhT25RRDlMblVKZ0ZDZS01UTBwLURHdHZDYlhhTUoxcE5WZzY5R2RyZzJoN2sxb3RWMFJ1VmlNbHA2ci1oUktmdm1Ubg?oc=5"
+    },
+    {
+      "item_id": "1ade55776795773d",
+      "published_utc": "2026-11-26 12:31 UTC",
+      "lang": "ar",
+      "source_name": "El Khabar",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "مصر: إلقاء القبض على المتسبب في حادث الوراق - العالم : الخبر",
+      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOTDNpV3dhblFyZC1QR0dEaEN2Nzdtdk1GVzRUVnhkY0Utd3hlQ3ltTTQyM002T2JVMHNvSkkzekM5N1VtVnpweGRsQldHdjVPaVdXNmFXVVVYbFpFTnBra3gwMlJqb2ZYOHFjNlR0NV9LemFnMWplVWxfUmE3Q2VvR0hTNkM0VENyd2p6RGxZSHRWbmZiUF9WMlYyZmZUOE5lM2ZvNVZEQm50S2xybHp2SkFYd25nRTE4LUNnZlBpYWxPWk93SzJkYklaNGtNNDV2ZF9ySVdFYTF3M0o3eEIwNkNfNVFjVEVUVFYyMlZJNGFGckJqTGhhZWlSNDhOVTF4aGZhTkxqal8xVWZHUHdNb2dQeWZvQnN3endPS2hIZXlySm1WTFFwR2VhUWJKWE5PRUFKQTAxeXZQc3ZPOG14NGNaaDlLekJuMWtWel9ZdUNtbzc1bkIxR2FlV1VGX0NmU21YdEVvSkRPazd1X2dKcA?oc=5"
     },
     {
       "item_id": "c5d2d466368e61a8",
@@ -1090,17 +1101,6 @@
       "status_hint": "Reported",
       "title": "L’Algérie bannit des banques du commerce extérieur",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTFfRmx6clZLdTNYRExRMkc1WHhoZVV5dUNCbzNOMW1XeVhhaXdydXBfeEl4WHl5RlJ2UWpTS2d6ZTltVmw1SWlTcE44TlJHR0tkWTI2U2plS05aX3VFbVBoSVVOTnJYLTk4eWhrbHVRb1lWSjkyWEo3bU1kLTBpWGk5M3c?oc=5"
-    },
-    {
-      "item_id": "adf1e32e137b6cb6",
-      "published_utc": "2026-04-07 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Plus de 12,6 millions de litres d'huile d'olive produits cette saison | Algérie Presse Service",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLTQ0NzlfU2ZIZGJqZVJna2ZLUUtkTDVRZmFSZnEteE8xVnRJZXRoZjNPQnNTRk1IQ2phemRQajdRQjVrcDBSSkljcUFieXNQSGZjM1hXZjM2czFzaElEMURTeThiUlJXSXd0WnV3U2lEdUswSHJDUldycjhXREVyUXIzdWF5Z3JzdFpRa2NsQmpUWmUyQ01zYlhaX0R0MW5OMDZxelJMSVAtOFdBMjNKc1d0UEZPTHVLcmIzMDVQYXhpT3lQRHc4ZWJR?oc=5"
     }
   ]
 }
