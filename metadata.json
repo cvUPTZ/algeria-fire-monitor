@@ -1,0 +1,6 @@
+{
+  "name": "BK FIRE — Algeria Fire Monitor",
+  "description": "Corporate fire-safety intelligence dashboard monitoring live fire incidents and Civil Protection (DGPC) bulletins across Algeria in Arabic, French, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
