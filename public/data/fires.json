@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21 03:22 UTC",
+  "updated_utc": "2026-12-21 03:29 UTC",
   "feeds_checked": 5,
   "incidents": [
     {
@@ -34,6 +34,17 @@
       "status_hint": "Reported",
       "title": "تعليمات من الرئيس تبون لإجلاء مناصري المولودية",
       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYlNZNWw0MktjV1FSRlNIV2xzUEZVYmJoNWpBTDYwYUlHRWdJcE5idDZtLWdsdWluV2pGVl9NZ1NWdWdaZHlXTzhfZlJjTElxUFRUX1lFVEh5aHotNTNFMWNTTkZiX2d6c1BfcXBlVkNxbVJDbGo4TTlic21Wend5WHBMR3NPWmkyZTdpQnlsWE84TklzWWRuMHQxOFBVeGFmT0NBZ0dQWVJNc3BCSEZMTmQtTjhIWVFEWUY4UzVJQjB4R1g4RlZpQ2pmLVRrRXJQVlFwZ05GX3plblZ2eWIyaXU0OTNPRVB1VEpMSVMzTHlVSS04bWU4WnBQVEo5cG5fOTI4SG42M1ZyTEpRWlh1d3hWd19hb3oxdXhKRkpEZXZ0aUJDNElZd1lKRkNVNjRpSGFUNUxRcGpvTmdBUzJBeXJiZWRubEU1UVhSenJNUDZDVDA?oc=5"
+    },
+    {
+      "item_id": "0d5f69ef2572b8bb",
+      "published_utc": "2026-12-20 20:22 UTC",
+      "lang": "ar",
+      "source_name": "خبر برس",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "تواصل عملية اخماد الحرائق عبر عدة ولايات",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNYm8tTWZpV29ybVBPSFBOUmNvdEJrd2pDUllHY1R5OEh1cWNiVGQxb0hpOXZ2OHpQRlcwbVE3MktwQ3d3QlRyU3FLcmZWM0J5cldPMExWVTZnbWNVY2tIclE3NnVIdkxCbkN3Nmk0enR0TkZtSllrU09KZnhJbnJpa1pMcXlNMUJIZE5tSmpNRnJtc2xQcVhIcmh3YUhGcEVuQ2NYOHBXYTQ4bUp5a0tPWHJId1AtTXVVWW5ZdFVDMDdRdVF0VWdBcm1nLXU1TDZReVZYUlRndTZodzhwVUpuQkh1R0cyQzlTV3czMTF2LVVHUGFjX3Vad3RZdDNDYmswRm9LRWJJdTR1TGFNaU8zT3VveGYwWXVMV1dnVURvRFg3UWhrWWxDeFd0elJzV2NCcERWRVYtVGswRUVTcm5WQkZ4M2JweGVObkszUjBR?oc=5"
     },
     {
       "item_id": "004be667c635b604",
@@ -78,6 +89,28 @@
       "status_hint": "Extinguished / Contained",
       "title": "الجزائر تعلن السيطرة على جميع الحرائق",
       "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxNbFR3MDZVTFBmc1YzSEtGdFhxRk5ORE9zNXFtZDFBS1hJWXNRWXdhOTJ4WDVMZXNsR0V3VDRjMTBSRkQzWHJPMDFNUVNoRTJVYkdubHZESDk2UzZ4VHFUTl9ZUDBBQ0FwTHNnZDhGaElfU2taSUVkU0FqX2UyUEU4bkt4aHFtd056WHhpNDB1ZlJfalJEYlV6Zi03ZFV5Y1lYRWt1RkpHTERaRWdSWlFXX21mRFlzc3hVYTdDN3NsdmNFWmI3OHhvQ1BEMkhCVDRVMHFwRmFULVZlZTA5U1lmVDUtdXdJaGpTMWlGSmdoZmh2RVJ0RWJ0RzgyZHYxZG9FcFJnUVpPVDc0SjFEQVhCZFE3NGNqcm9ZbVdrTE1OdlJkMWpFWnh1UFdwUm5Wdi1TajFqLTZqZVp2dk1GQ3FZVzBrVWpPU1Zvb3lHcng3eVlMR0l6djk5enVpSjVkNzQ3NzhDSVVfdGltcHMwdU5PU1YtQlprZkJhdEUtY3BFR2h4NEcwZjlBenNwLTVhTVprMmNjMnZQcDFqQ21uR04tS09HTGlSMjBrdy1CUmlOdklnSEsxbmVRWGlBRTlvZE8wZ0staDBKOThfQUpEN01CTzR6eHItbFpWMHg1RDNjSF83R0xXYmMwUWt2Ynlud1FUMnhKanRXSW5nY1BweTY1SFhjQzE?oc=5"
+    },
+    {
+      "item_id": "a0b812b2cb3538f4",
+      "published_utc": "2026-12-20 15:13 UTC",
+      "lang": "ar",
+      "source_name": "الساحل الغربي",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Extinguished / Contained",
+      "title": "إخماد حريقين في تعز ومأرب وضبط متهم بقتل قاض في سيؤون",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sekhJMVN2X1R5clZKT2hLUkF2RUFvQ2JQZHhVaW5nYk15b09GVzVfYjZWRmFiSFlXVjVYbkhDUXVWSTV6VXdMWXktbXctb00?oc=5"
+    },
+    {
+      "item_id": "5c869d0a1bd7484b",
+      "published_utc": "2026-12-20 14:33 UTC",
+      "lang": "ar",
+      "source_name": "خبر برس",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Extinguished / Contained",
+      "title": "إخماد 11 حريقًا وتواصل 7 أخرى عبر الوطن",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOVVY5SzNsNGxkQ1lYQ1ZXRXN5YmVLRTI4TFN4Um1YVjRWX29hcXE4TjJ3VTJiWG5USzhYWkU4YnYwZmJDUGcxTUd6OEJXV09TbEtJUVlmR2VpamJwcU1MYlpGWHR3eUg1VUhKdFpHSlpfTHk0WW56N3lmUE9hdjQ1Y3g0WmQxQ0EtRjhrUWd5RDU5RlVIeXppTk5XV2lWUkp1VjluZS1fWUZLckxhV3daODRiTGsyMHczSDZ4dWp1NG10V29HV1N3TXFSWHJIdVpFZXJsWmNuM2NISjJUejdtOUY2bDRTenBwMXFDdjdhY2wtWWdxRnkzT21SeDRqa1ktbkxGbzFyNnR4Qlo2VGpMNWg0Q3VscHZLUElIeERERE81RmZqOVZJTGs5dm13dm1xUEJ2ZQ?oc=5"
     },
     {
       "item_id": "41df7f395130eb51",
@@ -1068,39 +1101,6 @@
       "status_hint": "Reported",
       "title": "La ministre de la Culture et des Arts reçoit son homologue tunisienne",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWJQcE1Ba0JhVzlHYU1yME1tYlhhUF9NSTNGYjRMeVJfam9WS2RCSFFVbFNVU0d6bFpfZmlHXzVYLW1nNUZxdVlsRTFiTEpkYkkyQnNESEs4Y05LdnY1dWZpcHgtRmdScm9seEx5OHBFMmJaNkJvWFBEeVZQWGpTM21IZHdxcGlTbmVwNHFuVmRYR3dERzZyRmd3LWRHc3Qtc2JWQTEzcXdYRWJwcjNsZ1hSMA?oc=5"
-    },
-    {
-      "item_id": "8ce86d058e74ad86",
-      "published_utc": "2026-04-28 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Céréales : l’Algérie lance la moisson dans le Sahara avec des moyens colossaux",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmU4WmlDZlNZbFNsRzNBMUhiRllMd0dNRU9FcENjUEdiVWNaUHFzU191NUJ1ZmRRRWRrcm9mMzFMNnZQdDkxdERKWWg5UzhuMkdHUTRScHF1YTRaN194Q1pHM1ZiWnYwS0tlTHg0eHlmOUdsU2NNbzhLVGFDa0xXY25iRWtVRXUyVDk1WW1xaFZHcmNUTlNpekN3Q3FKcUg1ZDQxRkNsSQ?oc=5"
-    },
-    {
-      "item_id": "0af09b60fdf2506a",
-      "published_utc": "2026-04-14 10:37 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Réouverture de la plateforme numérique du 14 au 30 avril | Algérie Presse Service",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSXVzQUtfRjBDZ3djal9XRlhkLTlvclNjUHR5YjJaZXMxcUMwV05rSGNwbUVwV0N3TTgyQ0RXSGVYcDZKbXkzeXQzZ0YxVlFBbGpzcHQ2VFdIS3RabWpnZm9janBaUVFJSnA5ZVBlVkFINWFPOHpOUWxHVTluUFMxYTlONGdFV1JlR185Ulcxdm1lNkVOa2UtaUs4VjZKWE5hc0x4MjhITUJJVGN6TUoyeHE5ZGtpcGs?oc=5"
-    },
-    {
-      "item_id": "67a494337f4356bc",
-      "published_utc": "2026-04-14 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "L’Algérie bannit des banques du commerce extérieur",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTFfRmx6clZLdTNYRExRMkc1WHhoZVV5dUNCbzNOMW1XeVhhaXdydXBfeEl4WHl5RlJ2UWpTS2d6ZTltVmw1SWlTcE44TlJHR0tkWTI2U2plS05aX3VFbVBoSVVOTnJYLTk4eWhrbHVRb1lWSjkyWEo3bU1kLTBpWGk5M3c?oc=5"
     }
   ]
 }
