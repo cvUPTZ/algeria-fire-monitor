@@ -1,7 +1,73 @@
 {
-  "updated_utc": "2026-12-21 03:29 UTC",
+  "updated_utc": "2026-12-21 16:43 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "18a4ce5030d6cdd5",
+      "published_utc": "2026-12-21 16:06 UTC",
+      "lang": "ar",
+      "source_name": "El Khabar",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "ملف انفجار مرفأ بيروت يعود إلى الواجهة",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOdDdNOFFoOF95VEpNLVk1TWotZWhud0dhS3RpQzcxNk9NSVlBMlVyRlM5UHVLdDI1UlFMOUtJR0FLMHlwRXdNQm5fTklZNkozS1dQVlBSbV9MWjVTSWtzZ0RwcWpvYWVOeFo0UlJKUEhPX3BpY3VLOTdpa2JnSlRuVHA4Q2tqR011Q0tCN2s0THBKUlM3eXNLWU1lb0R6WDVzZnJOeHg2TW9nc3d4UVdlTEZ3T2pQZHlTWHNKSWdMSVRUazJyQXRiUl9sSUkxNGJHYkhhelg0cm9lUU1nc3I2b1g2MHlOdC1XWlB4c1oyUnpxaWZmbnJ0QTdycnlLWl9WUDhKd0EzOGNLSG53TkdvN1VBdk8wNkZZWGJmQmxoNFhLd3RvMnIwY2g5dEdWalZsV3l5d2NYVk0tUTdKZUNKN3lUN3pWTmR4NmstelBEVlVvZE5iSWFR?oc=5"
+    },
+    {
+      "item_id": "fcac19497d61b37a",
+      "published_utc": "2026-12-21 15:36 UTC",
+      "lang": "ar",
+      "source_name": "Ennahar Online",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "مجلة الشرطة.. ملفات أمنية وتسليط الضوء على استراتيجية مكافحة عصابات الأحياء",
+      "url": "https://www.ennaharonline.com/%d9%85%d8%ac%d9%84%d8%a9-%d8%a7%d9%84%d8%b4%d8%b1%d8%b7%d8%a9-%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%a3%d9%85%d9%86%d9%8a%d8%a9-%d9%88%d8%aa%d8%b3%d9%84%d9%8a%d8%b7-%d8%a7%d9%84%d8%b6%d9%88%d8%a1-%d8%b9/"
+    },
+    {
+      "item_id": "ff53cc2229aa2279",
+      "published_utc": "2026-12-21 14:31 UTC",
+      "lang": "ar",
+      "source_name": "alfilahia.net",
+      "wilaya": "Jijel",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "جيجل.. تواصل تعويض المتضررين من حرائق الغابات بتجهيزات ومستلزمات فلاحية",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQN3FxOTRmM044NWk1Nll1X1J1dkpsRzc2cGRwN2JIVGhmaWNSYmpSOVBDTlQxenExNDNfTHJ3cEdsRHY2VmhwZmtQNk1Xck9RM3NrVWg2c1l4ZFUxOUloNjRGWmRFMVVGa3czaWt5UUFENlBPcENoTU5ZMnd2SXdLYnM3MDNyWXJ2ZEFhNjVZa0JvQnBpVlpPX3FicHBPd1JWM3c2VXQxcl9US2NNOG9ZSEdLME9UTTZYMzZxdGxxb3RhdjFIMDRYd2ptZXBmaEhjWFZscC0yNGtvOTlZanhYX3NJdV9tallwYlkxXzRtdDN1Y09EZDZ1cTl3d29uUFdtTWQtMDlkZGFKSVNnSnVBSFBvZjlVaUlkTElVVUZyYTJfOFQ0UnNhc0cwS3M3cnBQaFRZQmtPS21BQ3dPZkZrRVlENA?oc=5"
+    },
+    {
+      "item_id": "e6284e4e80027949",
+      "published_utc": "2026-12-21 13:04 UTC",
+      "lang": "ar",
+      "source_name": "Hespress",
+      "wilaya": "Béjaïa, Bouira, Tizi Ouzou",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "من تيزي وزو إلى بجاية والبويرة .. حرائق متكررة تثير قلق حكومة القبائل",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQNmwxMHhLZEZ3NElreVU0RXVLRU9HVWRseTJfRVp2LVZhd05GZG5VM1hidXhhWWNjdkVLd1FvWURPTDBsWHhNZm93ZThCZW1UWGk0cUlTQU5qcmhBbTI4dFdUcngzVmNsaVRFQlY4dTNkTzd5STQ5OXoxMzhWZ0pFVlQ0RE1CajRGMzdkN2RwZDM1VnlOX0ljOFVlWjM1SWFmeUh2Nl9hN0d0c1RnZy0yejZPVXNqVWJuX09CTGtuRUFQOFRZb3VQalo1SFpiTE1sNHFCaVktemVVTi1uZHdEcFpzbUczM2hKc1Z6ZElqZWE4QjJQcGZ2UmVOSDlTSVRkaHVnM3lYdGMwSElsdEVONWZKeUtZNTJ2LXFMN3YwZlFFUFd6cFZCZUtpRHZtYU5HTWlxMEs2Qm9oVWt6V2d6RzFucHFTaGxOWFNTYm51ZWU?oc=5"
+    },
+    {
+      "item_id": "712b73966cd7bcd1",
+      "published_utc": "2026-12-21 11:29 UTC",
+      "lang": "fr",
+      "source_name": "TSA - Tout Sur l'Algérie",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "Assurances en Algérie : 149,5 milliards de dinars, la facture colossale des sinistres à payer",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVUFzZWZ2R3phQmp3V3JNVEthcTJwVnA2aDBmQWNIQnpJcDVGYkNuYWJ0cnR1eEtEWlRYQlVzTU9NUmZiM2JaMGljbEtBVWNFOE14Q1ZlcWxmdzJHOE5VVEdJRURJVVZOVkdpSTdZS0hhU3EtX1hYTjZ6TFhJWVdoUHhxUWpaVC1vbGxfc0tCNU1jT2ViTGpVR1B3bWE1eWJWaUJWMGtnYVlpTVQ0ZzJXanY0UFUtdzBzcHc?oc=5"
+    },
+    {
+      "item_id": "a93ebb320970b918",
+      "published_utc": "2026-12-21 06:37 UTC",
+      "lang": "ar",
+      "source_name": "خبر برس",
+      "wilaya": "Aïn Defla",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "عين الدفلى.. إصابة 20 شخصًا إثر حريق بعدادات كهربائية",
+      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxOTkM2dk1NRktoQjc3S3dSbXROY1hvYm02d2thcm1hdWRWT3RpYm0yZGZGRktWT3lBX2pYV3lyc3F2YjhGVHpKUXhhbjZfWXhDWlhuX0lOZmtYRnhaWnNWUWoxVmdzbHdaNXd6U0dBa1RUNHMxUks1eW5iYzNxRTNianFFcGpQME14b3VXU3d5T2lpQ3Q2TkR0ZDNNeGNWeWplejR3NF9KNG14ZXl6NEhESGN6bThrWXdnSVNvenUzS281YnBEd0hKVmRYamtaZTZsSFlDV1UyYXg2Q1FWNXNyVzJ2dUQtZWQxTEVicnkwYTF0RjkxRzFuSXh4a3YwNWc4M3Y4QUdWcWZSRi1RU1JVdVcxV0Y2UnZXQml1NmpqTWtFaXZjRENGZXh1X0RNTkZKallPdE5zSy0xZFdnYnV3OHZZN25WUEthem9SRE1WdTUwRktlY2tKb3E1b2oxY0lJcUFEMlVwQ2VhbXAzdGxjRlRtWXJfRG4xQ0U2aHEyY1V0MkR2QldEYnFReFd3NmwtekFsYw?oc=5"
+    },
     {
       "item_id": "6d3d314d39b52d19",
       "published_utc": "2026-12-21 02:30 UTC",
@@ -34,6 +100,17 @@
       "status_hint": "Reported",
       "title": "تعليمات من الرئيس تبون لإجلاء مناصري المولودية",
       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYlNZNWw0MktjV1FSRlNIV2xzUEZVYmJoNWpBTDYwYUlHRWdJcE5idDZtLWdsdWluV2pGVl9NZ1NWdWdaZHlXTzhfZlJjTElxUFRUX1lFVEh5aHotNTNFMWNTTkZiX2d6c1BfcXBlVkNxbVJDbGo4TTlic21Wend5WHBMR3NPWmkyZTdpQnlsWE84TklzWWRuMHQxOFBVeGFmT0NBZ0dQWVJNc3BCSEZMTmQtTjhIWVFEWUY4UzVJQjB4R1g4RlZpQ2pmLVRrRXJQVlFwZ05GX3plblZ2eWIyaXU0OTNPRVB1VEpMSVMzTHlVSS04bWU4WnBQVEo5cG5fOTI4SG42M1ZyTEpRWlh1d3hWd19hb3oxdXhKRkpEZXZ0aUJDNElZd1lKRkNVNjRpSGFUNUxRcGpvTmdBUzJBeXJiZWRubEU1UVhSenJNUDZDVDA?oc=5"
+    },
+    {
+      "item_id": "9e28f9a9f87cad61",
+      "published_utc": "2026-12-20 20:34 UTC",
+      "lang": "ar",
+      "source_name": "خبر برس",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "إيداع 4 أشخاص الحبس المؤقت بتهمة إضرام النار في الغابات",
+      "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNZDRkUVR0WmM3NTh4dlpnNDA4ZHdadm9SalRjNWpMV19iZWc5VmVfU3g1UkhjTWZWQUM4U2M1VWJXZk5WQ2RKYmxleWxVakF5bGw3MGdIQXVtUzk2ellFTE84cVhORkp3dFU0Ukx5Z3EzQU5sV0ZqQkNUSDItN2JsUDFjbU11WGV3a1FZYjcyOG5SeXdxc2hTclpfRVZwUzlYVHBoNUk5VHdfRHlraEVNQ1FJS1Y3NUE0YnVLSlhFTHhfbXdpTV9yQmkwQkpNaHZaek15MFJzcjFKOVl5LUtfUm1UOHR4N1VYYmtpTmczTXV2dFZwQlhmWTBCYW5FMndzX2lraVhiNXdLZ1dwd1Rva1Q1elc5QW9DNUNOSEg5N3hSeExYeUJTMzJRdDc0R2V2RTZlMGp5bjk0WWZqc05UVVFud2QtazJGNUZHaFdlU19sbTRacXNIcUFHWU9wejU4SGhidm43d1U1bnZ2VDg2TEZDYVRRTXh3UzFiVi1vWVEwVlZ0cW82ZjJ3Vy1IdTJaa1l5b1RvaDNqc2FucTc4UGxGVkZSLUx2WHdJM2xqTUI?oc=5"
     },
     {
       "item_id": "0d5f69ef2572b8bb",
@@ -443,6 +520,17 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRUo4SU55dzRTeHdudkszTjdlVFNCQjVZTEVqN3IxWWZfVFY4VHE2VU1NS2k4bDZWTndnV0JiSUNwYk5xcy1YQUpRUndJRm9SaWlvcFJ0OWF1TGs2ZGRsLVREV0JLcUNtNllfWThfMnFPd0RnNE9IM29KVzlGc1JnNF85UFlZV1d2YUtUUlpLcw?oc=5"
     },
     {
+      "item_id": "a353c5fbaf596021",
+      "published_utc": "2026-11-23 08:00 UTC",
+      "lang": "fr",
+      "source_name": "TSA - Tout Sur l'Algérie",
+      "wilaya": "Batna",
+      "fire_type": "Vehicle / Transport",
+      "status_hint": "Reported",
+      "title": "Un mort et 28 blessés dans un accident de bus à Batna",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVEE2cjFYRnZMdWFNZG9TX1RId3hyRXJjbTYwTGk0d0dfMjY5YjJHRkkyUEZhcjh4bFdrR2Z3am01V2hhNHBraFFFamMtN1lYM0NFZ01HcWlibEkwY09CT2FsYXo3WnI4T2xOeXlUeVliY3VEeVYtNDl2YUpoRUNKWHgzTkl0NGgxU0E?oc=5"
+    },
+    {
       "item_id": "71fade2de10c75a2",
       "published_utc": "2026-11-22 12:04 UTC",
       "lang": "ar",
@@ -452,6 +540,17 @@
       "status_hint": "Reported",
       "title": "قضية نصب جديدة عبر تطبيق \"بريدي موب\"",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQUs0Y3VPTUpsRkFNSU0wZUlBc3VyTTU1YVAxTm9YcThJR1JtX0F1ZVQ1dE42SHVfNWQ1d3dLUWVNQXV6YTJldk53cWxiWjYtNmtSX3UzdlVKcHdqc1Jvc3lTaGNiNVVGQ042czhCZjVqX1ZlTEtxUk9TeXg3Ym5oTG5aSi1sMG40bTRPMWtoZVl6QlNEeXlOMTBiZUNWaXdxYlpjeHhXcHI0OWRtN1lUNkZkUklrU3Zxb1BLZmJVZFpHeVhJLWs4SDNydm5Hd3I0RE9pMzhGeTE0bFdhV29PTHBNTnhrbGs4b0NGNGxjTEh3dks4RXBfUlRIczRoNjFqZlk5SU1xVUVUcGprbTdYVlhMZGktS3pVcnRnUDBMNkZBMG90azFyRVE1OV81OFpwbjZiS2J3aEh6Qzcxb3c?oc=5"
+    },
+    {
+      "item_id": "d82115c6d77fcec0",
+      "published_utc": "2026-11-22 10:32 UTC",
+      "lang": "ar",
+      "source_name": "El Khabar",
+      "wilaya": "Béjaïa",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Extinguished / Contained",
+      "title": "بجاية: إقحام وسائل معتبرة لإخماد حريق في غابة",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQMEhrVG04MFZUT0FaaEsyYmRBNGFyTjRXd0dMY3ZJenN4NVY2ZlJoMUw1bGtLY1huUGQxaFdSS1RVOU5UcGlwWGtPbHR1bnAycGd4WWNyUjIzUnlfRm5qQnBfTmtaRF9NWFY0VGRCZ1dTeXZiazVQR3JkRE92M0tFLXNrYm1yY0hkYTNnNm9lQTFrdS12SE02QThHNWVUbzFDUmJuQjc3dk9ITlI4bl9NWjJmbTVqYlBKQjJjVUp1Ul9PbmFBaHVtaUg0Q2dHaVQzNWRGaWtFVFNQaFhMdU9ETXI4XzlBaWhMWGh6clpjMWFKdVRYd1ozVDVXUkNIUkZBZU90eFVscUxnQXNycThPMnhHcktTWEJTVml1VlRpaFRNQmdUdk10SWdPNnNpUlZCb19LVnhieXJsMmwyVFB0ZGZxN2R3bVdkWlhfbWNVNzQ5NVEydW05Snc3d1FMWTdOQ05Kc2R4cDc2VWNlY0taVTh2Z1A2S0FVaEkweUlNVnJzZFk?oc=5"
     },
     {
       "item_id": "72980a09261b5904",
@@ -496,6 +595,17 @@
       "status_hint": "Reported",
       "title": "Algérie : les feux de forêt de retour, 54 incendies en 48 heures",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWV6Yk9UODEwVnVKUkJDcjB4ZU5Wbnp0U1pCakFYTWJwMk5fcTh5a21KbTd1WUItUUZaeVZ5dFFIX2hONTQ1dWpFb0hIakZZaTBQS1lfQ1R4anRnUXpPQU9JbE1iOGxkWnM3VVl1ajYySnk4M2stVU5MWHFkVGJxanB0ekdhcFhxaHJoYU42MmJDVnFq?oc=5"
+    },
+    {
+      "item_id": "fcac9a3e72247688",
+      "published_utc": "2026-10-25 07:00 UTC",
+      "lang": "fr",
+      "source_name": "وكالة الأنباء الجزائرية",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "Examen de dossiers relatifs à plusieurs secteurs",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXF0VXkybDVSQ2k0dnk5WkZJZUdiakhYRjFZUDRleC1id0lOQU0xUGZtcWFqOEc4VFR4cGdhM3M4RlNxYkFWY0ZYeEtIdWktd0pZd1NJcXVTUUtmbEdHRU5ranZqZTRWUTkxUjA4cjliWUZWMlcyRVZVNXpVRDJFeUMwM1BVZ0xYNzllbzI1ejhBM3JNMF9ERGdOa1RlT0Fwd193QnRPYnZaLUk?oc=5"
     },
     {
       "item_id": "e7b558261354dc15",
@@ -575,6 +685,17 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOU9rOXZ5Z2Zxb3p0a05WS0RsVGttaHhPcU1qcElJb1NLcUxwTXNFNFNaNXFOdW5Ibm5YcFo2RVpqYzRmQzdwN0RsZUJXS0RsYkxXMEhsS0xLdmZ1Q19qX3FULTNBSmxJZlBsaFBUelh4aFR2WmgxMS1sQzlmSnNxalppaVFfTFN6X0lZY0l3REs0QV9kX1BTYk9uaDFBdG1nNER1RHBqOGxDNFZoMkNZeXg0Nm5kd3NuODQ0d0EyQXFOMG9xeF9kZzNB?oc=5"
     },
     {
+      "item_id": "e9bd188b06cf5db2",
+      "published_utc": "2026-10-10 07:00 UTC",
+      "lang": "fr",
+      "source_name": "وكالة الأنباء الجزائرية",
+      "wilaya": "Jijel",
+      "fire_type": "Urban / Residential",
+      "status_hint": "Reported",
+      "title": "Signature d'une convention OPGI-BNH pour la reconstruction des habitations endommagées à Jijel",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaWV2MXJVTXVCSmE3azh0MTJPYUJadU9wNlhjdzJVNkhsTjc2RDNSOVlEMmRJR2R4LU5QTG9LRU5oNjR3cFlrRDZUVUJGbW5INE9WZjUzTzFEelc5WWQ4ak5FR1NPQ2FlemhLaWFRdDRFbFM5ekhQSXFkM1AxcEl0ZDh4RjFrVjRpX01ITWl4R1g5TzFVN2szQ0xFOXlRMS1xUlVlZHpldFdwa01zczB2MDR6MkJsaVV5ZU9CUGRUVkJwVlNfSXprTy1lZGZXWWNVXzRuVWFKaUo?oc=5"
+    },
+    {
       "item_id": "ef04199b9f9ea204",
       "published_utc": "2026-10-08 07:00 UTC",
       "lang": "fr",
@@ -595,6 +716,17 @@
       "status_hint": "Reported",
       "title": "Extincteur obligatoire en véhicule : les amendes officiellement suspendues",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcVhZYmNhTFU5cDFHZWxSZHVuM0JXTGtVOEVER1pjUmhidE40cFVpNkJhajk4ZUJQYWJfQkRsVWZFNm1OU3BNX2ZjaVBmcndUOUxWdXJvVmFNUGJzS1V3RVl1T1FGT3Y4RGg4eDM1UGVqaEJVaFNtRXAwRFVtblZ1SnZCSXBhQlhWN29adGpOUWVuQjB0U0hSUkJlSzgwNDF0VjJv?oc=5"
+    },
+    {
+      "item_id": "ec919443ab5bd577",
+      "published_utc": "2026-09-29 07:00 UTC",
+      "lang": "fr",
+      "source_name": "وكالة الأنباء الجزائرية",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "Boufedeche préside une réunion du Bureau de l'APN",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOczM4WHl0R1FKNXMzc3YtYlBJLXQxdGhGbWpoazVoUEI5UHJkdWtsUGZJVDluaUVlYjk4M3dzYlNtOHluMnRzZk4tZkF1ekplSnpIalpMQlEyYVFoZExPZm84aldFSldYajRIdWZKaGZac3NaSk11bXBwN2hPSDZFLXUyT0hKM21xVlFLZzFjemJrUGhXNzdiRC1KZ3JmYlVNdG9vaEVOXzY4bkJf?oc=5"
     },
     {
       "item_id": "037a95b7ebdfe849",
@@ -969,138 +1101,6 @@
       "status_hint": "Reported",
       "title": "Vague inédite d'incendies : l'Algérie en passe de remporter la bataille contre les flammes",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUFxcU4tRkJWeGpOLUNMZ2FwUlFDM2hGUXo3S3Btb25EVE5wdVpsdWtKTkQtTGlGdzJZTGdRMTV6VTVLU1RxejNRcEN6TnlfYzBSR2xzaDhrVnBoNjZpYnNkVE9VbUw1TW5JOGpoZUJpeEQ3SERSTDEzM2p5bDlFLU5WOTZEcVNaNVF5RnhQT29GR1ppR1V6VE1lNUR2WlB1VFE?oc=5"
-    },
-    {
-      "item_id": "ab37d806e431e37c",
-      "published_utc": "2026-07-23 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "Sayoud transmet les condoléances du président de la République à la famille de la victime des incendies de forêt",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOV0t5Q0tYWS1YcmZGbEJ2OFZkX2ZhSVI4OEQyRFo5amI5OVRRN3h4b2h1VEVsT2xjUmlNdFpTT1g1ZUFBTmVLSk9OQ0xGUnlhWU1iZ3VSTTNEaGV6WElORENlV2xhSDVWZHdseWVfbU10M3hKaHlvNWdka2FFUkYxQ1ktMThLZWZwamlmbmhmbmlSTHJtQ01IMGloak41WjZQR2Z0cEJNR1B0MkRzTzU3cjBURVZma1NBQWtheDBQd05CZVdKYS1NNk9XTUpKME94UVZVN2t6ZlQ3YkNYUnJFcGdyVkJtSmNvMHRNb29STDVKaTd1bnh2ejFOLXgtX092?oc=5"
-    },
-    {
-      "item_id": "521c5fdb687c958d",
-      "published_utc": "2026-07-23 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "1.550 incendies en 12 jours, l’Algérie livre une rude bataille contre les flammes",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3BmWFUyTmdVNkI4TDlLbXROS3BjZllNd1A0THdUNzVlZWZvVVRUa1JVVnZlZVFPVU1YRzV3MmozMnhHVEQ3M0E0NmJnNEVuRFZCSDRnUk8zUzFuUDNwVGZVc0RiNU95b3Q0cTRjSVVpczk2TldoVmJ4TkJwZG9reDdvTmJOS3BmZUJSSlhsNGFodHE0d1l5bEFqZUhqTGR2Y2xwM3V5aGh5NGxr?oc=5"
-    },
-    {
-      "item_id": "92aae8005c78b1f0",
-      "published_utc": "2026-07-22 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Extinction de 142 incendies sur un total 195 en 24h | Algérie Presse Service",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOenZ5cWU3c1RVTjdZREp0NVRWNG1EQWdkeVpsX2lrQUZqRUhGNEVNT0hhdlYyNGdpUmtDZ21lZ3V5X2lEVEdQLWVQMXJ1a1lyWDV6MHlFc0FGV2N0QkFSX1JkTlJyMVp4WG0tYUttZ0FNUUlNWkxyYlpYU1lIelltTUFBeTZkY3NxODJjNHMxWlVuc0tERnhjMHFhWmtfNDA?oc=5"
-    },
-    {
-      "item_id": "4f407fc94b494d03",
-      "published_utc": "2026-07-20 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "Oran",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "La compétition aura lieu du 26 au 30 juillet à Oran",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR2dINWRZZTU1TEUyN1Z2OENVem52YXdYWThiU2dTSjc2V1JQX2FNeVZ1N1JiVGlmcEM4MW5WajI3ZVpfWnZsaS14bzRaU3lra0RTVDFRanNjUzdGXzZEMzN3X0M5YVJjbjJEdEVmZUtCSGRFcDFiRnlQaXFlNTk0a2x5Z2lVT09SSVZPcUFHNkJOSE1OWUdIeS1mcXNLbTJjMTV6VW0xWE9RUQ?oc=5"
-    },
-    {
-      "item_id": "368ce487f4c0ac42",
-      "published_utc": "2026-07-19 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Le Premier ministre espagnol adresse ses condoléances au président de la République | Algérie Presse Service",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUp5XzVtUW9oZkphejdpVXFwZExGcWExSlVKbzJRZ2ttNldLbFhfZjV6T3lEQWt2X3BfaXZmcUZYc1BLMTFIMzVWb2hrR09OdDBwM2ZRNGMxM3ZPRXdjMHhHSUNfa1BFdUdlS2RzYVN3YkxGRU01Y1IwWmVTZE9KTXFTZDFWZVlHS3N0V3ptcHlfSEZwUm5NZG1STVJpSTVIc2YyenF5X2xpTzNPR010SUEtOFRPSVZCM1dZRmhIbktEcDczbHFnWHd3?oc=5"
-    },
-    {
-      "item_id": "111804a1fc423740",
-      "published_utc": "2026-07-17 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Le gouvernement soudanais présente ses condoléances à l'Algérie",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQmduc2xMZEV4UWI4RU5fUW1VbjVoQUZ6YmNEdy1VZ2V1bXgxV2xYUl9ZTW1hOVpMN1lOcjNYbTJWTHBVZDEwQVhHMlhGT1NpcENZZUhsTHA2a3NqTi1Gcl9ZdTdqdjBKQWVjdXIzb0FhMjNBZzdzblhyd3AtTy1ZcUFmY1JESDlkT2hzUTNCUjBkbkp2NDNYbGsyYllkSDJVQXI4dWJ3OTB1T2JxZUJCc3J5RmExTm5tbVFCaXlfcw?oc=5"
-    },
-    {
-      "item_id": "80f5c38a3661b8a8",
-      "published_utc": "2026-07-17 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "La sélection algérienne poursuit sa préparation à Sid Moussa",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW1lLUxGNUVRVHdydzM0U01FNTR0dnVuUTJyWC1DbE1tZVE3eVBsTi1tcERnaGhaTmZhdXk2bkN6UFFMWUNvYWpIS2s3ZVctV3N0YmVFUllKczZoUnZSM3VhY1BlakZ4MktlRGtjZTZTdXlkUUE3ajMzaTVLNU9ZY2E1STF5c213T3V2MDRZTkE5T29oTmVOVHUyOEhLckUwc0N1ZzN6YklHckQ0T1VSdjB2cTU?oc=5"
-    },
-    {
-      "item_id": "edd6372a5e10c6f8",
-      "published_utc": "2026-07-15 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Incendies en Algérie : une semaine noire avec 932 départs de feu",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUWd4cS1MSUlPdlA5WFhQLXdib3NDR1lHbVdfazl5allaRGR0WGFPVzJBTHBKbDdEanJ1ZWdCTkNCZGsyMTU2NjBFUUx0VXpBR3RpOHEzdjducy1RMklBazE5WjU0Z19fVTFfalBvTlFMS3BrbHRuRjM4RnZhRzE4T1JHSFNSREJlajY3M0FPdlBWS1VFRkE?oc=5"
-    },
-    {
-      "item_id": "1fc984ec94bb1319",
-      "published_utc": "2026-06-26 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "Oran",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Vidéo. Oran : le geste héroïque d’un jeune pour sauver des enfants des flammes",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSjRtakVyX3Z4TVFFZEFGZUZCa3p5VzZtX3lvTC1LejgtWmJKLU44TDRyLVhhU2ZyU0RrR29aT3ZlcDZIUzhBRDV4M1ZqNDhUZlRQMlNxT3AxRXlkcU05SHprdTc5Y2s1VGg4WnJFNW12VW9sQmZTb3EtbmJxSmVIcDFBcUNvS0RhNDlBNTZGSGFfYVFFeDF6VGtWY2ViVXhLbU02M01R?oc=5"
-    },
-    {
-      "item_id": "f741ed9184195bda",
-      "published_utc": "2026-06-22 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Attaf s'entretient à Amman avec son homologue soudanais",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGFwRVpLNWlSdmNWdlRXb0YySy1ha2E2NDJZTFY1QVpET1pmU0c5TGVMckIxTzE3dXBsUGlGaWZnaHZZTi03Y2RkTDVUTUthc2E5emM3bUhKR1l2TXRPSmVwNm02X09yWkRoZ2xxMHVGdlZjYzVpbjJzNzVsZlI5RGdwYWpfaWJjOFo4dXNuQkNGRUpwSkF0VzdqNDVOTUktMnAzQXBSLXhEVF9jTnlGMHg1Z2w?oc=5"
-    },
-    {
-      "item_id": "90a71ade7779f294",
-      "published_utc": "2026-06-06 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Bac 2026 : l’Algérie retient son souffle, incertitude autour d’Internet",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcXJIWHlsckJUVFowNHVwRXBTYThpSWgzbnd6LTlSR090bWRYc0VDNG1TYWhVSnZielBrX1k2SkpBMkl3aE53NHdFQ2dKd1NibHV4U1lMdnZhOHBONVMtRWctTDdZWTNMRnFVbF9vSmJUSVpzd1E2TFE5MEJwZ2NSeHoyWWNyM1U4Wkg2UlVxLWU4eHF3VklvdVhQZw?oc=5"
-    },
-    {
-      "item_id": "295049dff71d1213",
-      "published_utc": "2026-05-02 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "La ministre de la Culture et des Arts reçoit son homologue tunisienne",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWJQcE1Ba0JhVzlHYU1yME1tYlhhUF9NSTNGYjRMeVJfam9WS2RCSFFVbFNVU0d6bFpfZmlHXzVYLW1nNUZxdVlsRTFiTEpkYkkyQnNESEs4Y05LdnY1dWZpcHgtRmdScm9seEx5OHBFMmJaNkJvWFBEeVZQWGpTM21IZHdxcGlTbmVwNHFuVmRYR3dERzZyRmd3LWRHc3Qtc2JWQTEzcXdYRWJwcjNsZ1hSMA?oc=5"
     }
   ]
 }
