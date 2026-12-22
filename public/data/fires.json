@@ -1,7 +1,73 @@
 {
-  "updated_utc": "2026-12-21 16:43 UTC",
+  "updated_utc": "2026-12-22 01:14 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "7587eb6dd0e1b3ae",
+      "published_utc": "2026-12-21 23:25 UTC",
+      "lang": "ar",
+      "source_name": "sahafah24.net",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الحرس الثوري: انفجار ناقلتي نفط قرب مضيق هرمز أخبار العالم",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01aTNicmFvR3dGU0N2R205QzRZRGxtTXJPazM5X1hGaDVTN0M1ZzZZSmwzeVNCOURXeGloXzdmSVpybkFrdWdHUnBTTi12YzZLLWc?oc=5"
+    },
+    {
+      "item_id": "067c1c28734efa0f",
+      "published_utc": "2026-12-21 21:42 UTC",
+      "lang": "ar",
+      "source_name": "وكالة الأنباء الجزائرية",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "تكريم الفائزين في الطبعة السادسة للمسابقة الوطنية للصحافة البيئية",
+      "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOenZNVC1mZ3lsTzZtMTlCRFZuMkhhNHJCZUdVdGFCOHM4QUoyekc0M2p4WWNEU0tDak15dUttV1kyWlZtanFBX0xmQ3Bhd2dkdzA3cjhiMzZVQ0FLeWNqNzdHbUhJSk5BdG9lOVNrTmdyZ3JUTEU4eGppOXZ0ZkJjMXcyWkp0djBhWmY2NnA5YUhfNXlmeXVIRkgzOVgtaFhRZzRsUTdfXzY5eHR4NTlxUlV4VVp1TXZxaGg2N3ZDUnJWMTI5WFVaaDJCbnRsMUp1LV9vUjBZRk9fQlNYd0Y3Vkd5c21vVjRRNUIzSjY5X2xnYTUyNWl1TVFQSXlwa0hVZENrUWVGWlh0TnlVLVgwdzlSb1diX05YNTBCcThwX3d3NGIwbUpzUUFlRHhBZHAzYkptOHFPZ0d0bnNTbkxDLVBPS01KRC1yc2xuN1ROekRraGtNQmo3M1BrMnd3aHZ2UlFDazA3bGxQSE9WaWtSVVZzU21jNVBxUXlQdnJ5Tm5MRW9lTTFjSVdSZ180b2gxWEFGclF0YnoyX1AtaGI1aUJhX0d4T0FuU0VUb0h6VjBtMmpsby1RMnhLaUkxRGl0cDV4eFVKOUg2c2lTVXY2WUZKQl9HdHlDRVJuMzBuUDJWNXJ2T0p3Nl9OcVdXU01sX0RXSTY2QnVDbm51c3FEMlJWRENZZWZHNExwSWFhX0xXRVBhSlFKWVVMR01xRk0zRi1ZRm5hcGluazc2VGtGdE5uZ2Rqd0hRbjVBN3pqUjE2czc3T2t3UFVn?oc=5"
+    },
+    {
+      "item_id": "99c5ecf53be4d405",
+      "published_utc": "2026-12-21 21:38 UTC",
+      "lang": "ar",
+      "source_name": "https://www.internews.dz/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "أنترنيوز يحصد التميز في المسابقة الوطنية للصحافة البيئية (CNJE 2026)",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQaEpTUWJCdU82Wi16V0dTM21VUEhnNkdVb3VFX19WZmxacnE0NVU5VnhxM080Wnp5YXROcnBKTmlrYU5DRkNWN2ltYzNGWTFTX1pFcjE3dmViQmZMMXRkeU1YSEtfTWNFS2ZmdW96eDVSUjcwZ0YzTDViWl8zcVRJUnB1bUFNS2tmUXFCd2VnV2VLc2FjQmpTczJjV0l2bXBacmJmYWE0dG1OWGQxRnh0eS1PeFBBWmV6eHc0dmZCcnMzYkdnS0FTTmZiODZTMzEyRDN2MnZQY1RTcUs5NFRza19nZThEQlN1c2RiTUlaRVNmLUkzVVdMS3NGYzBZaW4wRkJ4ZUpGbHhJNnJXbGlPb1E4c3FQZ1BNbVVMeDlOdUQ1RFBmZmhDNjNUV2QxcG1EVENDTW42ejJWN1V3c0xfOTM0aTFLdw?oc=5"
+    },
+    {
+      "item_id": "94e426cda4a298bc",
+      "published_utc": "2026-12-21 21:35 UTC",
+      "lang": "ar",
+      "source_name": "الإذاعة الجزائرية |",
+      "wilaya": "Bordj Bou Arréridj",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "المسابقة الوطنية للصحافة البيئية: دنداني من إذاعة برج بوعريريج يفوز بالمرتبة الأولى في الصنف الإذاعي",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OOEpvOVBkTE5NWEZ5S3lBR1Fqd19hN2MzX0ltd2FibFc1UnNMOFowNzk1TXgzYk9iYi13Z2VLM2E5UEVKME80Z1k4NUZNTkJvVlpBNDdn?oc=5"
+    },
+    {
+      "item_id": "685ddedea7800287",
+      "published_utc": "2026-12-21 21:19 UTC",
+      "lang": "ar",
+      "source_name": "النهار أونلاين",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "بالصور.. سيدي السعيد وبوسليماني يحضران حفل توزيع جوائز المسابقة الوطنية للصحافة البيئية",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNY2FxbjRPWjhtV1JwcHhIU0xDbEE5a0MxNUMzYjd3Y2pvVFMxY2dWcVBTM2RlTEdhYXpNVGcyVi1mQXdXVnpGaVVETldtckY3SmJZYW10enhib0dub2NFVWtDT0FyQzVteDlDbUROVU5MTE1TQ2dMRWpKN0xiSUZVcGFlMGFsZG5fWHJTcWFPUUt6WU5rbXh3MGY4R2VOQlk0R21kX251SE03YUNaRUN0eXo0LXNNU3I5blBfWnp4MFB2NFRXdFB0bTY1SnlWdnlvSFZWeGM1WmpDUDl1UGZZaDJKdWlTZk40SldvcHhlQ18zTVI2WEpXVml5aGxXcm93eUtKTE1STTVCWDJINnRkdnZEYTZ2Ml9HT2ZxNHRpYTk4QTRxc0JtYVRnMWxma1V6WnpKeWlwZnR0RzVDcU5YVjNCTHdfbVBvblNz?oc=5"
+    },
+    {
+      "item_id": "ed43e626e57416e2",
+      "published_utc": "2026-12-21 19:58 UTC",
+      "lang": "ar",
+      "source_name": "الحياة",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "بالأسماء.. الكشف عن المتوّجين بالجائزة الوطنية لصحافة البيئة في طبعتها السادسة",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNTXZrMVBHZzRTMm4ydHUzbmRNYVlaWTMxUEh3NFFaSVRnTEhpQnpXYjlLRGVpNWwzZ09YZTNWQnNmYWFiSnZQYVUtV3dVdjVtV1RaMk53Tmk3WXVKYjVlZ0ZjU29LbTlHMFFOZUpyS3hTLU9pc05aQm5fdXZ4SklQWW9TcGYwekJKUGRaaXlYVklvTHZsd0Vkc2REZTB3dng1QzRPTnVUYnpxcHB3SURtTGtjcmZUTUFaX3dEYmR0WG8xM0RoSk1HNHpJQ2g1ZWJKYThhWXZNcnVCX3lPTzdQSzdoNVpqZkNqdko4MnVGYlg0OXVqYnhIbVU5RzNnWElRVFZ6aVk5YTl1alZnVmVTSnNqVkt2emlLUUNEM3F5Mjd6NEUtWFFxRmV2b1c2OU10THRwYlVwcE5RRHJx?oc=5"
+    },
     {
       "item_id": "18a4ce5030d6cdd5",
       "published_utc": "2026-12-21 16:06 UTC",
@@ -12,6 +78,17 @@
       "status_hint": "Reported",
       "title": "ملف انفجار مرفأ بيروت يعود إلى الواجهة",
       "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOdDdNOFFoOF95VEpNLVk1TWotZWhud0dhS3RpQzcxNk9NSVlBMlVyRlM5UHVLdDI1UlFMOUtJR0FLMHlwRXdNQm5fTklZNkozS1dQVlBSbV9MWjVTSWtzZ0RwcWpvYWVOeFo0UlJKUEhPX3BpY3VLOTdpa2JnSlRuVHA4Q2tqR011Q0tCN2s0THBKUlM3eXNLWU1lb0R6WDVzZnJOeHg2TW9nc3d4UVdlTEZ3T2pQZHlTWHNKSWdMSVRUazJyQXRiUl9sSUkxNGJHYkhhelg0cm9lUU1nc3I2b1g2MHlOdC1XWlB4c1oyUnpxaWZmbnJ0QTdycnlLWl9WUDhKd0EzOGNLSG53TkdvN1VBdk8wNkZZWGJmQmxoNFhLd3RvMnIwY2g5dEdWalZsV3l5d2NYVk0tUTdKZUNKN3lUN3pWTmR4NmstelBEVlVvZE5iSWFR?oc=5"
+    },
+    {
+      "item_id": "f6e14472d7a1bdbf",
+      "published_utc": "2026-12-21 15:56 UTC",
+      "lang": "ar",
+      "source_name": "الشرق الأوسط",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Active",
+      "title": "الجزائر: 64 حريقاً متواصلاً بعد يومين من موجة حرائق جديدة",
+      "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxQdWNDN0J0WVVZT192QUdJd29Cc04td090WG80M3NjcHo5bUphOUhrekN3V0NhY1piYjJCTU5SZVM1SmJzSDk5V1hTZldQbDFTcXJfNjUtVndocXVibElla2hJT0ZERWpQVWhsRk13d1RpemtUZU9tNHVKSVlCbTVWSnZybno4MnpNamliWElDUE9rbFV3c1FFTzlCNzl1N2dTd3FqRW1naG04dkxLQ2R4dXdfRTRhZm5UVjA1NzlXT1JyNVN4SzBmVHhYdV9kMGNNQ3N0MHhNOVVLZkpYOWVwNEJHR2YzWmxoYjNtS01XMnFoQUthVWFPSWNIRFVwbjl2TlNMV01DXzR4aUwtYnB2bVBHeWNhYU40TFA2VFBfR1Fad3ZseE53RVVkeS1WS3RZYXRndEM0VEJnUXEyVmtZNUNyUmZyZlFjSUdOUnlOOEVJQ0E2RFVoTXItTnF2eTV2WUZZeHY4NU1iaVEzTkZoNlZqVXEyQmtRRnhwX0FwR0ZaeUNraVU5VTJLMTFnVkY5WXpYd29COGdjcWlDbTIyM095a2E0UEpQQndPN0tSbFUtN2pHTVY0dVRGR1lFYlJJLVBiRjVSUkhJVFBVWlpNUHQwU1o0VzI0el92VUNFZ0l2djM4T2pzY2pBbFFfUER1emVsVVZ3endjSUk4Mll0REJBMGtDSHA0cndNMEVjclVDVDFsOWMwVUlWbFVlcnAwTDFDSEFtTERMNmdmU1MwMGZEdzRzQXdnS2lhdmJheW9XaWtVRUpON0xKYXRlMnRfRVJIaDJzNnBNajlvcHdDYldSMjg2VGp1bkVJckI3Zi1NQ1ox?oc=5"
     },
     {
       "item_id": "fcac19497d61b37a",
@@ -25,10 +102,32 @@
       "url": "https://www.ennaharonline.com/%d9%85%d8%ac%d9%84%d8%a9-%d8%a7%d9%84%d8%b4%d8%b1%d8%b7%d8%a9-%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%a3%d9%85%d9%86%d9%8a%d8%a9-%d9%88%d8%aa%d8%b3%d9%84%d9%8a%d8%b7-%d8%a7%d9%84%d8%b6%d9%88%d8%a1-%d8%b9/"
     },
     {
+      "item_id": "85a13d326907e6ab",
+      "published_utc": "2026-12-21 15:32 UTC",
+      "lang": "ar",
+      "source_name": "الشرق الأوسط",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "الجزائر تسجل 73 وفاة جراء حرائق الغابات",
+      "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxORENpaWl3cXFvQTl6Sk5tTXZnVkxaNHdRQ3RJUUpFT0RJR0JOVzFtSUsyM2o1NzV4NmxSek8zT2kzQ1d4TXJhWU9fMUF5MlRQR2RNNjVYRExWSWNaTmZsdWg5TFRjRTFVMlJQTzE0bkxVZC1uR3E1WklyaFpLb09xNFhYbEJOWVMySHdhQU9udUlGVlEtaXFYOTB3akZyOUlyU0o1SDNoVE4wV2NsQ1VRZktWS0FmRGlSTmdudWR1NS03QWEwSnFkY0lWNXoza2xmQTBNb3NkV3hqa29oS19WRFBsQzJTTFhiTDk0UnN1anZMdkk0YVRVQTVDMVZaOWl0Q3hZQllTTDViOFB1ZEM1c1JzbEk4N1gxOC10VXBoUEE3QVU0c2dJV0VqeHdvYnlzMW5PV2hZai1POVFmNXhXUnlWYUp2M3RyVGdTTms3NFNLLWx3M3BxUGV5cWxQYWRmT3piVndZZlF6cThsZ1NockE1QXdBcVBveDhzUVpPam94VThuekszeFZPU1B0WEhEbWNVQ3VQSTVhbnBDc2dlcVVHZUtndUp3LV9kQ2JqbUUtS3R3akZLMnZzVVNoTGg0dWY2SWtvSlJaaW1IaTJwRUF0aXhiWmJCYXl5SEpCcFFKYmM2M01CQXoxQ080R085YVI1ejNZU2xGdzdLY1RZNw?oc=5"
+    },
+    {
       "item_id": "ff53cc2229aa2279",
       "published_utc": "2026-12-21 14:31 UTC",
       "lang": "ar",
       "source_name": "alfilahia.net",
+      "wilaya": "Jijel",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "جيجل.. تواصل تعويض المتضررين من حرائق الغابات بتجهيزات ومستلزمات فلاحية",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQN3FxOTRmM044NWk1Nll1X1J1dkpsRzc2cGRwN2JIVGhmaWNSYmpSOVBDTlQxenExNDNfTHJ3cEdsRHY2VmhwZmtQNk1Xck9RM3NrVWg2c1l4ZFUxOUloNjRGWmRFMVVGa3czaWt5UUFENlBPcENoTU5ZMnd2SXdLYnM3MDNyWXJ2ZEFhNjVZa0JvQnBpVlpPX3FicHBPd1JWM3c2VXQxcl9US2NNOG9ZSEdLME9UTTZYMzZxdGxxb3RhdjFIMDRYd2ptZXBmaEhjWFZscC0yNGtvOTlZanhYX3NJdV9tallwYlkxXzRtdDN1Y09EZDZ1cTl3d29uUFdtTWQtMDlkZGFKSVNnSnVBSFBvZjlVaUlkTElVVUZyYTJfOFQ0UnNhc0cwS3M3cnBQaFRZQmtPS21BQ3dPZkZrRVlENA?oc=5"
+    },
+    {
+      "item_id": "20b2c88c61c9d6d8",
+      "published_utc": "2026-12-21 14:31 UTC",
+      "lang": "ar",
+      "source_name": "https://alfilahia.net/",
       "wilaya": "Jijel",
       "fire_type": "Wildfire / Vegetation",
       "status_hint": "Reported",
@@ -1002,105 +1101,6 @@
       "status_hint": "Reported",
       "title": "ALERTE. Incendies meurtriers en Algérie : Tebboune évoque la piste criminelle",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMU5SejBpbGtNZkxGbGx6Y3dzdEEwTTRHTjQwV2VMVWlEbUhLQ2N1bGQ5WGUwZ0dWSUl0cjhQdmdDV1JZelRsNUVWNjhLNVliaWl1OXNwR0FMR2JBU29GT24xM1daYTRqTFE1NmlWNzRaYkNPR1l0SlExMmxvcGdxSkY5VlV3ay0tbDdoUzFXc292d2NNbENHeEExaXpraThjLUZ4dHJn?oc=5"
-    },
-    {
-      "item_id": "4ed088d260955e9f",
-      "published_utc": "2026-08-28 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "Jijel",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Incendies de Jijel : Sifi Ghrieb assiste aux obsèques des victimes (Vidéo)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOckdoempRVExwNXB1TVlfVjJJQmJVZVptZnd5eVdxUHk1QjI2NzM0Y3FFMXptZlFVRWVpNnVkdm9QZHJaT29GRUZsTlZ1M3ZpX0N4WE84cDNmakhjUVE5WFRlTmlVanBoRFEzYWNHdHZVbG40YTdTLXdzRWphcWkwekxwTFZkc1IxWnJEN216d0xqLXRURlZuZA?oc=5"
-    },
-    {
-      "item_id": "c08eae492d0dc101",
-      "published_utc": "2026-08-27 13:28 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Le président de la République présente ses condoléances aux familles des victimes | Algérie Presse Service",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM2NuWGU1LVRaaUFhZll2S0ZWZy15aTZ2T2MtV1B2NkxUcjYzc01xSGJHT0NmSHVUR0tqVkJZVmQ3aWw0dmdXRFNMcjFucVBZc3ZaQkwwZUpCVFFnWGR5ZVB4WjhYaFl3N0pIbmZsUHVEcnZmbDBsbmpmdWtHRVBGTFI0cG51aXV2RERibmx2b2pMT2YxbnV4MEs5a3lQR1oxMzAzaklOV2F5dktXWTZoU3VwVGVreFltbG5IWU5lNVR1NmUyOGVV?oc=5"
-    },
-    {
-      "item_id": "97ae8c47fa5af64c",
-      "published_utc": "2026-08-27 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Mme Aslaoui présente ses condoléances aux familles des victimes des incendies ayant touché des wilayas du Centre et de l'Est du pays",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcTFKRGNTTnRvTXkxWFlsaldCRXR4dmp6NU1OS2VJWFFUbGU3M0dpbzQwWHQ3MS1HV2xDMnFxbG43YjR4YldobE9sbm9hT1d4di1FYVZKb3NGbkRNb0xNUVRRVmV3cWxqR2VFRXhkZWwtUnRXeF8ydndMR2VxZUpEQ0U0cGhWclczWExvLUs4ZG1SNFJodmwxblUzY1N1MlNGcHB1STlMcHFsYU82YkxmUGp1NVlnbWYtUWQzMm5oY3Nwb2IyYldmVmRyOTQ3aUlmU3J5cWo2SXV5V2ZvZ0wtQUtBYzB6Z2k0cU5jTkY0U01kWDE0WVptRl8xTjVPVTF3UzRGSkdxaTR6ak5nZENESEdZdGpWN01FNE9v?oc=5"
-    },
-    {
-      "item_id": "4db2b133408c7a4d",
-      "published_utc": "2026-08-18 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "Jijel, Constantine, Mila",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Le Directeur général de la Protection civile en visite de travail et d'inspection à Constantine, Mila et Jijel",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZW9mWnd6R3BZOHVaNWx2YUhGRXhwcjlrOXBFYzRsNS11UUlfeDdiLWJZZGNoY0ZJcEhZV0pOdmplM2p2MTJPZFYwMjhDck5QWEwtTTZ2RDFCYWNEYUVfYkoxTGZtYUNNcXFVeGc0V0stdlkta3FmTTAtZzVXN3lReTVXTEh2aC1PSTRNM1BzNEJNc1loWW9IaUVLUTVMdUkzeFZLSzJsWEE3V3R0VUhqZGJRS1FpSWE4OEhEeGtGa3o3LV8ydElMdEFFejhOalJWbWM4TVNSQWZua2ZtVFJWOVVVVWdJQW15LWNadFcwS0lfdWxIR2VjZVI5bC0?oc=5"
-    },
-    {
-      "item_id": "47a3df238c0c9232",
-      "published_utc": "2026-08-08 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Canicules, incendies, migrations : comment le changement climatique frappe la Méditerranée et l'Algérie",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcDZoRGJqZEF6Zi1HYjVqV2tIVnE5MVY4QXBpQ2FtWG90RWFlM05NRWs5UTJBaGctM0pSbW9JUGJlZ0UxWVRxMEU0MTQ3SDVqMWtmWkJVTjdrNWxHNkNOSEF2SlJrQjJpbkRBVl9CRUFQNWs5dzFSWThUX3RjM1hJYlRfMEd3TExlRndUb1hoeEROTVY5Vmx0dTBYdUNKX1Z0WXJfUHlHT3ZLa0dnMFotVENVU0k3WWNoN0tGSVBoYmxlb2RHZEE?oc=5"
-    },
-    {
-      "item_id": "3938a1b80e38e375",
-      "published_utc": "2026-07-29 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "Constantine",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Vidéo. Incendies : des pyromanes pris en flagrant délit à Constantine",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYlBHaTl3Qy1idGtnUFlPb01nT2lKUkJOVXRTYmdaU1RqVGM1bEl2QlRwU1NyTXRQVVNidEE4TXNMaHo2cVIydzdFNWNubXI3OUQtb0Y1cmNjbkpydElIbjZpVmYwTDBJT1pfaVNsazNxbGxGS1BPMm9XSnVuZ3lTVHF5VzhnaFV5cHF0OXZJbTdBS0J2N2tZOTVlaw?oc=5"
-    },
-    {
-      "item_id": "0f9e2df66986202c",
-      "published_utc": "2026-07-27 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Le président de la République reçoit un appel téléphonique de la présidente du Conseil des ministres de la République italienne",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeHJDc0JKV2tuV1VMNFRjc3BfcmM3U2sxWUxYbTRFZ1hZSUl4cy1adTU5cnl3RTBXS3NXSzdtUlV1dTZDX2FCMFZoYjBFeGxaMXh3X0dnOVZoNnJRS2M3TzUxWGxMN2pvR2ZlaVYzZzF4cEwzclJtQnJ6U3FtOUpQTmVLODZXMEJtLVFxOGdDSllVU2U2aURfQ0JzTkJDczhQQ2ZCQ05oY0t5UW4zM1g5TU9VNGNoN0xwZnBqMUYzNHh6aElXWG9jLURETkluYWNkT0prREdMempEenZ0b0VGaXNPcWU4VUV6alZkclV2b1h0YUlrNTdXUTJTaEZSN0d4c0ZiaA?oc=5"
-    },
-    {
-      "item_id": "c052e63868b80100",
-      "published_utc": "2026-07-26 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Incendies en Algérie : sept pyromanes écroués, leurs noms dévoilés",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDZvSHpVM2F5OXRKZnU2UldYUTFQdExERWYxRVJtdVVvMGJUQ0pnek5uaU5XdmFtaHRUTVhnX3MyMXBPdFBvSHl5U0NPWmhvNlpEWmFWcU5CUzZRd21JS08wWE9aMGhrOTd2RFRhdnFIRk56NHFFX1YybUpZUi1RWHNKM3gzS2xrdVJoQ0lRUHJXdmtyV0ZB?oc=5"
-    },
-    {
-      "item_id": "70bd9bf347d3399a",
-      "published_utc": "2026-07-25 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Vague inédite d'incendies : l'Algérie en passe de remporter la bataille contre les flammes",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUFxcU4tRkJWeGpOLUNMZ2FwUlFDM2hGUXo3S3Btb25EVE5wdVpsdWtKTkQtTGlGdzJZTGdRMTV6VTVLU1RxejNRcEN6TnlfYzBSR2xzaDhrVnBoNjZpYnNkVE9VbUw1TW5JOGpoZUJpeEQ3SERSTDEzM2p5bDlFLU5WOTZEcVNaNVF5RnhQT29GR1ppR1V6VE1lNUR2WlB1VFE?oc=5"
     }
   ]
 }
