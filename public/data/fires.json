@@ -1,7 +1,95 @@
 {
-  "updated_utc": "2026-12-22 14:51 UTC",
+  "updated_utc": "2026-12-22 23:44 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "f0b07cb2ac0aadf9",
+      "published_utc": "2026-12-22 22:28 UTC",
+      "lang": "ar",
+      "source_name": "OujdaCity",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "زمة الماء تقود الجزائر للاستجداء!",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNTzJRYk5EazN0Q1lyMzlqUnBmRmlWTXplOURMZmlLTjZxanNrZjVFTkFKYkJLVzJvUHR5WmZ1QkV6QTJZdk85TU81eFd1REpRc3Z6OV8zellia3VDSFZ0OFZrQk5DdXRlaThOVUEzeUU2SUZVQU9UalJxbGM2Rl9Ia2lTSEtCZmppeGFhUGlQY2NZNlFlX3lrLUY4eDBFQXRMdjJRMXY2UGNQTXFBWlU5bkkxaGgxU1RLWTBWT0dTaE5Rdi0zUmN5Z2I2VXRRdlpoOGJzLWVTR0J0b2VZTGRNVUkzeFE3djRJQ0dZc3lZVzNWNGRpcVU3VnV6c0VkdmdPcy1MNGlUdk1NV0NWaDhXV0J1a3hXNkl1WThxRzFwbjZGZVF1QW1TWFFKaXZIZXFNSGdrY2MtQ0kwcl9HUklHRWtDZzh5T1ZUbGVjN181a0owX2dCRUE?oc=5"
+    },
+    {
+      "item_id": "0677257727cac095",
+      "published_utc": "2026-12-22 21:16 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "انتشال 5 مصابين من ترعة المريوطية بعد سقوط ميكروباص بالبدرشين",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBzQ2thNnp1Y0pTZnI1MjJkVlRTa0RKYk5oRDhsU3FzT3JuMVNUWHVteDRXQTNsZG5pN3V6TFZwRFVKTHlU?oc=5"
+    },
+    {
+      "item_id": "79ce945d884eb46a",
+      "published_utc": "2026-12-22 20:26 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Vehicle / Transport",
+      "status_hint": "Extinguished / Contained",
+      "title": "السيطرة على حريق نشب داخل سيارة على طريق الشيخ زايد دون إصابات",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5femw3Q2dSakxEUjZndFRJZzJnaDdSZzlMYW4ydjUzd2tDZ0RRZXJ2S2xZbGxERjFkUDcwem1BcXNJN1hn?oc=5"
+    },
+    {
+      "item_id": "c16f2980e8f32c97",
+      "published_utc": "2026-12-22 18:12 UTC",
+      "lang": "ar",
+      "source_name": "وكالة الأنباء الجزائرية",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "اتفاق تعاون بين وزارة الدفاع الوطني, ممثلة بقيادة الدرك الوطني, ووزارة البيئة وجودة الحياة",
+      "url": "https://news.google.com/rss/articles/CBMi3AVBVV95cUxPNnJKQ2tTenpQcVhrX3ljcnZBRVBja0xQbjdqUTRfMTMwLUJGVEFLakVfdHF5c0JUUFJtVnd2bG9hYnlKblhjT1JJWTQtSHNseGdLVXJvRkpacWdJVUNKM1lyVGZJXzFMc1ozaUpkcWFxMHdPTF82TWF4aHhpUUFocmxMOXRTNkp0UkNzTVhjajkzUVcxMms4QWJtenlxTDdJZS1RUVFjUGJneV9qMEkwajhYZDhjNmR4dVJuSF9GTEMyeDF1ak01amhhOFY3WFpDSVlqMnB4WnVjX1QyeFdmLTdiM1M3SmxEZkhQSDVlMW0zYW1vaTNJN1VuRVlBVUJtR0NRVkZPRm91NmNPTHVZR2g2SFlVQkdRR3dGYXhqVzZRVk9UM2szejEtbW05aEpsNlFYWGhNMFVtZnZiaS13dGc4dXhsTjd2NlpMU3pmY19odlRxTXRScW4zSVFPX00yeEI0MEdtR0hEQlFBTkJ6LXhldF9ldHIxdlJoUjVEU3FQdmR5T05qS2l1X0tqbnQ5aENqcXRicUZ3RTVQNktyMGsxOHhvaV91RGhBWUVGaC0yeldwTEtJeEpWQ21RRHMzbW9uUXdFSTdUaldNM2xBd3pTelBHLXRpTThfTHdQMzRnNEdPeDhOYkd4RXNHZmtfRlQtT2RKeVBfTkZ1al93TnMtY1BDVGJXTVVKRnk0QmY1U2dreG9PTlctMGlPS0F5ajBjaFY4clk2dTFlMElwZExXVkFwVlpIWFZNeU81UXo1OEtjUm02dmp3S0UwSERELThsb1lhYnJmMTF2aE0yaG1iLTVibEpsMnB5UlZfWmxkTWxOanhXVkYzR1RJaVU5d1U2RnI5QWViWEwtLVRiWUt2eVFGSUxpMHZHUU5GWld3WXUyVjVCNnlJSXdRZkZvUnNTMTBHdngxNTZCdFR6c2dxRzMwaHZoVGpjQ09OdFBDTDJ6RzdsNEJDSmg?oc=5"
+    },
+    {
+      "item_id": "b0337f23c32937d3",
+      "published_utc": "2026-12-22 17:46 UTC",
+      "lang": "ar",
+      "source_name": "أوراس",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "رسائل تحذيرية تصل إلى هواتف سكان المناطق المهددة بالكوارث في 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUDNUWVZ3R2kxczhyc1hWd0E2bEZNSEphRE9zRXJIY2dwM2xuSHZ1bWlZZjhiak1PUkR6X29QNzE4TjFWUThEM3U4ZUZnS2Z5ektoQm9LVVFZZllXRnBNRWhSazdzMUxhR0JiOWcwVzV0UXFOeVpYY21LSE13ZHVNaTFMNU9SY2J1eXNyX3ZFYmZWVVF5QTRHd1lvZ0JJUW56UkFHMVVfSUp3UU4wNzN1b0tRMGtoeWlId2Nlb3FtWElBOFZLeVROc3FXbkZwMkE0T05URnNBTEoza3ZjWjlQNVFtN21xYnc5M1hVQ1RZcTdWZlNYd0s3am5qaGZ1R1daOUZuWnhJcHZ1NXNjNTlJTld5OGJtSWhMRzZHWjhxcHZRQ2Y5Z0tFYXpEeHJDeVdSd2syRjRjZ3c1TEVpOUZ4alF0aw?oc=5"
+    },
+    {
+      "item_id": "12f730e6eac27e6c",
+      "published_utc": "2026-12-22 17:33 UTC",
+      "lang": "ar",
+      "source_name": "الشروق أونلاين",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "من جبهات القتال إلى مصانع السلاح.. هل أصبحت المنشآت الدفاعية ساحة جديدة للصراع الدولي؟",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNdEV6dUhFUV82d1Q2Vmc2MktBR1BXNkR3bk12ZVl0ZDhmejRobmdJUTFMZklNdlZMTXZjd3NwWEZ6YmtnRUNnTzhGRllSTk5JY19iX2JJeFBrVk1tQjNNd0FZZHJwb1ByblU1Z05qNWdjSXcyN2NtcnFXZUN5RnpWZWtsaEZ6LTNrSGJWd0VqNkNPNGNCZXhyOFhPR2FpaEpmaUpnUE1hY2Y5aEdyaDNMaUhNMW1helhDV0Z6T1pFdmZ5bE1FUjlqbFVLcGhVNFFrTThYd0hBSHZmakZhRXpGem1iOUtyZTZweERZTTZJbTc1cjBvZGtPMmU5djI2Zml0ZXFwNEVMZzZ2V3dEd29aUllyZU9RbjdqS0FOX3hNVnZkTGZUZVAyYU51dHprR0J5Q1NCb2UzZlotNTRQTjZteVNoY0syNm8?oc=5"
+    },
+    {
+      "item_id": "69df65e06c4a78ca",
+      "published_utc": "2026-12-22 17:19 UTC",
+      "lang": "ar",
+      "source_name": "وكالة الأنباء الجزائرية",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Urban / Residential",
+      "status_hint": "Reported",
+      "title": "إطلاق منصة رقمية لتعزيز قدرات السلطات المحلية على تسيير النفايات المنزلية",
+      "url": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxQUVpDdkg4dmN5eU8zNnRmWG5MaXhFV2l2MHpJTC04QWYwUEdmdjJGLXlXNG5oc0x5cHlSQ3p1MURTdG1kTTBkWUR1U2ZzYW1vYzQ4LWtFdUYwLWtvUktXWEhoeE1STnR2RzRQZW5jTjF0ODcwb0ZHX3RucDJHdzNxVTdPX2F3N2RzN01nUFZuNWU4SWczdVJJTzluVVYzaFJJa1dxUU1tanRReGdpT3lRLUFzWVZ0ZnpCaTZ2aEE2b1NWVk5ORVdYTjdlbU1HQ1JEQXkyY2M0aFZ0VGhsbDZDbU0tV2R4SWo5UzgyZ0lVa0lhUnB1QmFxbnJlbVNXeDJmTlFPYnJyVk9hY2Y1NW90ZFJ0TTlCUnVBenRyemZMN1BrMWs5aUZXSThFUmt3bUFPWkw3ck1zZzJyckZnNXI3d2dHWkZ5YnZqenMyRGRPLU52SEV6MTE2c01WUy1xSGtwTnVWSmNWMXNaRUpIYnBWWkJWWnZpMDZHaDJodm1pcFR4R2dZRjdzZzlPNExFRFNTbDhIcFN1S0VyT3hfX2NvZVdFRUQtX2RrYjYydjdNelhxaFEta1BoZUlHWVNIVFJvMFZrUU55cEpUQlpMamhCWkdaUlBEdjdBNWFSeWZWNW9FMU5QbDdZdzlMN3dCaW5fN1g5NGh1dGZvVFFvQms2a0cyU09HdHQ5Yk5fWWVfOHJoeTYwRUVDQktHNVV5c3NDNkRFUWJOa09pTE5aX1Y3SklfS0daUzl4RXEtOVFBb283dEFRQnZ6V0hfTU1LdllHa0h1dE5fUHdaVHNabkxTbTY0UkRXOHBGOVB2SUVsdTFKOEFhWjhmRw?oc=5"
+    },
+    {
+      "item_id": "e452fcbdda37d9e3",
+      "published_utc": "2026-12-22 16:31 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Extinguished / Contained",
+      "title": "إخماد حريق شب داخل دار أيتام بوسط القاهرة",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZcFJvSGNDdWJNZF85TVV2QTl2UGdsamt2MFFqT0NCY1lQeW9IdFpSU1ZXLThabERoWUtWcXlfY0VkVG92?oc=5"
+    },
     {
       "item_id": "56fc86d710252c04",
       "published_utc": "2026-12-22 14:43 UTC",
@@ -34,6 +122,28 @@
       "status_hint": "Reported",
       "title": "نحو منظومة دفاعية وطنية متكاملة",
       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNNTVVTnVuczVuanRUeWZHdndsckItbkRBOExlZWNiQ1Y4czRUcWE0aFRUcEZ1UldQbE1EUUsxdENGSDNVbEducklDbm9uQ3BOdkFOVkgyNEI3NUJkV1RjYlF6MFg1MEdjcWRwZ0k1dmFneGN1Z2tfTi11UUpmMjJXS1Q0TTVzVWotM2VReXNQTnB0ZzdMTjNXTEhZdlZsUEpFdi1FM3ozQ3NLNHpRMkd4YzU1anVxekJLXzF1cW5ncy0xdGkxX1dtemtUSy1YUUpqS0gteTM0YkFYbm15SGZUTXBfNFpwbWhiRWdpT1hfbXNHNVphQV9FZHZ2UmxTYTB1NVVDZWJWNnNQY3NZS200M2lNYzc1cWt5cm1wMkdBdlBhTnUzdDhUVmt1Yzc4UQ?oc=5"
+    },
+    {
+      "item_id": "0ec772fe14535a36",
+      "published_utc": "2026-12-22 13:28 UTC",
+      "lang": "ar",
+      "source_name": "الجزيرة نت",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "في عام 2026.. كيف باغت الطقس المتطرف الدول العربية؟",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxONUxsejVCTU1Uc1YtbmlCVG9WLUVySWlKYTZySjQ0bWVtMmtudlQ0bVgxNDVkQ0ZoQ3NVa1htRVpEZFF1aXp0UmpyRGpNekJLR2w1cDh0RXNPODRTNDNrQmpjQzdFdDc5X2RmYnI3NnNjbkpMTlo2Y0JBY2tzblFnWnhCUGJIVDBCaHFrLU5nOGJwWDFFY3JyZlYyVDVPNmI0c3VWRVhOX0FwemdfYnNaQ2F6UDdWbVRNdGdxcVNWMUg1V3BEOElwdV9yRWZNTC1ab2tFUmY2YlV2UExPTkR0ME9OdVRTTm1STWdFS2F1U1BtaE1vd2VWZEhqTC1EdnB3VmZkYUFoLVhNX1lIYjBPc2ZhejJfUGdibDNhbGUwUzJEaHV4UFZJejVkMk9Qd011bzVGeW00eTljTjlXQXFPaEs3QjhSX0FEV0NCMnJoZw?oc=5"
+    },
+    {
+      "item_id": "baa5f0f1cccd21f3",
+      "published_utc": "2026-12-22 13:15 UTC",
+      "lang": "ar",
+      "source_name": "IQAir",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "خريطة حرائق الغابات في Al Marqab",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tUmdrWTN6NlYtZEZnVjJiOGQ1MG0yYWlhTHR5endtZFRIcUFLZFpzRzdZbkZzNVpXQjVVRGtCdThzLVJJZ0dmc3M3N2szN1pOS1BIT2V6eF9FVjlEamVNVXpR?oc=5"
     },
     {
       "item_id": "0b41b26fd898c84d",
@@ -102,6 +212,17 @@
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPTXUxcTdsOFcwVWNqQ041b0RodkxDcTBZSFV2VUdRVU1lSXpKZHFwUkVRUnhfUkVDdFExemVjVTdnY2hwZm5WUXpaUW84c2dYclA5a0I4R040Vk1VclJIdUZvcmp1dEp0QnVxd0VJY3JzWHZTb3NXc3NWbVI3SjlMLWhJQlN6R1VtamU3MVI4WkFHbzl4M195ei1jYlVrMkFQU3U2NHVqajRuSm1rSVk3MTcxYzZhaXJ2dGhZYWFqQmx1V2ZSN0NfSE1jYXc1MVgtVGg2bFl1OTFWV2ZfVkpNZ3dMOU03VS1tQ2Q0Tm1uS2g5UzBVdDVRT3ZWcnhuQ2gydkU3aWt3dnRmekgtTklVOFhEV3BKc1FyRDVSamVKd3NvMzNZWHlENTZpMDBtTzlXbGg0YWJGeTZ6NHA5emhJcUw0TWR2Zw?oc=5"
     },
     {
+      "item_id": "1ca7a1cb89b84dd4",
+      "published_utc": "2026-12-22 10:45 UTC",
+      "lang": "ar",
+      "source_name": "ElBilad",
+      "wilaya": "Algiers",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الطاقة: افتتاح الملتقى الوطني الأول لمهنيي الاتصال المؤسساتي بالجزائر العاصمة - الوطني : البلاد",
+      "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxNNzdFcTBPVEtKdEZrbldBdG1HeWdzVnNVMkZrZjd5d1JEMDByOUItUXczM2lzdVFTR2FGVVZ1YncyU0NyWElmQlBLX1ZMa25uQ05kNDdqTGg5aTVuaGxsVk83X0pKeDV4TlMyTHlVdHlKM0N0U1RISGJnbHRaUV81QzdGWjNjeFFjX3lqZmlZN25NTU1xS3dYdmxpVHRaWnVvN0JuMEswbWp5bVVqMTNvM2xJSHMwS2F0XzctQlJJYjlnV0RSY1lEd3hUazBUeFMzSTZHTTdrY2kySWpvZkM3RU1BY0J6YVgtZ2xTUFhUNXYzVWpRaEVYa2lXR0V6X2FZMVRtbE9meFRBazVJSm1LeDZ4SzdGaEJBSzJ4UmQwNWo4Wll0aFN2WkFMazRHNUh6aXU4elg5MUNGbmVhVkNxdmRBczVoQ1d1dndYalN4dUFlcUprMzBjbkMwdm9pS2Z4Mjgwd1hPa1prV095eXYzOE9KYUN4QmpXWXI2dmIxMGhvYVBtMWtNVUZJeU5NMU83RHlqb1gybTF4czhTeGhnQlVIZ21KdDQyLW45VHJ0cjI5aENaV29aMWFYOXVFOTdsSldZRVE3WkFBOTIyNzVnZ2hhaGYtZjNYZzZOanFWN2FudnZUb2h5UmxWTkpWNG5LWGpkdFFoRnRaX0xUbDZ4OHJmempENkZPM18wMVRuUVd4Zk9JS0lySklaLXQtNWk1NnRBUWpyc2NvcGFRU1hIMUowdUFkQ3NfN0lZaUJuMWtpbVBKcEJRYlJrUDN2RXlZRVNDclRTY1BDUnZJVm10X1JuYzFHV28wMk9sZk5IUTZwODlPRGc?oc=5"
+    },
+    {
       "item_id": "f786adf38858d469",
       "published_utc": "2026-12-22 10:18 UTC",
       "lang": "ar",
@@ -133,6 +254,17 @@
       "status_hint": "Reported",
       "title": "صحيفة عاجل/هيئة بحرية بريطانية: اندلاع حريق بناقلة الغاز بعد الهجوم عليها جنوب شرقي خورفكان بالإمارات",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByNVRxRDhJVmNqQU9mNnNMdlZsZXROWHlmZ1htWEJZR0RRT293ejFJMURxQXhkUEd3aGJR?oc=5"
+    },
+    {
+      "item_id": "6ffe33f1d83f47ef",
+      "published_utc": "2026-12-22 08:49 UTC",
+      "lang": "ar",
+      "source_name": "الجزيرة نت",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "برشلونة ينتصر على أتلتيكو مدريد في معركة جوليان ألفاريز",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPY25zTkxqUmZYV0NlX0d5dmxWanFmX3BEQ3VPa1ZYMFhMQ0J4R05zVERXM21IeHhHR3ZrbkNQNUkwWVlmY2x5RC1uV2tXVWowRzdZaFpTYk5ibDA0YVBycWh6a0U2TmpiWDNXN2FDYzhSaGN5bFRZWi1ic0RlSzJxZEctMEdXbzhSQUJOcjNyUVVLXzNJdWJoWU5SbU03YVc1WGJzY3hTXzZER0llWDJucW9DUFlhSHUxcTlWd1N4QmpzenFKVkY5TUVlbWJDbjJ5aC1ZY2haQURiek5zSDVzMTVVZmpQNnZJck11bUt2eVlOZ0lOemxpQnpEc3BDTks0MURFVWE5Y1phRElaS2NPWC1jNWpRNmoxeG1RWWF0QWhrYUNnMmFtZXZWU2p0NUt1WHJSbWJMd2tsSDNhTUZWUlFmMS1uWjhPdE1yU1JfbjljSFRGOFBMT0ZiSQ?oc=5"
     },
     {
       "item_id": "1b51022622b4375f",
@@ -256,6 +388,28 @@
       "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPRV9GaFZERTM1WEN6Q1JsSFVLWHZQRFlXWUxvTVAxMFhLUGR4anZmdmNrVklVS0NDRUtiZzA2cVBXd2dvVHNURG11T1JkempmeU1MZ3Rwd0RUcW9YMmswTDJqRWlUb085TkZnSEE2cUpHaXVzTjFKX0lBR1lpcXZtUThYS2d6VHlIZkwzOXZnSkU0alRnNWlwSmFQWF9QVUpuWXZxZ0VMV2thTlM2eWdLeEJoUVpkLWNNRFlyZ3NVRzBZVm51ZjRFR3diUndWdElPclhDQnNMQUhuSW9HSnV3bThiY3htVWlEWmJSdUpYYlZxZ1VZU0JDWS02S2VTbmZsQ2dsTXNteG41bWRqV1pfU1lnU0tUX3N0bkdtY2MxVDZaZUluQlRJU0pPa1JWTFRqN0dQbnRsdkFZZnVqbjM2aXJhaDVnTGxSczQ4RA?oc=5"
     },
     {
+      "item_id": "e53e22fe3675646d",
+      "published_utc": "2026-12-21 19:01 UTC",
+      "lang": "ar",
+      "source_name": "أخبار دزاير",
+      "wilaya": "Algiers",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "هكذا أحبط أعوان الغابات مخططا لحرق غابة بوشاوي بالعاصمة",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOYlhkcDhISWJRUWV4dk93ckJPSkdORlhVUFBGOEpvei1wTUNvTWtPczNrV0V2VVYzckRxaV9fTzhLY1kyWTh6RG1ZNXVrZDhKTVhXT3JaaEo1a243Zmw3TWltM2ZiZ2k2SDVrV0ladEprNm4yQkZfa2U0Zkw4NXladVZYSXcxV1VUblFQV3hEbVRjUGx1eDk2Z0ZlNkwyOEFqRTkwWVlvT2txSmJvWHhNU3BnYk5jV3ZQNHlRd015RGJ5MVc2WFZIZFZDMl9tMGhRemNNTzZBOGVzWUJxQ2lMSVY0aTVXbnhOU0lIR2VwX3UtNzFUSmZIVHR2SFVrUFFWaWREVk5vNUlDOS1YbnEzYlJqOHJCekhjTDFPN0ZnM3ZhNEc3SHNaMlQxUllhdzFEVjFPZzJhTjRkRDJVaExvOEJhNjg?oc=5"
+    },
+    {
+      "item_id": "085f0bb718d08f00",
+      "published_utc": "2026-12-21 16:34 UTC",
+      "lang": "ar",
+      "source_name": "Radio-Canada",
+      "wilaya": "Jijel",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "[تقرير] كندا : تواصل التضامن مع متضرري حرائق جيجل في الجزائر",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOcGxjSzVpSm00Q1FiQWtFWG5pZ2JLSUJ3TlJ4LWRHXy1mbzZhYXdsQWQ3TXVrektPdWd1dzQtQ0U3eFloZ2NkU1A4MDN5TXlDMUFjbDdZZF9HSVJvYjBRS3BFVktqVmZaXzJ5V2dfRGR3ejA3VVBydGJlaU9yT054QWxtSjZtQUwtbmdSUGNObUZ6RUg4SnNZZngwYXVTZzRqRUNyUEFrQlhHWURjWmZ1bzdKLVhiSVRyN0xuUWtxM2lkdUFGU0VvRnRkVWpiQjU2T2MyZmxlOHI1dDFvWW1INVRWRnhHNG9kdUtsN3o0X0d2cTgybzNGU0RiX0JDNFBkbUc4WUlOcHJmYk1ManZpajZ1M2VBS2x3ZUJRWENEWTc0Nzhub0txNFVqVDFobmFvcFJsT05RbUxTYjdUaS1DQi1oWFZNT1JLOU5vdzVZTTN2UEtCbHhZaVZaSUhTZw?oc=5"
+    },
+    {
       "item_id": "18a4ce5030d6cdd5",
       "published_utc": "2026-12-21 16:06 UTC",
       "lang": "ar",
@@ -342,6 +496,28 @@
       "status_hint": "Reported",
       "title": "Assurances en Algérie : 149,5 milliards de dinars, la facture colossale des sinistres à payer",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVUFzZWZ2R3phQmp3V3JNVEthcTJwVnA2aDBmQWNIQnpJcDVGYkNuYWJ0cnR1eEtEWlRYQlVzTU9NUmZiM2JaMGljbEtBVWNFOE14Q1ZlcWxmdzJHOE5VVEdJRURJVVZOVkdpSTdZS0hhU3EtX1hYTjZ6TFhJWVdoUHhxUWpaVC1vbGxfc0tCNU1jT2ViTGpVR1B3bWE1eWJWaUJWMGtnYVlpTVQ0ZzJXanY0UFUtdzBzcHc?oc=5"
+    },
+    {
+      "item_id": "59ba205c0bff9cd2",
+      "published_utc": "2026-12-21 10:32 UTC",
+      "lang": "ar",
+      "source_name": "El Khabar",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "نحو منظومة دفاعية وطنية متكاملة - الوطن : الخبر",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNNTVVTnVuczVuanRUeWZHdndsckItbkRBOExlZWNiQ1Y4czRUcWE0aFRUcEZ1UldQbE1EUUsxdENGSDNVbEducklDbm9uQ3BOdkFOVkgyNEI3NUJkV1RjYlF6MFg1MEdjcWRwZ0k1dmFneGN1Z2tfTi11UUpmMjJXS1Q0TTVzVWotM2VReXNQTnB0ZzdMTjNXTEhZdlZsUEpFdi1FM3ozQ3NLNHpRMkd4YzU1anVxekJLXzF1cW5ncy0xdGkxX1dtemtUSy1YUUpqS0gteTM0YkFYbm15SGZUTXBfNFpwbWhiRWdpT1hfbXNHNVphQV9FZHZ2UmxTYTB1NVVDZWJWNnNQY3NZS200M2lNYzc1cWt5cm1wMkdBdlBhTnUzdDhUVmt1Yzc4UQ?oc=5"
+    },
+    {
+      "item_id": "7e9b6aea3d2487a4",
+      "published_utc": "2026-12-21 06:52 UTC",
+      "lang": "ar",
+      "source_name": "mithak.com",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "الجزائر تعلن الحداد 3 أيام بعد مصرع 12 شخصاً في حرائق غابات واسعة",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQYkN0UUhWZERTeVQtaUkwTWpMVzRrTjM5a0tmWlJpNHgtZDAycGFCcDhTTkNObWF3a0R3V0x4RWctc0l2Wm13aHppMmhLaEdfQngxVDZycVVvZVdTcHdyTEVVN25WV3RVU0VfYWZjem5oTW8yMDZYVi0tZmtBdjRRMS1pZ01GN0hyUXZYQzhkaDAyRmNhTk1KQjNUYWx2NGtxZE10QTk4MThqdjA3dk1tMmk0NEx1cHVJMHcxeXAyYkt1eW9ua05CSUcxTEhwTjVDMFRxeFNWMjFZcFhiaklmMm1FMVVrSGFuM0Z6SU53VURCSUFYLTB0S1REZjNuN0lKRmpPZVNOYlhRdXF2NWF4OEVITUl5a1RHRjZrc212enNmSUhhOWpObG5MbmZlZWs0UkRrVEQ1d2ltUDVYcHc?oc=5"
     },
     {
       "item_id": "a93ebb320970b918",
@@ -925,182 +1101,6 @@
       "status_hint": "Reported",
       "title": "Air Algérie réceptionne un 6ᵉ Airbus A330-900neo, baptisé « Ras el Afia » en hommage à Jijel",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXdCNXF6VUFfd054WTFCazVNeUQ1UUdnd0tleHp3akVEd3pKUzhKa0trdEFodnNudjdXempkWkRaNEpxMzlHR1RDT0J1RG11V2syME5JMWdiMGVnZFBBQ0g3ZHVkU1Y3SG8xQXFkOE4yXzh3czJwcXo1TVBUVWh5aDk5cEVCc2JjT1dwWlNNYkptQlRQYnViTXh0T3BwaEQ4T2VhdjlsdEtUcGxCQUtiZHZmdlowS1B5b18zdXJRaVBMUQ?oc=5"
-    },
-    {
-      "item_id": "1ea459e6f9f30148",
-      "published_utc": "2026-10-17 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Algérie : 37,5 milliards d’exportations d’hydrocarbures en neuf mois",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMTV5N0lfeW1aWjhORV9mN0NNbnhHVnpkQkZfNVB3WDRJV2ZtdWpVSnc5ZnpRZ0V3RDEzQXhpTWRURUZ5Q2dRaV8wUjBCVURkOFdHak1OYUNPMmFUMjkzV1lweGdiQ0pYZGdjOWhtS1NwUHlMZ285VThZNEh1UkQ1N19obXQyRVBRdjIxaFJ5THhMMGdscGdj?oc=5"
-    },
-    {
-      "item_id": "744826cf0485990e",
-      "published_utc": "2026-10-17 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Alerte pluie et orage en Algérie : les régions concernées",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenRtUVFTM1lCUE1rTUhqSXRuRWt1c1djc1kyRDF6YXptNGY2N01hUkItb3RFWkI4amhfSWtHc3NSZ0FhWXNKVkdOaUhBb1dXMURlWWhaeHJiZG1Icmp5VUJTLVRvM29FZEhWaUpEU2g0bnNSQXNsRmRLOHJ2Q2ZOMjZlbEhUbWc4bl9Xcg?oc=5"
-    },
-    {
-      "item_id": "0ac6aa712fa37a69",
-      "published_utc": "2026-10-15 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "VIDEO. Incendies meurtriers en Algérie : le MDN dévoile les premiers aveux",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNamJOTkNFQ2dvamMzQjJGSWpFWTJKTUtjWm1aMXpTSDRXOEowdjJ3Vl9vcHZ3b3llZkF0SVA2RldQSXp5dUowQ1R2bURScGRyN1FBSHZxM2VYNkVlR1VLMnRGc0RzVDM4WjlYbEd1bVpHSUlVQUF0c1JVOU5XQzNLQkk5ZVRyM19sTnYxN3hfaHg0ZE1BX3htWDJQZnREWDhmVFE?oc=5"
-    },
-    {
-      "item_id": "3da52c02945ca86f",
-      "published_utc": "2026-10-10 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Robotique : l’équipe algérienne décroche une médaille d’or au FIRST Global Challenge 2026 en Corée du Sud",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOU9rOXZ5Z2Zxb3p0a05WS0RsVGttaHhPcU1qcElJb1NLcUxwTXNFNFNaNXFOdW5Ibm5YcFo2RVpqYzRmQzdwN0RsZUJXS0RsYkxXMEhsS0xLdmZ1Q19qX3FULTNBSmxJZlBsaFBUelh4aFR2WmgxMS1sQzlmSnNxalppaVFfTFN6X0lZY0l3REs0QV9kX1BTYk9uaDFBdG1nNER1RHBqOGxDNFZoMkNZeXg0Nm5kd3NuODQ0d0EyQXFOMG9xeF9kZzNB?oc=5"
-    },
-    {
-      "item_id": "e9bd188b06cf5db2",
-      "published_utc": "2026-10-10 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "Jijel",
-      "fire_type": "Urban / Residential",
-      "status_hint": "Reported",
-      "title": "Signature d'une convention OPGI-BNH pour la reconstruction des habitations endommagées à Jijel",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaWV2MXJVTXVCSmE3azh0MTJPYUJadU9wNlhjdzJVNkhsTjc2RDNSOVlEMmRJR2R4LU5QTG9LRU5oNjR3cFlrRDZUVUJGbW5INE9WZjUzTzFEelc5WWQ4ak5FR1NPQ2FlemhLaWFRdDRFbFM5ekhQSXFkM1AxcEl0ZDh4RjFrVjRpX01ITWl4R1g5TzFVN2szQ0xFOXlRMS1xUlVlZHpldFdwa01zczB2MDR6MkJsaVV5ZU9CUGRUVkJwVlNfSXprTy1lZGZXWWNVXzRuVWFKaUo?oc=5"
-    },
-    {
-      "item_id": "ef04199b9f9ea204",
-      "published_utc": "2026-10-08 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Nouvelle alerte pluie en Algérie : jusqu’à 50 mm, 26 wilayas concernées",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUmZZZjFMZmRJLXduc2x4NWg1TDlxV2g4VDhKUTFhVExLOHY5SkNkMnB3STE3R1JnMDZsckhSWHN6eTc5Y29oeXVFb2hsWHRRTllfcE1BSW8wZ0NlUmc4ZFNZVjRJQWdCZnh0VkJsU1E2WHZ4UlE4a0JLbkhzNDhQWXNNME9LME1qUFY4aVMtaldhZDM1T1JCMWE4OW4?oc=5"
-    },
-    {
-      "item_id": "82bd62762b0f74c6",
-      "published_utc": "2026-10-01 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Vehicle / Transport",
-      "status_hint": "Reported",
-      "title": "Extincteur obligatoire en véhicule : les amendes officiellement suspendues",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcVhZYmNhTFU5cDFHZWxSZHVuM0JXTGtVOEVER1pjUmhidE40cFVpNkJhajk4ZUJQYWJfQkRsVWZFNm1OU3BNX2ZjaVBmcndUOUxWdXJvVmFNUGJzS1V3RVl1T1FGT3Y4RGg4eDM1UGVqaEJVaFNtRXAwRFVtblZ1SnZCSXBhQlhWN29adGpOUWVuQjB0U0hSUkJlSzgwNDF0VjJv?oc=5"
-    },
-    {
-      "item_id": "ec919443ab5bd577",
-      "published_utc": "2026-09-29 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Boufedeche préside une réunion du Bureau de l'APN",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOczM4WHl0R1FKNXMzc3YtYlBJLXQxdGhGbWpoazVoUEI5UHJkdWtsUGZJVDluaUVlYjk4M3dzYlNtOHluMnRzZk4tZkF1ekplSnpIalpMQlEyYVFoZExPZm84aldFSldYajRIdWZKaGZac3NaSk11bXBwN2hPSDZFLXUyT0hKM21xVlFLZzFjemJrUGhXNzdiRC1KZ3JmYlVNdG9vaEVOXzY4bkJf?oc=5"
-    },
-    {
-      "item_id": "037a95b7ebdfe849",
-      "published_utc": "2026-09-27 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "Jijel",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Malgré les incendies de Jijel, l'artisan algérien Nabil Gamache fait briller le bois précieux à Marseille",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWk5ma2xJNE95amMtQkNBTF8wdVAyN240VWFjUDJEekFmNzdmZ0lDcjN3TzZ1U2g5RkduSTQ5aGFRNEFxSWVZYVZSSDVVbTF0MG9POTBkb1V3UU9MQkZyNnJ4VnRMWU9MeTZMODVHcWhMWGpGSVF3aFRzeE1ESlJZS0hMLWlXWHRRNkE4dEV2Z1FWZmJRd1RZUjZBdW5uMUxfVEJYaGVVX3NIeWF1V3g0WkJscXNpdEtvYUgtOFYyQXZGaExScF9FTTlnQ1E?oc=5"
-    },
-    {
-      "item_id": "fb987ebfd1064ee0",
-      "published_utc": "2026-09-21 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Rentrée scolaire_ près de 12 millions d'élèves (2026_2027) | Algérie Presse Service",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjU1ZGZvUEN2UFgza2ZBcUtIQ2tPaVRkS280NjlzeHRSRnViMGRYMmZjOEVScnlHSDhNNnF2WVdIY20wTEdDeFJmQ3FtMEhKdG5SbVkwd1h4bHc2MktQZUhhcHRJRHdKU0ZZcEprdlV1eVNiblZYcVA1X2ctMWp5clhpai05M2IyalZiU2JQZXc4UmJzS0NFRktJZEl6SVk?oc=5"
-    },
-    {
-      "item_id": "73f313dd37c05e6c",
-      "published_utc": "2026-09-21 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Hassen Khelifati, PDG d'Alliance assurances : « Il faut réconcilier l'Algérien avec l'assurance »",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDJIM0pmZXRWcGNGa2tkbm55bnR5ellVZjBjY3JHU2UyVUd4Qi1URUhQYVhDcWRCdUJmQllISW12Uy1DQ25NWEJfRmIwV1FMS041X1RzRXdVUXo4YmlZZ1VvSHVHZmpwV2M4MTRQSVZYaURObkQ5Y3drOW41Wjd5WTFVeUpEcmVTWS0wMkI1RTZLTlFCdkVGVFNudDg1NU5sLUdUNnhyYjlFX0Z1ZERjTHNvd0J0VFk?oc=5"
-    },
-    {
-      "item_id": "b578e0ecd0851d82",
-      "published_utc": "2026-09-21 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Toutes les conditions nécessaires réunies pour accueillir près de 12 millions d'élèves | Algérie Presse Service",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdG55eXZ2MFViSHhGa0Q2cGFTWHhJa2h1TEQ3ZWhXdkhKNkV5Qm1wMXZ3elNpU0g3enpPMDAxOXloRVo5VTBlcjZTakFyMGVFdGR6UWdyeFhnWUl1TVVTYVM1TWJ0SXZhQ2JUQjl3UjU0Z1Bib05rZXVKb1c3cXNEeDJlOVcxNXFvQkxRX01iY2ExVnZ4NkRRdFBFQkFWLU1abTRIUm5tVFRZMEdtRjg4S1hvbWJUZXlVYkQxb0Z2UU5QWTBMNkxpaG96TWxsSkZsNjdQOUVHQWxhaWU2cWk5dUpBM1M?oc=5"
-    },
-    {
-      "item_id": "f979eba03e99ff10",
-      "published_utc": "2026-09-21 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Hattab préside une réunion de suivi de la performance de la CNAS",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHFiSEl3WHZISFBRdXJEQTAtQ2FEaEdGZnFhTFZiaW9PMEFmdHpady1naHdJRHVhRGJCdW9RcWdGX2E5NVpFQmhFVGVFbkMwT29BLVYxZldkZUxlNXlQbldtWmVuWEFMWVY4cThudWctU2dLbnNyRTMtRlg2WVN2MWFDRmlsZGdqVnFOSWlueFFuTXBvX1BVaUtaR0xiODRlWlNwRVNQazFuc0hkTFZ2WQ?oc=5"
-    },
-    {
-      "item_id": "c35bc8dfa1c04a34",
-      "published_utc": "2026-09-21 07:00 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "L'ensemble des établissements scolaires dans les zones touchées par les incendies au rendez-vous",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNVMyODRDTmdyaDc0TF9ERzJYdG1DN2FnRjQzcl9lQ3paemNpcXlDTjB3MUdPTWhkbUFZV0Y0cmVNSG9saDkwZDJSYThzZGpRWHJCVW92MmRCNjJfdFNGOGFQaTNCVzhNQkloQXhsbWxwZlJ1QVh6ZElZMjg4dVFYT0ZlakVjRXc5WG1GSkNydmsxNlFDR2pKdEpkSkZwVFFESkFkZjZvRGN4Q0lJenpkTjYyX3V3NUdkOV90NWEwS3ZBYl8tdzRQUWd4Vnl1X3RLR05VUUdCTG96U1RkQ1lhQnNtcno1REhUYjc1dE5sOXlNUQ?oc=5"
-    },
-    {
-      "item_id": "2e0443311972d397",
-      "published_utc": "2026-09-20 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Catastrophes naturelles en Algérie : Hassen Khelifati propose un nouveau modèle d'indemnisation",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSHdtWnNBWmJZMDlId0k3ZVEzbmtyUUI2WS0xcUZzMUo1Z185SUtja0hoSlNMcERxdUl5bTI5THFlZ2R3V0pkMHpDS3VmUjZDaE5mWFlueW5mNHhIeUVGVFZDV21DQkFWYnZkX2xnY3lnWGkteDVfQ04weXVWT05OejRISkY5dFVHd0ttR295UWxwVkFTbGxyR3dJVEZ6c2dOeWNTN3pDYWczb0pfdWpCYkVDc2EzTXduX1RwU0RB?oc=5"
-    },
-    {
-      "item_id": "8988b98366810e2d",
-      "published_utc": "2026-09-10 07:00 UTC",
-      "lang": "fr",
-      "source_name": "TSA - Tout Sur l'Algérie",
-      "wilaya": "Jijel",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Incendies de Jijel : neuf présumés pyromanes incarcérés",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTU9WREkxMzBYWkFDMW9SRnpxcWkwbk9jRXF6RVhNNzRQeEhiQk1wU25OTHlJZS1kbmlvVTJXd1U4SGlPTkNReDdxSU1aVTdIcU1UVGdOd1FldUFJanYwTW5xRHZmY3ZRcVZGYUZTdnVKVU5yMzhkMjFmeFNzb0Z3Vkh4Z0dUbEx6emc?oc=5"
     }
   ]
 }
