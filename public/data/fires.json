@@ -1,7 +1,40 @@
 {
-  "updated_utc": "2026-12-23 14:42 UTC",
+  "updated_utc": "2026-12-23 23:40 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "aa29014991f64f7f",
+      "published_utc": "2026-12-23 22:34 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "عاجل.. اندلاع حرائق في 4 ناقلات نفط بمضيق هرمز جراء اصطدامها بألغام بحرية",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9hMlJjTklOel9iN2diektCdVJRWGFaV19uSHBkMG5fRUxCbldjV3p0Vl9EX29raUxvSS1tcHZBTGExZU5J?oc=5"
+    },
+    {
+      "item_id": "7c93dca244143a03",
+      "published_utc": "2026-12-23 15:46 UTC",
+      "lang": "fr",
+      "source_name": "وكالة الأنباء الجزائرية",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "Attaf s'entretient à Moscou avec son homologue soudanais",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjEzMlNuXy0taDB6YWFMSmhwZUk3d2tzOXlyNWdWSWJZSlkxVWwxTWRRVXhUSGp3LUpyWnJJLVhlZU96QXh6eTlaRC02LWVnMXo0eFNVcVA0aEpJRFNRZUtYTVZpS2hoOEM1NmJLeGpkd3kwMkoya0VPeXFIR1M0eXJsenFCcnFmbkduVGtVU0d2Y1B6Y0d1UkFKbVdYUDkzQ05zN3V1a2xhSzBXNDNyZDJ5dUlQZw?oc=5"
+    },
+    {
+      "item_id": "23ed0f4611859adb",
+      "published_utc": "2026-12-23 14:26 UTC",
+      "lang": "ar",
+      "source_name": "الشرق الأوسط",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الجزائر: تعبئة ميدانية شاملة لمواجهة النيران وسط تساؤلات عن أسباب الإهمال",
+      "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxOQl9UaXlKTi1VZFlqdEg5VWs0X1ZybHRQVUNWT004RFBqTldoU2Q1U0ZmMHhzSHFOTlhUS3F1YTJBVlNlNXFzT05ueWxCajU5eDVaazJPcFVZeXRWWGFJSjVHWHpsQ2xkdnNRTC0wVUFUcThDMUt4S2piZGV1RWZiTGNSMEpBVHlCa0lKRUdvZDNLQ242N1F1NlhMdUwzZm04TjB1X2dweC1SNVNzWmdzZks2Nmlldm9mS09qQ0JPR3ZVUWtBcnJkbGpEbnhFVmg1YjRjWXlhVDlWcVVxVTdBblc4U3kxZEdZNlh2alZkSGlfbHQxQXZjSmlfMnZKU0lwQ1VfYWhEdk1Pd1cwdkpVSHJuRnlzOGVYSE5vYVJtTThDbTJtUXRpekJKOE1jUEx5dF9YS1F0ZmgtX09tTW9EOHpJdF80NHppOHpxdV80Mjc3cnFBQ1g5S2ZYUklzVUxqVU5KY3NxSmJXX19UQ0tzQ0tlb2Z6Q0xkV0FxYlM3Y0t4aVpQSGRLVW81VUl3Mm00Rkx4VVU3cHRGYlFlQUdXczVHRUx2SlBKRjhlU0tyS2lEMlM0RTFpeUdQN3hVSDctem43cllmbDdpZkVlemM5bGExbnVSYlRmbklDb3BRdjVPSlp4SWt2WUhDUnJvNDhjeEVQUUVDbzlrcWlaT25DN3A3RGhlOWxndDF5b193ekowcDRHZU5SbnpiMFk4N0M3Y1NQcVFnQ1BfRS0xVUFaMGJtVDJQaFdLQTVYVEJTN29MZmJWb3JLQjQ4djdwVU9MUG9oYlZJUi1JdWJqcTBETEtBQUlQaEt6cXpHWmpEeXFNN1R5WmdMcGF6YkxZdjFuWmNPZEVYUk55R0l1TjMyeFktRlRHdG5aa00xM0JNdEoyNTREajM1SHFFRE1NR1Noc3p3MGZaWnFkSlhFVjctWnZR?oc=5"
+    },
     {
       "item_id": "13cd40c09828380d",
       "published_utc": "2026-12-23 13:33 UTC",
@@ -531,6 +564,17 @@
       "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQNWozaDZaQlZFRVpIcUNISV82Um9BVmdaWTJ4Nk9YWnhwXzZLM2lBd0FXeHItZTJMS2s0QWdxOHJ6RnVPQklXRjhIWng5TWtZVFhkb2lydjlPQWdPbUhadHlaU3NLNmZOZkZiRnduSjZ6VUVjM0JwbkYzRWdFVkVzZTBOb2dHQXhlSldPMnkzOWpNR0FNY0h5Y1JiTDFiVUl5WXU3SDYwd1g1V3IxMlpPUVFkcnpBdUZWOVNOTHpteXotNnAtY3llSWZwXzVCNFA3cVJJZk9aVmZBZ1Y5MjFIMEtmZkNfT1A1MTZKRFhKQ1kzYnVSN0dFM0JVXy1iUTdhd1VOSEJ3Zk1ITFlSSm5ac1VkTUJEeWJVRFZjMENjdGwxMjlyRGYya3ZGMU5Bc2JYMVQ1V3E4QzAtX0FwT18zdm5UVVE?oc=5"
     },
     {
+      "item_id": "86aae14207061bfc",
+      "published_utc": "2026-12-22 02:47 UTC",
+      "lang": "ar",
+      "source_name": "ElBilad",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "موبيليس يدعو زبائنه إلى تحميل تطبيق MobilisCare والاستفادة من 6000 MU مكافأة ترحيبية",
+      "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxQTzgxamlOUUNQZ3NVSEM1Y20tRzQwTU9QNW9FcUhfVVEwV2IyVmFId0lDa0I5WFRSVkNESnJsM2pUczRWekJ0ZXhhcGtGNWJTN1ROZ2NUYUxoM0hYMFhuTmt0WWN5d2RtUGFrNW1LYlAzX1A2STNiZWNDMnhucE1Ya0o5UVVJdldLYnNqUXR6SjFSOEItTWpURkROMXc4TWVYZUF4VnJiVTA0a2s2bVFOdURhMzlkN3Y4R1FYYklZblhXeHg5OW0wRmwzNHBuRjFvWWkzajJDdXAxY09NbVMxLVRaQUVZVXI2VWFPUi1KaVljeEtXRVBka0V1d2hUTFpEcHpjMnctZXVLa0FQUzlINkNaUmdYaU9xd3ZDb2xONWlPQ1dfZGJxRHpoeEtWdVRZQk84eWJqZWxUTE5Zck5nNVRBMXRPV2R6b1FOTUJaQXRnYTAzY3pKNFNRbGlhV095bER0cFItMUM0a2VoOWR4Y2x6TFg1bmJRTy1kUXR0NUh0emFMbk5iZXhfdWM3dGNhZE1BRlR5UUF3OG9QVURkQ28tbDFseHZFN0xqSHl2RFV2VFpid09kZnVOY2lpZDkwVDUxdk5teGVpcVJjYVd2Y2NZVmtWQ21hTkVyS3FCY0ZRck50cVBoY0g1V0hqTmpITjdJLUZ3QmcwWXZxbThoYWpfOVRsd1hSUk94aGtrX1RhY3k2WUhSS3l2cU1EaVhhT3U4cHRzaWJVajl6QmpYbU9Ybm5Rb0MtSzNmdmluRjEwQk1temNGV2oxSnUzZWJFYVVFc2MzMWdldFhmTElLeGhTSUxZSjlXaVl0NlAtNldPZ2xCZXVVWFktMVpGcEIxX3h6Zk91TjYzcXhHUkhaZUtyMDZLb1ptcjFMSEFR?oc=5"
+    },
+    {
       "item_id": "f8198b2c6c47c524",
       "published_utc": "2026-12-22 01:08 UTC",
       "lang": "ar",
@@ -1057,50 +1101,6 @@
       "status_hint": "Reported",
       "title": "وفاة 14 شخصا وإصابة 513 آخرين خلال ال48 ساعة الأخيرة",
       "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPcklUQ0NjOU9jYmxPZ1pjOS1QZE1kOVNiZFZwOVQybmE1dzJSazVkNUxrVmdDaG5KZk9LdkdyMi0wN3BkblBRTzc3VFNHQkxsR29QRHQzZS1OeE1OVnc1TFVlNnJUZVJzZklDdkZfTzRyQTQxaXRYMktObVh0bWdtUDdLaFFVdlNXNFQ1M1NvRnBVbTEzcWtkY1FMZ0VvYUtBOXNKYkM5N0lLSThwNERGMGRLUllaTjJvNWVUWFRfTWNWTVVKLVZ0UVZJcWlDdjNaMjZibEFmQ2t0ZFBIQVZlczFDUTZLZlBHUlR4Q0tiTF93cFZhcHAwNzhSMFRzcmViVF93TzJmSmlKTXdFeTZKN05lZDVESGhzZm9iYnFhSGtiU1hMbFYzR2hWWXItX0hwTXZ1Z1Awa0Y4dE44dVRFT1M1V053d3VCZ1JpQWhLMURXY0ZCbnNWUWJiSHJqX0Qtb2dtTThPRzZpX3lFV3NHWG16RmJlZ0FpV3ZmZ1MtdW1sR2xodlhYR0tDd2dxSGdFSkRLRVNENXFLUjFDRzVOM2Z3d0JIUUhwUElHeXk5eWJLcDJj?oc=5"
-    },
-    {
-      "item_id": "672bd24fcf1177ff",
-      "published_utc": "2026-12-19 09:24 UTC",
-      "lang": "ar",
-      "source_name": "أوراس",
-      "wilaya": "Béjaïa",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "حريق تيشي بولاية بجاية.. الحماية المدنية تسيطر على الوضع",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPLVZlZWp4UXlBOVB4b09IMUJWOC1VLW9SN19PYlBKcVJTbnZ5NDBxM3ZzbDlsZEdOeHRnMFU5SThpUEg3Tkk3cEhKbHRYaWZqb25ISUJnZlNVd0NnUXpOQWN1R05ZNTBBUEFnZU52YkFEaEo0X21SaHRWN0ExRVFOOUhtRFQwX282TkhwczFsRl95S2h6TV9JdGxTdDcxVTdCYVhJeVpvUC1HXzhKaXR5bFZQemdSUi15WkV1NUxmZUlLWExvTi1YaXphVnU2d3RXbjJjLTl4OXU5WjJDWWVveUFpc2tSZ09iLS1KUkJWZUZQUjdEVDJMR2NtX2pBSnEwOFpweXdZS1ZtcDBCcmY3OTNyb3JMSnpxU3h2SnJRVGR5SU16U3hrbmgzUG5EdkRGUUJlcGo4YWo3VnUyVndZQ3NB?oc=5"
-    },
-    {
-      "item_id": "f7c8c624f0604f17",
-      "published_utc": "2026-12-19 09:22 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Extinguished / Contained",
-      "title": "بعد إخماده دون إصابات.. اللجنة الهندسية تكشف نتائج معاينة عقار حريق مطعم السلام",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5iNlVqTDNUcGVSXzFLRml6aFlYUm9Ic2RUWjZTUFhhQWpQLXdpR3VsYXFrM2FSUXpzWXh2anppVFdyT3pt?oc=5"
-    },
-    {
-      "item_id": "969b1efdf9c03c3d",
-      "published_utc": "2026-12-19 09:13 UTC",
-      "lang": "ar",
-      "source_name": "IQAir",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "خريطة حرائق الغابات في Sha`biyat Nalut",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWZHN5R0FnS3pNYWNHcW9qX0s0QkpYLUpDQWVGSVNkZXYtZlJvTENfNjUxbDVCTXZPTlJLRHJ6TVpHd1FDRFo0RlNuWW1RT205Skd5OFZpaHlBTHhtNFNGRnk0amNvdkhVSUE?oc=5"
-    },
-    {
-      "item_id": "3bb1567fcf14c0fc",
-      "published_utc": "2026-12-19 08:30 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "بسبب الجفاف المرتبط بظاهرة \"إل نينيو\".. فيجي تمدد حالة الكارثة الوطنية 30 يومًا",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1XNTJ1VkV2aVlPaDFiVDdRQ21GX0k1NUFjdmpoNmVYUkY1M2ZjY3hTbG11WGkxbFY1T1pvZG15UzNTX3dS?oc=5"
     }
   ]
 }
