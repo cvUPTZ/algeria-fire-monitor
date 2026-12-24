@@ -1,7 +1,95 @@
 {
-  "updated_utc": "2026-12-23 23:40 UTC",
+  "updated_utc": "2026-12-24 14:42 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "c11f3011ee33e64f",
+      "published_utc": "2026-12-24 13:03 UTC",
+      "lang": "ar",
+      "source_name": "Ennahar Online",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "من خلال تمارين محاكاة ميدانية.. الحماية المدنية تعزز قدراتها في مواجهة الأخطار الصناعية",
+      "url": "https://www.ennaharonline.com/%d9%85%d9%86-%d8%ae%d9%84%d8%a7%d9%84-%d8%aa%d9%85%d8%a7%d8%b1%d9%8a%d9%86-%d9%85%d8%ad%d8%a7%d9%83%d8%a7%d8%a9-%d9%85%d9%8a%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%ad%d9%85%d8%a7%d9%8a%d8%a9/"
+    },
+    {
+      "item_id": "74de8c22dc540e95",
+      "published_utc": "2026-12-24 13:03 UTC",
+      "lang": "ar",
+      "source_name": "النهار أونلاين",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "من خلال تمارين محاكاة ميدانية.. الحماية المدنية تعزز قدراتها في مواجهة الأخطار الصناعية",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOTFVidU9pa1ZRcXlHc2RRTURTd0ZSTC1LTFRMSC1ZdDFDY3NJOUJReE13OFJuVUNzUFVCYWx0NmdGTzFfN0M4dUo3U3QxcmkybElLdVZXQXd5WGxfRlZGNWM1bnJGVXlGTGlQMC1qS0pLclUya29GaXJRekZVcUk1REFRdVBwYWx4NUlDTnR1Q1JDVlBKMkZ1bnZ3NExUWkZpRkVNNDRmSGFVeVVJeHFsdEtXQ29Mb0NNdVVQU3RuSEtMOUt5b1pxcUgxX0FlZC04MXc1N2Q5SlJIVEt1VC0xdE1iWXdGcUt6aWJycE51cEt1NklKOVNBb21wY25DQ3NPcnBYRUgyWnJyb1RNdGlZTTJTWUZVVktkWmtua3ZQTWIyS1FqcHRsSUJhald3bHBRcW43MUZJa3JIZ3hkOXY0UWE5Q0E3OTN4RjVPMA?oc=5"
+    },
+    {
+      "item_id": "a6132b24b5d8f5e1",
+      "published_utc": "2026-12-24 11:20 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Urban / Residential",
+      "status_hint": "Extinguished / Contained",
+      "title": "دون خسائر بشرية.. إخماد حريق اندلع داخل منزل بمنشأة القناطر",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBQYTlIczRNQjgyN3pLeFRZTUt1T3Z0Q0VsSjNPb2owRlpPSUpWZVAwM1dnWFBIZl9vUlJyY29lY2lQdmgz?oc=5"
+    },
+    {
+      "item_id": "b0a3d443849a0358",
+      "published_utc": "2026-12-24 11:20 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Urban / Residential",
+      "status_hint": "Reported",
+      "title": "الحماية المدنية تسيطر على حريق داخل شقة سكنية فى دار السلام",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE15bnM0VGROSm5xcHBMcXdpRnBYWUd5amtMUkt2aXNqT0Y5eW8wS2J3ZXN2bjJmTm9iV08tNWtvVnNjUkpP?oc=5"
+    },
+    {
+      "item_id": "216e31c8de586742",
+      "published_utc": "2026-12-24 11:17 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "استهداف سفن قبالة سلطنة عمان يُفاقم مخاطر الملاحة في المنطقة",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE95aFNBMUk2YXhIRXk1YzlQQmdGU0I2LVRKS011bnpfWG42TVRZNDBOeXpWZ1pUdmpUV2hDZXUtQTlVcUxY?oc=5"
+    },
+    {
+      "item_id": "88fa11d4898e6a69",
+      "published_utc": "2026-12-24 09:56 UTC",
+      "lang": "ar",
+      "source_name": "وكالة الأنباء الجزائرية",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "2026: سنة مواصلة ترسيخ البناء المؤسساتي وتعزيز المكتسبات الاجتماعية",
+      "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPcFgwQUp0T0NoV2UyTG5mck9vMldqdGZOQ3EzTUNrODFsR2xKaDUwQ3dJZWZyLWFtY2twTmlkTHRFV294RENSRjlGYnV1Q0pGYS1QN3dFbTllbkVKVUZSQUNKcjMybGpLUGN0d3JWQnVTMk5uNXVXNERITk5tUXpkWlZnUVJyZEgyVzhFMHN4Wng0bW5BdUhvYmVoeHZYXzV0cmEyWktOTUVwemVMMTJXUEQxbVFCMXpnWjNScEpKVnFELWFIMjZBTlJ3c25YMWdDWTlvNDljS3ZPV1BTVTRGd1dJNmtrTjAxZ292VXk5cVA5a0JmRFhEb0tndWxSbWIwMUdhMzlaTm9BSl9KSjlUQkFJd3NZbGRBR1hMalJaZXJ3Y2YtV3E1V00wSkxsUmZ4TDNwT2xFSjY5NHJGNTg3SG9YR2Q5cXhIUnZPTXVLLXJCV21RTkxtSVFEVU9STFZMU1hycVRiT1psMXZGZmFvaXNfSXdhZlpFT19UZS1nSF94R0FTLWpGWC0zMUc5djlLRnVPX3hCa28xUXZ2UEVYMElZbzd2dVgzYWdtSUtfVGFtSWVXTzRwaUNhdjkyMnBlRWxIeEFqbFdidEhUMFRFSzlqMG9MdURyRVprVTZjZ1h5VDl2SE9yLU1oZFNuNllhSS1QN0F1MDFneVEwM3JiU3ZoVmNvQnVyZG8wcUs1bWZZRWMybkwyZVM0S2JzZmxNNmgzcktXakJidXEyZ2xr?oc=5"
+    },
+    {
+      "item_id": "2430be07a4bb91f3",
+      "published_utc": "2026-12-24 08:35 UTC",
+      "lang": "ar",
+      "source_name": "النهار أونلاين",
+      "wilaya": "Aïn Témouchent",
+      "fire_type": "Urban / Residential",
+      "status_hint": "Reported",
+      "title": "5 ضحايا إثر حريق عدادات كهربائية بعمارة في عين تموشنت",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQdHVsR2dZbWRBLXpOeF85S3ZOVlBqRFVWaFhydHByM25TVU83UDdrellRc2RlMC10ZFJYb1ZSZjJKT19FN3Iyd0V1UEU4cl9pTWd6ZUlWQmZXV3oxUjVHLTg5WDYxb09oOHpjOGVCdGhBMGZJbUtIQk5NY01TdndRQVB4T3hXU0w5Y3k4ckNadFFHZ21SZ2d3MDd2dzM3dGdCZk0teDhOZHhzbHhrMjE2MmVXM3BvcldEMmRzVkVMR2VyZ1M5bWtRbU82ZV9wSW8xOGEzcURKYWFpRU9IelZjdTFFaXh5RXRHQ2ZVa2cwT3ZqTXdjR0FCeU5VNnBXSk1BX0o0VDZqTG9YbkFzMlFGbzhmS2huX3lUVGlCVGVJbGdRWUtQWlczUmVXc09TdWI5OE1CUXhUWkVBODZSNndKNjFra3c5aHlnSWdSTVl2Zw?oc=5"
+    },
+    {
+      "item_id": "499d5b4957822d22",
+      "published_utc": "2026-12-24 08:10 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "اندلاع حريق في مخيمات الروهينجا ببنجلاديش وفرق الإنقاذ تسارع لاحتوائه",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1WVUdOOEFXQ2lVUWpab0VXa1FBTWNQbWhKNC1HUWp1RXVOTXZEeVljX0pfeEx4NldRSnVEODhrbmpocTJO?oc=5"
+    },
     {
       "item_id": "aa29014991f64f7f",
       "published_utc": "2026-12-23 22:34 UTC",
@@ -12,6 +100,17 @@
       "status_hint": "Reported",
       "title": "عاجل.. اندلاع حرائق في 4 ناقلات نفط بمضيق هرمز جراء اصطدامها بألغام بحرية",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9hMlJjTklOel9iN2diektCdVJRWGFaV19uSHBkMG5fRUxCbldjV3p0Vl9EX29raUxvSS1tcHZBTGExZU5J?oc=5"
+    },
+    {
+      "item_id": "63ac146c92630a0d",
+      "published_utc": "2026-12-23 21:35 UTC",
+      "lang": "ar",
+      "source_name": "الشرق الأوسط",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الجزائر تلجأ لوضع أجهزة مراقبة للتأكد من عدم تجدد الحرائق",
+      "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxQeUtQb2trY2JqaVNfS2xQRXZHSnd2YnMwY3Zab0ZlVzhuRm9hUWg2N3lIRHVtcmhoM3dxX2xjRGRoLTRNdjBxbVNkTWRfQm5kU1BlX2RzSHd4TUpsWDZST1dwNm1UX1FRVU1iNDJaSEdOSVQ0NXR2ZkNFV01jVHhKUUt2ZlVGdkxEZ055OHYteF9Fc1FIekN4Q3FDY3VOYWNMcEt5SVF5QUl1MW9YYWJNT3JXMmFZU0tqTUF3Y0UtRzJ3Y0FuTmY3WU5qQjc4VzloUkY3RTdUQVRUZUowbGU0VjJtb3ZEa1pMZnN0ZTRHSXdGdWFXUmx4TkdvVUpjM2RMX0VZNUZNbjNYd3ZDN0dndU5QdmJYM0NaaHhjeDl6Q0Q2VlJjYmV4NDVhcHJMLUhLV1FjQ2pqeWxZelQxY1hiTmYwejJZd1dOU21KQUpzZzhSMko4NmxYbFJ3eVRaeXB0WHktTmZMWV9HSEpYMGxIdlRzeUtTWkhDZ1RhbmNBbGNKWm1UZ1dVZjdOMlBUdFk4MUV4UjVPaTh5OXZnSHhlMHFZX3JVMl9Za1lFSkNVcTBhY0ZDNFRLMnNhWVZxamtTSDRLQWRFYVBrclhaZUdoQ2RWTzExcjhTOWN6dlpxTkx0dFJKbDhzUmZDTTJKSF90NHFpZUhZMXNPX0VZQW1ONXQ5S1RoYmYtc0pVTTlpR09HV0tQUGdqa0ZfamlSWFJobTlmOF9yUnpod0F3cVIwTVlxc3VsREc5Rnd6V0ZGbVpVazE1SXQzQW1zYlJvWWtkWmYzcVNYZGNrVnNRYzdmQ002U19xUm5Hd2IxRG53bmtsc2ZzaGJQSEdmcnlOTTdsVnJweFc4c0pJQQ?oc=5"
     },
     {
       "item_id": "7c93dca244143a03",
@@ -89,6 +188,17 @@
       "status_hint": "Reported",
       "title": "وزارة الدفاع: حجز قرابة نصف مليون قرص مهلوس و10 قناطير من الكيف المعالج",
       "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxOVEhVZm5SOFJHWVRELXJoWXlHZW93VW5CMEJVMmVJUmR6bkVIQXQ3RElqd2VrY042NUFtREg4VFl0WElMSHdiUVRxelFqTnNnQ1VBdTFRcEYtcEFaY3VrRER3Zks3cTgwU0hET2lRcU5vTm5nZVpUNnQtS0VFeVVtT0tmQnlCM25UTXJkd3UtZERBQ3piNUZLbjNoanF3S2FGVV9ySzE3WjRRZTNlR21kY0hWNDNtLTI3R29Rb3JOdzBfbXRVeVpmZmhWWVJPLUdzSzJfOVFZNmtVVUFxTmlQcDdMck02ajBacHJtbTFfbkJnUkRCU055bzNBblhRWjdFdG9Iek9Qd1k3QUZ1aTNhX0QxaXEyRXgxRTlzMm82QU1uOUdwdldydURaQnBrYUg5aXZfNWVqMTZxTjd6Y2JMZUVvRmRqQU5wa3Z5V2owQzFMT25hVjkwSlBwNDBSdmRXQlI0WXdNZHJKQ2pwa2Z4R0JzU2NVbXJyei1pRGtXbXlQS1liLTJ0bjhoOVVTbVNlUGcyZ0dUY1R1RG1ubmtsVFdzR3k0QkxYTVU4cGlNYXNJandzWE5VeG1vSlZ6WjdfYnZDVTYtVEIyS012enNMWGVidHVxOWFZNDRtSzFfdTNPbVV1QllXeDVqTmpkRms2LVUyNzRyV0MtUTdlNm56OEVocU45ekc1cllTcUdDMlB3TXFBMXl5TUp6YnRYeUhPT0tvYg?oc=5"
+    },
+    {
+      "item_id": "c709c7689d4fd1d2",
+      "published_utc": "2026-12-23 11:39 UTC",
+      "lang": "ar",
+      "source_name": "خبر برس",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "حرائق الغابات: إحباط مؤامرة دنيئة لإضعاف الجزائر وضرب وحدتها",
+      "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxOaUFndkhSUjFmNFZJMFRSWEpKakdLTG9DWWFJS093Yjc5S3I2SEdTelpKdHhCQTJReEUwWEV4bEFpNmJTTVNESm1VNzFyeTJla0pyUjh1N1BNcFZmQm5qMTJRS2ZfRmhlbmNHY240N1JHYXZ2X09oUjJkcHEweW1aOG14UlZxTEhOcHVleHk3SkJLMkI0NnFrR0VVTXhMQ05XX25hbmZpTGFmemw5QWJaclAyMEloREtDWnh5SkhrbE96YlZaTXVCRnltbUFnSFFiR056U2JELW5CQnpYM0dSTURnYlJUMDVWUGlYVDJUSmZ4NUJIRnktQVd0dGJZR19KU015SE50ZlpoWnU4QkF5X3dPbUlsSUFqSVF0NUNwVE5Zc0VCTEFDVnZtcWN5NDV1WXR4SngzV2t0OUpYSkM0V2ItWXRETW44WnA3YWRyN1BRclFjbUR1NndhcDE4MUtTaWRYblVlQUQ1S2czUGh5NmVPU0F3V1BPb1BYU0FNX3dueUhMNzFDLTJaZ1MydXRXZ0JfeTlUN2NDNlNRUlNtNkZRZ2FkWFM5cnE4a2gwSFhfQkt3eDlfaUIxYnBMRDVCUk5telN1dGdOekZjVjF2UFZITjF5ek5LandIbU5NYmpjY1Q4V1h1Yg?oc=5"
     },
     {
       "item_id": "887e1837e2bf65ed",
@@ -991,116 +1101,6 @@
       "status_hint": "Extinguished / Contained",
       "title": "إخماد 11 حريقًا وتواصل 7 أخرى عبر الوطن",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOVVY5SzNsNGxkQ1lYQ1ZXRXN5YmVLRTI4TFN4Um1YVjRWX29hcXE4TjJ3VTJiWG5USzhYWkU4YnYwZmJDUGcxTUd6OEJXV09TbEtJUVlmR2VpamJwcU1MYlpGWHR3eUg1VUhKdFpHSlpfTHk0WW56N3lmUE9hdjQ1Y3g0WmQxQ0EtRjhrUWd5RDU5RlVIeXppTk5XV2lWUkp1VjluZS1fWUZLckxhV3daODRiTGsyMHczSDZ4dWp1NG10V29HV1N3TXFSWHJIdVpFZXJsWmNuM2NISjJUejdtOUY2bDRTenBwMXFDdjdhY2wtWWdxRnkzT21SeDRqa1ktbkxGbzFyNnR4Qlo2VGpMNWg0Q3VscHZLUElIeERERE81RmZqOVZJTGs5dm13dm1xUEJ2ZQ?oc=5"
-    },
-    {
-      "item_id": "41df7f395130eb51",
-      "published_utc": "2026-12-20 13:01 UTC",
-      "lang": "ar",
-      "source_name": "النهار أونلاين",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "انطلاق دورة تكوينية دولية حول الوقاية وتسيير الأخطار الصناعية",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPMV9LUXByYTRBZHhPeGJwUVp2UmhBSXptLTVKdHdtLVhHd0N1Mkw2MmtycjVJcllBV3JnVXJlMjBBZjFJTEN5R2xKRE5GYjVZYnRBR0MwTzRwUTdBSnpZSnc4UVNWOWNxMEJKUlJBU2J6Vk1fc1gxUjhod1BUNXFkRUxjbGZvbXpjNHlqd252REdtUHJ5TkpYN1lmdlJUUVRqMkp6N2hGVHhRZG9OMmN1T0dSY000am9KaGhaYjBJNmZDMUFzX280VTFLMWZWdXBfUEJ4OUxKc041ZjFVbjRQQ3VTUE5MU3ByQ1VPSjdra1RCeVZJQUFGOWVBRVRnZ3k5YnhKMjVRTWRqZmpzd2RlRDdCZWctQXpBTGF3X2I5X2lPV2o2N21BdkU1ZmpBaWFuMVRlM1dONFVPeWowcGtsU3MwZHBwd1NzMXk5dg?oc=5"
-    },
-    {
-      "item_id": "17ef1c197c9c4c6c",
-      "published_utc": "2026-12-20 12:46 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "الحماية المدنية تحتضن دورة تكوينية دولية حول الوقاية وتسيير الأخطار الصناعية",
-      "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxNSktqZDZmSnVTdDVTaW91OHptenJjNkJQZVo5MElHS2VTMWVsQV9MX3lIVmtZN0s3NlNBRHVxeUJ1SElPZ3dKeXFfeU5VQVBqSHpUOFRjdmpRaTdoRm5CZFN2OXN4d0MxZGU1NnNoRzI3eE9nMlB5RTd4LTBmS0lNcXlNRmVFTkZGRk85WTJIbFNkRWlCQVgxeDlMRGhDSE9waUxaNmJBSjNwaHBDQTNVUEN6dkhwQVZmMWdsV0VJYnhrZVhfUGd0UFFvUnMzc091Y1Fxemh0c3VqdzRaRWdFM1pBLVFXME5pWWxsQUVVU3M0TWZNaHNySC1fdzRRWkl2OVc4OWxCZjNpWmRWdlhWbEYxRXRUcFNrNGZLd0tfVmZReHI0cTVBYnpjLUYyd1k1SFBmcDF4WlFMMUhhZWxQWmJMTVdQV2lwb1QzZlpMN1c4V2FiZmJzNDljQ2lPOEE1RDZIUmFhQld4eFREWXpkeDVWd2VyaG9qX1FURXBXdDM2c1Z5T3NBbWduRjZ3YVVHZk9mM0dSb3Z2QXBBWVZDSHViSVdVMnc2Tmo0STdnTF82aGpiWGtGdW13XzZVUXFLOFFoWU1iN2E0VXpoN3UxaEFxbFFPNnc0Q1JmVlh5TWpTakpvbDl1Z25HeTlkUlZtbVQ4eGF3Qi0tQUNhU2JDNGNjZmdFWDBXNWRtT3p3VW51RWRyQ2NXQlhManpfclVQSG1UajRZR1AxTEc3b0tzMVV5U3VFNzA2ZngzakpuRm1CMUt6b0VXTTBoR1ZRRF9QLUcxV3NDY005MFhZZVBfSlR4RkZTV1BXakhZNmRudw?oc=5"
-    },
-    {
-      "item_id": "eafa6ad4ab9afdf3",
-      "published_utc": "2026-12-20 05:15 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "إصابة 18 شخصًا بينهم 5 شرطيين في مواجهات عنيفة بتل أبيب",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5HQWhXMGtBdmlxam9mLTFaUk5sa0M1aTJaQnVKQnBIUmsxM1JDWlQza0ZXMkgySGJQWl9BWlBmcVZRUXhY?oc=5"
-    },
-    {
-      "item_id": "e31f44b38e4ec326",
-      "published_utc": "2026-12-19 21:48 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Vehicle / Transport",
-      "status_hint": "Reported",
-      "title": "هرب بعد دهس شخص بمدينة نصر.. الأمن يفك لغز السيارة المتسببة في الحادث ويضبط قائدها",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9uQ1daYUlCekZKUGxvb1pCOXFyWlBNY295MXFYM0NDR1BKZU1nTWJFVlhlbUFiSW1hUUxGUFNCMDZJMG5O?oc=5"
-    },
-    {
-      "item_id": "70447474dc616db1",
-      "published_utc": "2026-12-19 21:44 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "ماس كهربائي وراء حريق معمل تحاليل بالمقطم",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ITW5KYmdfelFONjVtcE4zeWs3cllHR05Xa0RXUy16VHNEUTlsdFlla0dpRERySUxkWG1aVUxPY2J1M2lv?oc=5"
-    },
-    {
-      "item_id": "41bd4066d94c08b2",
-      "published_utc": "2026-12-19 20:26 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "النيابة تحقق في حريق مصحة لعلاج الإدمان في أبو النمرس",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE92Qksycl83SndrT0tDSFEweF85eWREdG9QcWM5N0Eta21VVTRxdS01U0RUNWNPb0phUmdlX3A3ZExoaDFX?oc=5"
-    },
-    {
-      "item_id": "903bcf3be47bc1d4",
-      "published_utc": "2026-12-19 13:13 UTC",
-      "lang": "ar",
-      "source_name": "الاستاد الرياضي",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "إصابة 3 أشخاص واندلاع حريق في منشأة تجارية بجنوب روسيا",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQ0E5QXduN2x2V1NtUlBXczRyTzRoQ2lGdDV0ZjZ5aExhZnRESXNpSGlHMlhSRjZfa3lBS1RkWHRZTDZmRklsc1VUeTJmWGRjdHFpNFlWSHJqa08walVsMHEzaXhqV3dQZzlaLTRXOVo1LUpFR2hjWGlZMjV6MDI1REtIbFJEYUtKZTBWZDZaWUFyVG5mMHFjVzFPSTFiUXRVTXdraXptMEFiS094dEFKTVNnakk1YlVlR1kwUWNvOWlXX2dTM3NWSGdoTllsNDU0UDZrV0pwdURWNVIyMGNiQzRZS1RqbXF4eGdfUm1ORTdjSEh2bzhrb3dhOUZnNkh4SHR1LTVDN1JValFYZk1PY2JBMDk1OGl5cHRTUngySzZINjIyTUVUY3V3ay1LLUJudFhkV2JQNjhZRGIzTkNDS04tM1dnOW9PQVJMSnJFYzkwdw?oc=5"
-    },
-    {
-      "item_id": "06cc838cd97b13e3",
-      "published_utc": "2026-12-19 12:56 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Urban / Residential",
-      "status_hint": "Reported",
-      "title": "إصابة فتاة باختناق إثر حريق أعلى سطح منزل مكون من 3 طوابق بالمنصورة",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xNHptR1EtZklJYnV0azd3M2NyQTlwanJudS1LVnQxNldmZHM4Z0FXNW5VQ2FSRENSd0dib1VQNzRYczZT?oc=5"
-    },
-    {
-      "item_id": "e12b1a48c58b7e18",
-      "published_utc": "2026-12-19 12:24 UTC",
-      "lang": "ar",
-      "source_name": "قناة المملكة",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "فيضانات قوية تخلف 11 قتيلا و12 مفقودا في الإكوادور",
-      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQS3BMLTFsdXZmbUNUb0FaSkdydWprUU5NaXNxbTdoaWIzOUFmWHJKd3E4ZnRnU0dZQWdieTFVZVExN1lRbnVGa01fbnZtWlBTbUFHa0xqdlRVVkFfRHdmbmJmWk9wd294TlBTUy04Ymo3T0JxRk5QTzFqbHplMllLN0tBd1M3SnFmYVRxMXVSbWtIRUpsdV9vZWxXQ1I5THNPdzJkYkROMi1yM001ZWQtemxVN1NsSDI4YUZKRFdkcl8talR0T0haT2FCcHE4bjFIbk44NXJJcnVTYzM0eTNIZWNrSFVIanF5N1dKS0FVRFQ3SUU4UE1UQk13YW5HMWh5SERJLWtQb0ttdmc0SXlxMjJucmhtb0w3Yzh5Uy1QdU1mNXhNV1cxbVFCR2FQam92Q0ZWZWU4TUQ2VDhUTE8zVjhaOVN2U0pfR3g3TzhndmxIbmtScG11SkRnS1JxRjgwclo4anR0dFd2VnV1RkZDU0k4eU1YZDc2NTliS1pNV1hZb293QU1n?oc=5"
-    },
-    {
-      "item_id": "e7c8060dfd90d6e4",
-      "published_utc": "2026-12-19 11:49 UTC",
-      "lang": "ar",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "وفاة 14 شخصا وإصابة 513 آخرين خلال ال48 ساعة الأخيرة",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPcklUQ0NjOU9jYmxPZ1pjOS1QZE1kOVNiZFZwOVQybmE1dzJSazVkNUxrVmdDaG5KZk9LdkdyMi0wN3BkblBRTzc3VFNHQkxsR29QRHQzZS1OeE1OVnc1TFVlNnJUZVJzZklDdkZfTzRyQTQxaXRYMktObVh0bWdtUDdLaFFVdlNXNFQ1M1NvRnBVbTEzcWtkY1FMZ0VvYUtBOXNKYkM5N0lLSThwNERGMGRLUllaTjJvNWVUWFRfTWNWTVVKLVZ0UVZJcWlDdjNaMjZibEFmQ2t0ZFBIQVZlczFDUTZLZlBHUlR4Q0tiTF93cFZhcHAwNzhSMFRzcmViVF93TzJmSmlKTXdFeTZKN05lZDVESGhzZm9iYnFhSGtiU1hMbFYzR2hWWXItX0hwTXZ1Z1Awa0Y4dE44dVRFT1M1V053d3VCZ1JpQWhLMURXY0ZCbnNWUWJiSHJqX0Qtb2dtTThPRzZpX3lFV3NHWG16RmJlZ0FpV3ZmZ1MtdW1sR2xodlhYR0tDd2dxSGdFSkRLRVNENXFLUjFDRzVOM2Z3d0JIUUhwUElHeXk5eWJLcDJj?oc=5"
     }
   ]
 }
