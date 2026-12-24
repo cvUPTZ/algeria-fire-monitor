@@ -1,7 +1,18 @@
 {
-  "updated_utc": "2026-12-24 14:42 UTC",
+  "updated_utc": "2026-12-24 23:22 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "06186c55549ad63f",
+      "published_utc": "2026-12-24 21:59 UTC",
+      "lang": "ar",
+      "source_name": "الجزيرة نت",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الجزائر تبدأ حوارا سياسيا لوضع رؤية داخلية موحدة إزاء القضايا الخارجية",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOdC1IeGRpOEhMXy1UdjJMSEc5SFRDRFFEaW12RnZxR3NJa3gyazVkZ3BaVEQteWFzUXotZGlzeGNlRVU5YzhsZENPdHZnOFhkQ2pUR014WFB3b04zRHlfajVENDBwa1lTZXNibW8xcnhFY005LXdKOWl6allvZjF4NWsyVk1CMmZXdTJmTUtKSXdJWE81QTE5dkN0OEZScEVtYUN6TXE5eDcxbG5rTnhmRzFweFZHLUlDT3g1WFFjbmo4Y2dxcTBZVnA3bG1TUmpyamhEWE5iWkliLVA2eTFVU2NEWkFmcjBtNndaT2VHSzVLWG0tU2dmY2Nsc0tfYjJvd2xQXzZsT2ljM2J2ek56QlIxZFJPYzlIbmJPRHpfVTZvTGtmaWczS2c1ZUFrM21rMHFMQ2l6bDhOQ1NuSDRKQW5UMmRDUUFwZ2pB?oc=5"
+    },
     {
       "item_id": "c11f3011ee33e64f",
       "published_utc": "2026-12-24 13:03 UTC",
@@ -67,6 +78,17 @@
       "status_hint": "Reported",
       "title": "2026: سنة مواصلة ترسيخ البناء المؤسساتي وتعزيز المكتسبات الاجتماعية",
       "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPcFgwQUp0T0NoV2UyTG5mck9vMldqdGZOQ3EzTUNrODFsR2xKaDUwQ3dJZWZyLWFtY2twTmlkTHRFV294RENSRjlGYnV1Q0pGYS1QN3dFbTllbkVKVUZSQUNKcjMybGpLUGN0d3JWQnVTMk5uNXVXNERITk5tUXpkWlZnUVJyZEgyVzhFMHN4Wng0bW5BdUhvYmVoeHZYXzV0cmEyWktOTUVwemVMMTJXUEQxbVFCMXpnWjNScEpKVnFELWFIMjZBTlJ3c25YMWdDWTlvNDljS3ZPV1BTVTRGd1dJNmtrTjAxZ292VXk5cVA5a0JmRFhEb0tndWxSbWIwMUdhMzlaTm9BSl9KSjlUQkFJd3NZbGRBR1hMalJaZXJ3Y2YtV3E1V00wSkxsUmZ4TDNwT2xFSjY5NHJGNTg3SG9YR2Q5cXhIUnZPTXVLLXJCV21RTkxtSVFEVU9STFZMU1hycVRiT1psMXZGZmFvaXNfSXdhZlpFT19UZS1nSF94R0FTLWpGWC0zMUc5djlLRnVPX3hCa28xUXZ2UEVYMElZbzd2dVgzYWdtSUtfVGFtSWVXTzRwaUNhdjkyMnBlRWxIeEFqbFdidEhUMFRFSzlqMG9MdURyRVprVTZjZ1h5VDl2SE9yLU1oZFNuNllhSS1QN0F1MDFneVEwM3JiU3ZoVmNvQnVyZG8wcUs1bWZZRWMybkwyZVM0S2JzZmxNNmgzcktXakJidXEyZ2xr?oc=5"
+    },
+    {
+      "item_id": "a477aacdc0cc94a0",
+      "published_utc": "2026-12-24 09:44 UTC",
+      "lang": "ar",
+      "source_name": "الجزيرة نت",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "صدارة مصرية ومطاردة جزائرية.. قائمة أفضل أندية أفريقيا عام 2026",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQV0VjVXAtc3pWOTBJTHc2cmdVSUZ5SEhPYXJEVjRHaEVjb2VmUnlhRlpFZm1Md1RRZHMyNVZlQXpzWnVmWXcwWkNFTHhIRFAySzZMNWNyZE1sbWRwRFFocmpXQjJrRjlRZDhNR1pwbkpkaGdLaUtSVll0ZC1mRlBOc2o5cGJmdG5kZnhlZS1sQ0d4bUhZTS1pVzlsWjlaY3I2SHFiVGFQVlAyWG5jRDVHQ3JNNXp5d0E0elJVT3I0VFBTUnVHSUlCS3BXVmZQM3R6azBrYUw3TWZVTTVXaFBNQm9KRHRwTDdjRE9ybkxtR0NUazV4TmJpOGx1Z0hkeHhGTklQaFhmSWtPUklSZVZnQ0lqT0hSVEFWbWFBM19vaWtTeDUwWWo4ZldCMUM5WEZkME9pWGxaZEVPMDNEWEVtcUQ2YmRKNUtMMVdTNWtnZTZGSVU?oc=5"
     },
     {
       "item_id": "2430be07a4bb91f3",
@@ -1079,28 +1101,6 @@
       "status_hint": "Extinguished / Contained",
       "title": "الجزائر تعلن السيطرة على جميع الحرائق",
       "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxNbFR3MDZVTFBmc1YzSEtGdFhxRk5ORE9zNXFtZDFBS1hJWXNRWXdhOTJ4WDVMZXNsR0V3VDRjMTBSRkQzWHJPMDFNUVNoRTJVYkdubHZESDk2UzZ4VHFUTl9ZUDBBQ0FwTHNnZDhGaElfU2taSUVkU0FqX2UyUEU4bkt4aHFtd056WHhpNDB1ZlJfalJEYlV6Zi03ZFV5Y1lYRWt1RkpHTERaRWdSWlFXX21mRFlzc3hVYTdDN3NsdmNFWmI3OHhvQ1BEMkhCVDRVMHFwRmFULVZlZTA5U1lmVDUtdXdJaGpTMWlGSmdoZmh2RVJ0RWJ0RzgyZHYxZG9FcFJnUVpPVDc0SjFEQVhCZFE3NGNqcm9ZbVdrTE1OdlJkMWpFWnh1UFdwUm5Wdi1TajFqLTZqZVp2dk1GQ3FZVzBrVWpPU1Zvb3lHcng3eVlMR0l6djk5enVpSjVkNzQ3NzhDSVVfdGltcHMwdU5PU1YtQlprZkJhdEUtY3BFR2h4NEcwZjlBenNwLTVhTVprMmNjMnZQcDFqQ21uR04tS09HTGlSMjBrdy1CUmlOdklnSEsxbmVRWGlBRTlvZE8wZ0staDBKOThfQUpEN01CTzR6eHItbFpWMHg1RDNjSF83R0xXYmMwUWt2Ynlud1FUMnhKanRXSW5nY1BweTY1SFhjQzE?oc=5"
-    },
-    {
-      "item_id": "a0b812b2cb3538f4",
-      "published_utc": "2026-12-20 15:13 UTC",
-      "lang": "ar",
-      "source_name": "الساحل الغربي",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Extinguished / Contained",
-      "title": "إخماد حريقين في تعز ومأرب وضبط متهم بقتل قاض في سيؤون",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sekhJMVN2X1R5clZKT2hLUkF2RUFvQ2JQZHhVaW5nYk15b09GVzVfYjZWRmFiSFlXVjVYbkhDUXVWSTV6VXdMWXktbXctb00?oc=5"
-    },
-    {
-      "item_id": "5c869d0a1bd7484b",
-      "published_utc": "2026-12-20 14:33 UTC",
-      "lang": "ar",
-      "source_name": "خبر برس",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Extinguished / Contained",
-      "title": "إخماد 11 حريقًا وتواصل 7 أخرى عبر الوطن",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOVVY5SzNsNGxkQ1lYQ1ZXRXN5YmVLRTI4TFN4Um1YVjRWX29hcXE4TjJ3VTJiWG5USzhYWkU4YnYwZmJDUGcxTUd6OEJXV09TbEtJUVlmR2VpamJwcU1MYlpGWHR3eUg1VUhKdFpHSlpfTHk0WW56N3lmUE9hdjQ1Y3g0WmQxQ0EtRjhrUWd5RDU5RlVIeXppTk5XV2lWUkp1VjluZS1fWUZLckxhV3daODRiTGsyMHczSDZ4dWp1NG10V29HV1N3TXFSWHJIdVpFZXJsWmNuM2NISjJUejdtOUY2bDRTenBwMXFDdjdhY2wtWWdxRnkzT21SeDRqa1ktbkxGbzFyNnR4Qlo2VGpMNWg0Q3VscHZLUElIeERERE81RmZqOVZJTGs5dm13dm1xUEJ2ZQ?oc=5"
     }
   ]
 }
