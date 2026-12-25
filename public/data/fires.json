@@ -1,7 +1,62 @@
 {
-  "updated_utc": "2026-12-25 14:35 UTC",
+  "updated_utc": "2026-12-25 23:21 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "6346391cd69689c7",
+      "published_utc": "2026-12-25 22:37 UTC",
+      "lang": "ar",
+      "source_name": "خبر صح",
+      "wilaya": "Algiers",
+      "fire_type": "Vehicle / Transport",
+      "status_hint": "Reported",
+      "title": "العاصمة.. وفاة شخص دهسه قطار بمحطة عين النعجة",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPXzNHY0VacC1IVWhraVlaeThMOC1kNzdhUkNGTGNUQXY5RTNLbW1LQmtBQWZ1MHZDaElPaGtESUhkN284WWFhNFBaTFkzTEx1QXRVTnlUdnhHb1M1aUJTRmpWdG5KbkZUVWY3M0E2amJoQW5HbzRPV1p0N2V6RmNYam1yai1ycng0endVRFZ0MnFPZFlrTExQSEhRQmtGdmFQNVVKSUl0blJyRnN0eWtGcV9LWl9RTmJkQXprUXU2eHAwd3BaRFhCR3U3SldQbkR3TUJvTjZpeXBxdmlSWHZlSFk5eHRjblZEYVVjSWJveVhsc2dVSWJaNkpNWi11YTRlZnJBUERUWWRKXzROWU4wc296dDZreGgzaGh6ZUhYSklOODlobXJGNUtldmp6bmZHVk1wWnAtZURyVzFmWTUwYTlyQXRXck54aFlUZkw1amV4a1dNRndHQUF2SkpUMlhRaTVPUWwwMmxzMXg1ZGJ5eDYzQQ?oc=5"
+    },
+    {
+      "item_id": "12f9ea6858e725ed",
+      "published_utc": "2026-12-25 20:53 UTC",
+      "lang": "ar",
+      "source_name": "Ennahar Online",
+      "wilaya": "Béjaïa",
+      "fire_type": "Industrial / Warehouse",
+      "status_hint": "Extinguished / Contained",
+      "title": "بجاية.. اندلاع حريق داخل مصنع",
+      "url": "https://www.ennaharonline.com/%d8%a8%d8%ac%d8%a7%d9%8a%d8%a9_-%d8%a7%d9%86%d8%af%d9%84%d8%a7%d8%b9-_%d8%ad%d8%b1%d9%8a%d9%82-%d8%af%d8%a7%d8%ae%d9%84-%d9%85%d8%b5%d9%86%d8%b9/"
+    },
+    {
+      "item_id": "b95e99fbd5b821df",
+      "published_utc": "2026-12-25 20:53 UTC",
+      "lang": "ar",
+      "source_name": "النهار أونلاين",
+      "wilaya": "Béjaïa",
+      "fire_type": "Industrial / Warehouse",
+      "status_hint": "Reported",
+      "title": "بجاية.. اندلاع حريق داخل مصنع",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbWpxUDFRbGNlQmZHNXZNOHM2ejA2VGcyc0MwekZVR19wcXQ2cGpZMFM2cHY1bXFmVHJia2t3MmdNWkJWRW5kd1RlcWJSU1pXTFFhbUdzX1k2R2lqUVMtMlU5UWtXMUVPSnNKd1JEWWx0cXVIY3pHTDVDTmtJMk45OV9udUNDaFphcWVWdHlwZHEyYzhVXzVVU1JOTjBxSXp0WkpfbzRjblRyU2FCZWVoc2I2bXlqN1pZaGtIenpUemw3QmNReVRwNEduQmE1c3NfTl8wbm5RQ3dNRmNOSS1YV094MHg5N3d5MUdBVWhEVDhQcGh6NDNFUHdubmtIMFhfNzYwbmNB?oc=5"
+    },
+    {
+      "item_id": "e9450c21485e2894",
+      "published_utc": "2026-12-25 20:53 UTC",
+      "lang": "ar",
+      "source_name": "خبر صح",
+      "wilaya": "Béjaïa",
+      "fire_type": "Industrial / Warehouse",
+      "status_hint": "Reported",
+      "title": "بجاية. اندلاع حريق داخل مصنع",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOamVadkJhbXhHLWVCUktkNFR6bktaVi1XQ0VLajVuSmI4dEZmLUNZcWUyM0RSZElzM2M4NGl1dTNobE05Tms4RzJINXBoWHVTVkVOYmg3cmlYUWUyRjBXYkdpLU15X2dNWXA0NUZfTXBhREFWRVJSRnNhOGNUOFBtc0lPTnVhOXk4TmI3RVkzMTh5Q0haeTZsY3BOa3VEaDJyeFFFVTJfT1ZwOEhGR192ZUJSMHJrdnlzc0JHbnJpOXplS2pRd0VZdnViVF9mcXlSY2V2dWE2RmxxdmlaQTFlYXVXbTNZSVI5YndzVmJZcERZb1dXdDJkN3VnVFk2dzROMU5ZNklqaw?oc=5"
+    },
+    {
+      "item_id": "204ddd4d7604300d",
+      "published_utc": "2026-12-25 17:28 UTC",
+      "lang": "ar",
+      "source_name": "أخبار دزاير",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "شحن ونقل 104 طن من المواد الغذائية و400 ألف جرعة من اللقاحات تضامنا مع دولة مالي",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPU3pyWHM1TDU2djFXdkNDTENkbVVqQmxMVVdWcDF5Xy1EWWRpOS1HNnI0MElETWxTQWpQXzFuNkVHV2lybzRyT3VWQlVCTTFXSEVpUmpsUUl2cTlGTmhXZ2pPTXE0bzVmeTJPb29wbHZNeWkzNVZiRUJsOXB4NmJkaXotSVo4OUFjdkVyaXVMN0p0blRTVGZjUF82VGE5QXE5OGJOUERIeVk2bW55aUlyc3M0N1cxSmlMZ1J4anhZaHFMaHltbmVKSGlmWVNmZE9ZUG4zV3VUc2Z0RkJiRk9PRUdxS0dJMHRvRmJwekxwa0JrcHlTOEtkVzlNWGlpbHBuQnhONm81Nkd3UDRkcmczMnB2aGFCVlBkTGdOMzY1ZnQtMGh2LVd2RWwzaFlHeWtUOFc3ZVF1WkVXYl9mZk5PMg?oc=5"
+    },
     {
       "item_id": "03278919d7c9c6fc",
       "published_utc": "2026-12-25 13:46 UTC",
@@ -1046,61 +1101,6 @@
       "status_hint": "Reported",
       "title": "الجزائر تعلن الحداد 3 أيام بعد مصرع 12 شخصاً في حرائق غابات واسعة",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQYkN0UUhWZERTeVQtaUkwTWpMVzRrTjM5a0tmWlJpNHgtZDAycGFCcDhTTkNObWF3a0R3V0x4RWctc0l2Wm13aHppMmhLaEdfQngxVDZycVVvZVdTcHdyTEVVN25WV3RVU0VfYWZjem5oTW8yMDZYVi0tZmtBdjRRMS1pZ01GN0hyUXZYQzhkaDAyRmNhTk1KQjNUYWx2NGtxZE10QTk4MThqdjA3dk1tMmk0NEx1cHVJMHcxeXAyYkt1eW9ua05CSUcxTEhwTjVDMFRxeFNWMjFZcFhiaklmMm1FMVVrSGFuM0Z6SU53VURCSUFYLTB0S1REZjNuN0lKRmpPZVNOYlhRdXF2NWF4OEVITUl5a1RHRjZrc212enNmSUhhOWpObG5MbmZlZWs0UkRrVEQ1d2ltUDVYcHc?oc=5"
-    },
-    {
-      "item_id": "a93ebb320970b918",
-      "published_utc": "2026-12-21 06:37 UTC",
-      "lang": "ar",
-      "source_name": "خبر برس",
-      "wilaya": "Aïn Defla",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "عين الدفلى.. إصابة 20 شخصًا إثر حريق بعدادات كهربائية",
-      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxOTkM2dk1NRktoQjc3S3dSbXROY1hvYm02d2thcm1hdWRWT3RpYm0yZGZGRktWT3lBX2pYV3lyc3F2YjhGVHpKUXhhbjZfWXhDWlhuX0lOZmtYRnhaWnNWUWoxVmdzbHdaNXd6U0dBa1RUNHMxUks1eW5iYzNxRTNianFFcGpQME14b3VXU3d5T2lpQ3Q2TkR0ZDNNeGNWeWplejR3NF9KNG14ZXl6NEhESGN6bThrWXdnSVNvenUzS281YnBEd0hKVmRYamtaZTZsSFlDV1UyYXg2Q1FWNXNyVzJ2dUQtZWQxTEVicnkwYTF0RjkxRzFuSXh4a3YwNWc4M3Y4QUdWcWZSRi1RU1JVdVcxV0Y2UnZXQml1NmpqTWtFaXZjRENGZXh1X0RNTkZKallPdE5zSy0xZFdnYnV3OHZZN25WUEthem9SRE1WdTUwRktlY2tKb3E1b2oxY0lJcUFEMlVwQ2VhbXAzdGxjRlRtWXJfRG4xQ0U2aHEyY1V0MkR2QldEYnFReFd3NmwtekFsYw?oc=5"
-    },
-    {
-      "item_id": "6d3d314d39b52d19",
-      "published_utc": "2026-12-21 02:30 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "عاجل.. هيئة بريطانية: حريق على متن ناقلة بضائع بعد إصابتها بمقذوف مجهول في مضيق هرمز",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ZOGRMdW1PSkQ3OEk5end3UEV5M3QzbE5ZZkwwcUtLR2RLaTUyTFVLOGNvbmhKbHVfdy1wV3RUZVY0c0VM?oc=5"
-    },
-    {
-      "item_id": "c47833ee21169970",
-      "published_utc": "2026-12-20 23:01 UTC",
-      "lang": "ar",
-      "source_name": "الشرق الأوسط",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "الجزائر تواصل حربها على حرائق الغابات",
-      "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxQTjdGRnJKYjYwaW5tSWoyQWVSejAyRGVLYlVEZzl4RlQ1S3d0al9xX3d1VnFNQ0R4cEFCdVRWRlRKNlBJTjk3T3VWTTVUNlZmUnVQMDR4Zm1QV19UTmxIbmhicHBnV0VMSmI4cmVrajl1MFJOeGxMekx4WTdiSW5kblotUWtkLV9PTGRrZ29MQ3Z1WWhYb005UTZNbEs3MlJ5aVV5ZlkxNVhrNHNXV2UyTW1hbHZ4Nkt5UmJHeGc5OVZiVlU4WmZjR3pGTGpndEhnMGlUV1VGME9WT3pDQnRkUkdDcE4yM05uWXBzOWJHUHlSQXhWUXlsemNZeVhXOGNJY0Fkc0djU1FTYnZtbTdTQXdIYmdrYl9xSmdXMno5RmJJTGZPNW9pb29kdUhDeGdYY09tSG9IUHE4aUNIcGMwQzAtbkFUTDNCTFhXWnhhRy1rVXhrTUdIS0FBS1ZTQWh5eFFGSHdrZ09nYjJsdVQ1MHRSaV9zSXFmMWNLZ0RueGx6MXkzT09sZ2ctcXZHOXFnVUtlXzdaNERNWGRVNDdNWkdYNXFBVFNzRDB3VlNiQmxOSTZ4Wm1CRW5sUjBjWGNhNGVxbWhLSFdqdzdLOEI5MVp3ZG9jYWFVSzhyRjNNZFdURFhaRWhVenhBYl9NZnJxLWFKMldxa3hLYnl6ZjY2UDRWVWU?oc=5"
-    },
-    {
-      "item_id": "5ad0f834f84ba591",
-      "published_utc": "2026-12-20 22:37 UTC",
-      "lang": "ar",
-      "source_name": "الجزائر الجديدة",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "تعليمات من الرئيس تبون لإجلاء مناصري المولودية",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYlNZNWw0MktjV1FSRlNIV2xzUEZVYmJoNWpBTDYwYUlHRWdJcE5idDZtLWdsdWluV2pGVl9NZ1NWdWdaZHlXTzhfZlJjTElxUFRUX1lFVEh5aHotNTNFMWNTTkZiX2d6c1BfcXBlVkNxbVJDbGo4TTlic21Wend5WHBMR3NPWmkyZTdpQnlsWE84TklzWWRuMHQxOFBVeGFmT0NBZ0dQWVJNc3BCSEZMTmQtTjhIWVFEWUY4UzVJQjB4R1g4RlZpQ2pmLVRrRXJQVlFwZ05GX3plblZ2eWIyaXU0OTNPRVB1VEpMSVMzTHlVSS04bWU4WnBQVEo5cG5fOTI4SG42M1ZyTEpRWlh1d3hWd19hb3oxdXhKRkpEZXZ0aUJDNElZd1lKRkNVNjRpSGFUNUxRcGpvTmdBUzJBeXJiZWRubEU1UVhSenJNUDZDVDA?oc=5"
-    },
-    {
-      "item_id": "9e28f9a9f87cad61",
-      "published_utc": "2026-12-20 20:34 UTC",
-      "lang": "ar",
-      "source_name": "خبر برس",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "إيداع 4 أشخاص الحبس المؤقت بتهمة إضرام النار في الغابات",
-      "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNZDRkUVR0WmM3NTh4dlpnNDA4ZHdadm9SalRjNWpMV19iZWc5VmVfU3g1UkhjTWZWQUM4U2M1VWJXZk5WQ2RKYmxleWxVakF5bGw3MGdIQXVtUzk2ellFTE84cVhORkp3dFU0Ukx5Z3EzQU5sV0ZqQkNUSDItN2JsUDFjbU11WGV3a1FZYjcyOG5SeXdxc2hTclpfRVZwUzlYVHBoNUk5VHdfRHlraEVNQ1FJS1Y3NUE0YnVLSlhFTHhfbXdpTV9yQmkwQkpNaHZaek15MFJzcjFKOVl5LUtfUm1UOHR4N1VYYmtpTmczTXV2dFZwQlhmWTBCYW5FMndzX2lraVhiNXdLZ1dwd1Rva1Q1elc5QW9DNUNOSEg5N3hSeExYeUJTMzJRdDc0R2V2RTZlMGp5bjk0WWZqc05UVVFud2QtazJGNUZHaFdlU19sbTRacXNIcUFHWU9wejU4SGhidm43d1U1bnZ2VDg2TEZDYVRRTXh3UzFiVi1vWVEwVlZ0cW82ZjJ3Vy1IdTJaa1l5b1RvaDNqc2FucTc4UGxGVkZSLUx2WHdJM2xqTUI?oc=5"
     }
   ]
 }
