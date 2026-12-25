@@ -1,7 +1,18 @@
 {
-  "updated_utc": "2026-12-24 23:22 UTC",
+  "updated_utc": "2026-12-25 14:35 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "03278919d7c9c6fc",
+      "published_utc": "2026-12-25 13:46 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "مصرع اثنين من \"البايكرز\" إثر حادث على طريق الروبيكي",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ianl0aTBfS2ZMdm1MZnF2RFlDQVA3TnBKY2dacHFmVE5tTHdTaUp3X2ZLSlBYcE5yZlJ2T1R3NEt1SVE0?oc=5"
+    },
     {
       "item_id": "06186c55549ad63f",
       "published_utc": "2026-12-24 21:59 UTC",
@@ -36,6 +47,17 @@
       "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOTFVidU9pa1ZRcXlHc2RRTURTd0ZSTC1LTFRMSC1ZdDFDY3NJOUJReE13OFJuVUNzUFVCYWx0NmdGTzFfN0M4dUo3U3QxcmkybElLdVZXQXd5WGxfRlZGNWM1bnJGVXlGTGlQMC1qS0pLclUya29GaXJRekZVcUk1REFRdVBwYWx4NUlDTnR1Q1JDVlBKMkZ1bnZ3NExUWkZpRkVNNDRmSGFVeVVJeHFsdEtXQ29Mb0NNdVVQU3RuSEtMOUt5b1pxcUgxX0FlZC04MXc1N2Q5SlJIVEt1VC0xdE1iWXdGcUt6aWJycE51cEt1NklKOVNBb21wY25DQ3NPcnBYRUgyWnJyb1RNdGlZTTJTWUZVVktkWmtua3ZQTWIyS1FqcHRsSUJhald3bHBRcW43MUZJa3JIZ3hkOXY0UWE5Q0E3OTN4RjVPMA?oc=5"
     },
     {
+      "item_id": "61c28d3d75421f14",
+      "published_utc": "2026-12-24 12:06 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Urban / Residential",
+      "status_hint": "Extinguished / Contained",
+      "title": "السيطرة على حريق اندلع بشقة بمدينة 6 أكتوبر دون إصابات",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9kaEFBY2JLZ0hndjJIbWw1VXV5QVNtY3NrSkFxZXlNUkRvVFk2bk9OdVk3ekMzVGc1VTd5R245QU1LX2V1?oc=5"
+    },
+    {
       "item_id": "a6132b24b5d8f5e1",
       "published_utc": "2026-12-24 11:20 UTC",
       "lang": "ar",
@@ -67,6 +89,17 @@
       "status_hint": "Reported",
       "title": "استهداف سفن قبالة سلطنة عمان يُفاقم مخاطر الملاحة في المنطقة",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE95aFNBMUk2YXhIRXk1YzlQQmdGU0I2LVRKS011bnpfWG42TVRZNDBOeXpWZ1pUdmpUV2hDZXUtQTlVcUxY?oc=5"
+    },
+    {
+      "item_id": "ec3df6e13922316f",
+      "published_utc": "2026-12-24 11:09 UTC",
+      "lang": "fr",
+      "source_name": "وكالة الأنباء الجزائرية",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "2026: Année de la poursuite de la consolidation de l'édifice institutionnel et du renforcement des acquis sociaux",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVmdlajRqc0l4RGREMjNaUjFUS3VtZ2lXN1ZNb0lZOWlaRm95Q21hcnFRUEtEeHR3Q1RyYlljalp6RlBuTjA0TnhMX1d6OXRXclRWbFo3V2VnLXdsNlVLcF9DVmR2R2NxN1BOcGZWbmNIVHpNeGtLbjJWY09sV3ZEZXhQMVNUbGdBQV94RWtwNEZZOWxBa2l5WnlSc0RMZHRDR1Y0YUNUTnJIV1pIR25mNmpiZWxJdmdib2lHNUxZbVViZGR2UDRiNTVURlh0QW0tNlVtZ1lhZUhTMUVaaUJ2cGNuai1oelJ1VW5Edi1WYmswV1phb0dSdS0wUGtUWUI5?oc=5"
     },
     {
       "item_id": "88fa11d4898e6a69",
@@ -124,6 +157,17 @@
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9hMlJjTklOel9iN2diektCdVJRWGFaV19uSHBkMG5fRUxCbldjV3p0Vl9EX29raUxvSS1tcHZBTGExZU5J?oc=5"
     },
     {
+      "item_id": "13fbccf751463e1e",
+      "published_utc": "2026-12-23 21:57 UTC",
+      "lang": "ar",
+      "source_name": "الشرق الأوسط",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "برلمان الجزائر يقر عقوبة الإعدام في جرائم الحرق العمد وخطف الأطفال",
+      "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxQM1lGY2ZERDd0bXoxVWdoRzR3WTJ6VUlpTDFJck9ua0pBYmRtMmRQUzZGaEFyRTdESkdBVEZ5Zm82VjNEZmRncVNMWGxoTXExYUcxMXRIcm1telkxXzNlUXJfZ052LUNCWFpGNmRPT1FTRWVSRnNCWmRuQnJ1d0JOOFN5bUhGaXVxRmx6ak81c3FtV2NtNldlMERDVmgtRG9QU1hMdUZCaWlDWVc2aDdzZkJ1akoxXzlxbGJYMVE3ZXlvaU5qNGF6bDB3Y3o2YXFlRVBWVU43RG40VXBVSGE1ZGQ0Q0FyZUVZQTd2ZFFDeExSQy1zWUpLQkJvaTV0UjM0VkZDWl80SWo5WWhaSEZKODN3czNBYktOejVta2ttc0xNNUJOd2hJS2F6SE5YQlVodjNSdkR6QnJRZUV2eHBFbGtMNzVoQV9Ec0FLblk5RDdlWXVjWGMxQm5EaUVpRlp0bHZ1c0pBdEo0RmY3akc5bVRJdzlCS0lfTlpnNGFQNXA5MDRQRmc3d2d2akNjZk5xSHdQREJiMmNPbFY4a08xejMzYjAxZkZtOFFaS1h0Zk9Jb01TUFhNNlpEY0kweGlZMkVuR2oyYU1oVHVCV1FvWlNFMGo1T2RrY0pqa19mQzJjczRhT2lpOXVWRG56NS1qTTQyaDJzelQxRGNsR3doYTlsQVNiVkYtakJxXzRIMzFPS0pxRWFUbjZkSElSVUw1aDU4WHFSWld5VmlrMWRpU0laR2FsYWVoYnVNd2EtU0g1Mkg0eVNsQnFKN0pBZlFNNjBBV3VyUnU0YkdOR3dVMmtqX21KUjhQQVhUWkkyWldGLUxMWGpwakZjSk9xNkVER19yZGNLWk43U2xpcFY0ZHFR?oc=5"
+    },
+    {
       "item_id": "63ac146c92630a0d",
       "published_utc": "2026-12-23 21:35 UTC",
       "lang": "ar",
@@ -133,6 +177,17 @@
       "status_hint": "Reported",
       "title": "الجزائر تلجأ لوضع أجهزة مراقبة للتأكد من عدم تجدد الحرائق",
       "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxQeUtQb2trY2JqaVNfS2xQRXZHSnd2YnMwY3Zab0ZlVzhuRm9hUWg2N3lIRHVtcmhoM3dxX2xjRGRoLTRNdjBxbVNkTWRfQm5kU1BlX2RzSHd4TUpsWDZST1dwNm1UX1FRVU1iNDJaSEdOSVQ0NXR2ZkNFV01jVHhKUUt2ZlVGdkxEZ055OHYteF9Fc1FIekN4Q3FDY3VOYWNMcEt5SVF5QUl1MW9YYWJNT3JXMmFZU0tqTUF3Y0UtRzJ3Y0FuTmY3WU5qQjc4VzloUkY3RTdUQVRUZUowbGU0VjJtb3ZEa1pMZnN0ZTRHSXdGdWFXUmx4TkdvVUpjM2RMX0VZNUZNbjNYd3ZDN0dndU5QdmJYM0NaaHhjeDl6Q0Q2VlJjYmV4NDVhcHJMLUhLV1FjQ2pqeWxZelQxY1hiTmYwejJZd1dOU21KQUpzZzhSMko4NmxYbFJ3eVRaeXB0WHktTmZMWV9HSEpYMGxIdlRzeUtTWkhDZ1RhbmNBbGNKWm1UZ1dVZjdOMlBUdFk4MUV4UjVPaTh5OXZnSHhlMHFZX3JVMl9Za1lFSkNVcTBhY0ZDNFRLMnNhWVZxamtTSDRLQWRFYVBrclhaZUdoQ2RWTzExcjhTOWN6dlpxTkx0dFJKbDhzUmZDTTJKSF90NHFpZUhZMXNPX0VZQW1ONXQ5S1RoYmYtc0pVTTlpR09HV0tQUGdqa0ZfamlSWFJobTlmOF9yUnpod0F3cVIwTVlxc3VsREc5Rnd6V0ZGbVpVazE1SXQzQW1zYlJvWWtkWmYzcVNYZGNrVnNRYzdmQ002U19xUm5Hd2IxRG53bmtsc2ZzaGJQSEdmcnlOTTdsVnJweFc4c0pJQQ?oc=5"
+    },
+    {
+      "item_id": "4b94f5cf109e04e2",
+      "published_utc": "2026-12-23 16:58 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "انفجار عنيف يهز وسط كييف.. ومراسل \"القاهرة الإخبارية\": هجوم نفذته مسيّرة روسية",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5fWWQyUG15clRJZVVJR1lsd3JHUEtNWmFXZjluU3VHUGlmVDhHcjQzWlE3akRoYmZycGJqOFp2SV9kQk5f?oc=5"
     },
     {
       "item_id": "7c93dca244143a03",
@@ -1046,61 +1101,6 @@
       "status_hint": "Reported",
       "title": "إيداع 4 أشخاص الحبس المؤقت بتهمة إضرام النار في الغابات",
       "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNZDRkUVR0WmM3NTh4dlpnNDA4ZHdadm9SalRjNWpMV19iZWc5VmVfU3g1UkhjTWZWQUM4U2M1VWJXZk5WQ2RKYmxleWxVakF5bGw3MGdIQXVtUzk2ellFTE84cVhORkp3dFU0Ukx5Z3EzQU5sV0ZqQkNUSDItN2JsUDFjbU11WGV3a1FZYjcyOG5SeXdxc2hTclpfRVZwUzlYVHBoNUk5VHdfRHlraEVNQ1FJS1Y3NUE0YnVLSlhFTHhfbXdpTV9yQmkwQkpNaHZaek15MFJzcjFKOVl5LUtfUm1UOHR4N1VYYmtpTmczTXV2dFZwQlhmWTBCYW5FMndzX2lraVhiNXdLZ1dwd1Rva1Q1elc5QW9DNUNOSEg5N3hSeExYeUJTMzJRdDc0R2V2RTZlMGp5bjk0WWZqc05UVVFud2QtazJGNUZHaFdlU19sbTRacXNIcUFHWU9wejU4SGhidm43d1U1bnZ2VDg2TEZDYVRRTXh3UzFiVi1vWVEwVlZ0cW82ZjJ3Vy1IdTJaa1l5b1RvaDNqc2FucTc4UGxGVkZSLUx2WHdJM2xqTUI?oc=5"
-    },
-    {
-      "item_id": "0d5f69ef2572b8bb",
-      "published_utc": "2026-12-20 20:22 UTC",
-      "lang": "ar",
-      "source_name": "خبر برس",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "تواصل عملية اخماد الحرائق عبر عدة ولايات",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNYm8tTWZpV29ybVBPSFBOUmNvdEJrd2pDUllHY1R5OEh1cWNiVGQxb0hpOXZ2OHpQRlcwbVE3MktwQ3d3QlRyU3FLcmZWM0J5cldPMExWVTZnbWNVY2tIclE3NnVIdkxCbkN3Nmk0enR0TkZtSllrU09KZnhJbnJpa1pMcXlNMUJIZE5tSmpNRnJtc2xQcVhIcmh3YUhGcEVuQ2NYOHBXYTQ4bUp5a0tPWHJId1AtTXVVWW5ZdFVDMDdRdVF0VWdBcm1nLXU1TDZReVZYUlRndTZodzhwVUpuQkh1R0cyQzlTV3czMTF2LVVHUGFjX3Vad3RZdDNDYmswRm9LRWJJdTR1TGFNaU8zT3VveGYwWXVMV1dnVURvRFg3UWhrWWxDeFd0elJzV2NCcERWRVYtVGswRUVTcm5WQkZ4M2JweGVObkszUjBR?oc=5"
-    },
-    {
-      "item_id": "004be667c635b604",
-      "published_utc": "2026-12-20 18:52 UTC",
-      "lang": "ar",
-      "source_name": "الشروق أونلاين",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Urban / Residential",
-      "status_hint": "Reported",
-      "title": "الجزائريون يؤمّنون أكثر… 150 ألف مليار بالسوق خلال 9 أشهر!",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcEhmX1dJaU43eFkwMmE4R1ZmVzBXSVlycmV1czJOWDJfcWhhU0MwZmt2TDBtTEZMRFNad25wb3Nna1pwWnlUOVR4WnQ5V0RmWmRiTFprc05rVmZ5SV83b0txTGJQLWtZNFl5eFpHQjRLUjd5SFVIenNhcF9rT2xLdHpvdHk3UDJWOGxEYnp3ZS1uQnRfWndNX29hRGU4VXFVWjUzMEhRNnU3WHNlSk9vSzc0ZGZxZXp4NXBnVnVuUVBMQ1pjS1pyV3RuSEtqX3VxRXd6X09Eal9OaDF6WlMzb3p5N1B1WmxaTDFDNGp6LTBVUWlTbmpYUFF0clVBNEk4ZVkyTV9xMzcycnlRSzBWTXVfeGdSYkhrOXBJWW1TdTJXSkpQLVB1czROQWJlb3pKVUx6WEhoWVBXUGxmQ2hfdkxR?oc=5"
-    },
-    {
-      "item_id": "f86b4a000f5c6be7",
-      "published_utc": "2026-12-20 18:51 UTC",
-      "lang": "ar",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "التوقيع على مذكرة تفاهم للتعاون الأكاديمي بين جامعتي \"باجي مختار\" و ''دوكسونغ\" للبنات الكورية",
-      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxPcE9pUVh2cTNBazJKZkJHVGpnSTVRVDZTd2hhTjVlMER5ZmNBS3U5YzF6UlZCWE04UjZxZXc1dFZWWXBhenB3YTFhSWhmSlc4dWNmSlZqZHVwTmxLQjh1dWU5akRoN1U4ak5fUU9XamdOV2FwVExXWGI1aVlCcV9fbHU3cHI3Y0hYQkhSWG56OHBFOUNLczFZWkFzRlZZRGdzMTlyLW1JZ1F2NjJQYjM5S1RDSC1fdThXa3dhTzNSajZFUVk5NHhUeGxBUy1nSE03Y2xRSXl6N0U1ZG11aVp0Z0oyY19kanBwTlJaT21SUDh5Yjltckp0YmRWY2d5MDBiRVBpdmVMQlRkM3drOGMydEp0c0F3XzFneWhNeUhUVXdYcmZxS3ptSlRHRnFVMkdEeG9ITXFURUtKQjJEb0QxUkpyYk5JaDFGYnc4MHFpTERWWUVuWEZmbERfZ2lKcUlFQ1ItZFBUV1NhbmxGRUxuekRETDBYUzNjU0lYZE9XZFRfaG5qdXZCVnpXRXBpbHFqbHk4RHBwVGFRYk1yaWFOU3h2blF6SXh1X2lKc3dVSkRRbWZmWFpETkRmRVVKZ1lndFpsYmhDVXZWS2tjaFpTUU9rNXNiN1lKUy0tYzg1Z3VzM3RwSlN3cnZQYmV1aW1tNDJJZWswZzlGOTA5cUp6eHFscEoxeWdlbjZ5TUdGSDZGSzFqWWVzNF9MYjRVV1lUSjE0SlN1MWw1ZDYzS2NTUE1aLVBiVHZnVFlVbTVQaWFfUm83enQyZnhTVVlncW5OdW5KelZucDk5QjFmUWw3Z1V6cmZlQU9Qd1N4RUh3aENtTXE4RmZOZENUdFB5aC1URkN0TFJOTjBhci1yb0N6Q2diYXFmc0p1YXZVLVloNGs5X0x0bjFva21PRGNVNE1YRmdnNHVHVWZuOTZ6RlhWVlpNa2RubUNiVnRNdHJ1UTdYbXBWTV81LUN1amx6Tzg?oc=5"
-    },
-    {
-      "item_id": "5b7c5770de44bd57",
-      "published_utc": "2026-12-20 18:43 UTC",
-      "lang": "ar",
-      "source_name": "Anadolu Ajansı",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "الحوثي تتحدث عن استهداف ميناءي جدة وجازان ومنشآت طاقة سعودية",
-      "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxNWVV6bVhHeFhNQ2RnTUVWa2R4RkJxS0ROSUE2c3p5NWdfR3JJbW43cFVfOExTcU5Lc1pydWZ0Z1d3Vmc4bDctdTdZbHdmRHVmVTZEM3dPZHRPMzZjTDNkWExSNERKN2pQVlZlQUFmcklkYnAtbHhCQ3FHOTY1WVA0YXdqU19jc0JNbXF6djBRNFE0bmN2TVUxTEtFejJKel82VWFsdnQ2STFUeFNDM2NMcFlUU0ZLN0hhTXhxVHZpNFZKV091UTU5OERUdV9sYUU1QXI1TXM2U3l4dHdYR292NUVXUnU0WmtOSEpUV2RFc19fUnpvSVFHakVfT2FNOGNpdHJXb2ZpSFIyeTJFNlZHZWg5REJPYU9hQ0xZSnA0bHFoZENZSHRyUnVNdkhQX2hwY3RNOEZLRmpGUnczV0dJcGZFeE5MRlZmTFBpc3hTQWhwRUdFRFZndmxFdVFLQlJFeFpDamVoNG5aTWk4N1JkUkd0Y2Jqbks4a2xmenpmbjNmY001N1lQSDFPZUIwWWpGTHA0aHU2aUt2UVpOalZsbDVJLXJMUmRsampiUHNPTXpGRmk5ZEdBSTI5Y2dPcFRaOEFyNFZVU3hzemxPZ0d3T25oSVUzZlV1a2k3dG5nVVNibFVFOGRfSU5qa3dsRGRUOUZEekVoVy1JZXloWGFGeEczXy1wc29oVkc1SzUwTF9Fay1pRngzNHpOSFpDaS1BZzBjM0VvYUtnUkRmd0o0SmVKX1d4d1Jnb2RsMldSbXo2Z2dmenZ1UlVB?oc=5"
-    },
-    {
-      "item_id": "7fad4376008d4195",
-      "published_utc": "2026-12-20 18:26 UTC",
-      "lang": "ar",
-      "source_name": "الشرق الأوسط",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Extinguished / Contained",
-      "title": "الجزائر تعلن السيطرة على جميع الحرائق",
-      "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxNbFR3MDZVTFBmc1YzSEtGdFhxRk5ORE9zNXFtZDFBS1hJWXNRWXdhOTJ4WDVMZXNsR0V3VDRjMTBSRkQzWHJPMDFNUVNoRTJVYkdubHZESDk2UzZ4VHFUTl9ZUDBBQ0FwTHNnZDhGaElfU2taSUVkU0FqX2UyUEU4bkt4aHFtd056WHhpNDB1ZlJfalJEYlV6Zi03ZFV5Y1lYRWt1RkpHTERaRWdSWlFXX21mRFlzc3hVYTdDN3NsdmNFWmI3OHhvQ1BEMkhCVDRVMHFwRmFULVZlZTA5U1lmVDUtdXdJaGpTMWlGSmdoZmh2RVJ0RWJ0RzgyZHYxZG9FcFJnUVpPVDc0SjFEQVhCZFE3NGNqcm9ZbVdrTE1OdlJkMWpFWnh1UFdwUm5Wdi1TajFqLTZqZVp2dk1GQ3FZVzBrVWpPU1Zvb3lHcng3eVlMR0l6djk5enVpSjVkNzQ3NzhDSVVfdGltcHMwdU5PU1YtQlprZkJhdEUtY3BFR2h4NEcwZjlBenNwLTVhTVprMmNjMnZQcDFqQ21uR04tS09HTGlSMjBrdy1CUmlOdklnSEsxbmVRWGlBRTlvZE8wZ0staDBKOThfQUpEN01CTzR6eHItbFpWMHg1RDNjSF83R0xXYmMwUWt2Ynlud1FUMnhKanRXSW5nY1BweTY1SFhjQzE?oc=5"
     }
   ]
 }
