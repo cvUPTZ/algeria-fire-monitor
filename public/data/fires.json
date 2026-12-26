@@ -1,7 +1,40 @@
 {
-  "updated_utc": "2026-12-26 14:00 UTC",
+  "updated_utc": "2026-12-26 22:39 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "7896d205130a79bb",
+      "published_utc": "2026-12-26 18:03 UTC",
+      "lang": "ar",
+      "source_name": "الخلاصة نت",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "اندلاع حريق كبير قرب مصفاة بيجي النفطية شمالي العراق",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nLVJveHpmR3NEd1JLLVdZSFAtTnBPa2dqX2JLNzJ1YXlfWTFlbmZMZmJucG9SWEhYc2FhSW85QjhhemgwRFJXallJMlYzYlNjZmc?oc=5"
+    },
+    {
+      "item_id": "350369b96037418c",
+      "published_utc": "2026-12-26 18:03 UTC",
+      "lang": "ar",
+      "source_name": "مصادر نت",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "اندلاع حريق كبير قرب مصفاة بيجي النفطية شمالي العراق",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BUl9QVGNFZ0ZPaEVMX20weTNvQVpRbnNKQXVGUHNqQjl6bnVud0t6NEd6aDNlRXZWMGJyT2J0VXpoQkxVdWloS2h0dnltUGpyS1RZ?oc=5"
+    },
+    {
+      "item_id": "b8958efee0debd48",
+      "published_utc": "2026-12-26 14:12 UTC",
+      "lang": "ar",
+      "source_name": "خبر صح",
+      "wilaya": "Oum El Bouaghi",
+      "fire_type": "Vehicle / Transport",
+      "status_hint": "Reported",
+      "title": "أم البواقي: وفاة شخص وإصابة آخر إثر إصطدام شاحنة وسيارة",
+      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQWmRwcHg4WEh4bkRSRkw4NXc3Z2RRanN2WTlNV1NTTFJJTnBJS0JrVjc0X3lkSGFDaHRvQTNIZEdPcUNHcUF1QUczZF9IVGhVU202dGlRMHB3Q2hVSlRYMjZSVmFCd1Z1X2gybmMwR2w0UmZXQkR3Z1lSZHM1Q0hHN2Vxbm1acm1pY1dhZ3NGU01reUFXd0xpeTBNMFpwRlRpSUhseWZmUVhVWlY2UGVzMGtOcGxkcXR2VklHeDVJemhMVFBaQTRDc0ZUYS1QdXdJeU1LYk5RUUF3SHd1cFZ0ZXB5WmVONDZVVWMtUC04ODZtaUFpbVdMTTJnYmU2ODBoSkp4eGVxaWdheVdiTGlBek9TakhCT0NKMUpzSGJaNXcxc0VBYUxjOExYeTM1aUJZYmF6MldFSDg1ZmM5TVdWT1RoNFlHNlBWVnZjVk96a2o4MjdzNHhJWGFkWXdDaGpFcTVuMWxKWFViRTVxRXp2Nnp1NVcwVFh1QU45LWpERTVfOUhTU0VybXhYVW0yNXF4T0ZZMXMxVlNaZVZySDd3NEQtNVRSWnRzSk91dEVIUU5xMDVhNjlHb3Q5S3phUQ?oc=5"
+    },
     {
       "item_id": "d2bf2cb57bd36e61",
       "published_utc": "2026-12-26 13:01 UTC",
@@ -12,6 +45,17 @@
       "status_hint": "Reported",
       "title": "عين الدفلى.. الإطاحة بـ 7 أشخاص وضبط أسلحة تستعمل في الاعتداءات بجندل",
       "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxPbkg3dkZoM0ZMUlVfUFhnSEVqNTRZSU51UFA4M2dtZ0FtWV9JaUhPbEFWdG9mTktBSzEzeHlrZFRZMG1zX29Rckc4MmZGYjlMRzhZMXRTcVlETl9SeEM3ZlRublpZTDFkU2NMUkVuZWVyeUx4Nk5HZ1RwSXhjZmJXNEFsbzBzUWFHRTlFMjY1Y2d5a0d3TXNYVU85SXNMYTdtWTJ0T1lkZGRBV0tTVlJWZTlYVDhTSVZZbVEyYnQ3QVIxX0h0cTEyVXBvSk56MU0zVzctelNwYl9JUDAwSEJZWVpwN1o3a1FnQkxtYmtsRlBibnhMcGdFb3FxbkEwbkVCV2FHdWNaa2VBVk1yV3FXZTFROHI0RzVlX0ZkRjBLSS14ZHhDSFdrQUJ2TmYxOVJzMzc1eG9zWnMwM0F4cXVQcTVNdXpaaGpzUHBqZFE4Njk5YmZJR0Z3Q0EzU0dwRkdjUk1jaUJOYUhMbGVrYlN6ZmdoNzY5cjB4Y1Y0LWVUQzlIVjNrSWxYbVcydlAwMzBfaEFYYWswUVltOTUxc2pNNG9wdUxqeC1UMkp5aF9ZbV8ycTJOMGVfWGJxbDhpWkt5cUxzTzVONmE3dVV3VEJmTFVlMTN2bUhVcnFrTzB0dEtZYkNtMnNmRk45WnZ1bVprSlpseWRtZGkzYl9ycThIQlVzV3dmdVl4X3Fza2wwQXg3QQ?oc=5"
+    },
+    {
+      "item_id": "e8bf389de499ba2c",
+      "published_utc": "2026-12-26 12:36 UTC",
+      "lang": "ar",
+      "source_name": "جريدة الدستور",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الحرس الثوري الإيراني: انفجار ناقلتي نفط غرب مضيق هرمز",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1kcENZemcyVHdyQU9sTVEySWJaRGpfQWhqWklMamx4Z0EzQlFXTHNrZWhadFFObi1jNHhYRFZsVjY0WGVr?oc=5"
     },
     {
       "item_id": "0e211e3fed58fa91",
@@ -91,6 +135,17 @@
       "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPR2txOV9sMTZENjZfbjdtWWFTcVVfdFlZOWpHamxINEJ1Ti14M0tCN0FhdlhjRXUxc0RabVM4R3ItNDJ0YmptMTRkZWh2Wi1LLXMtX3ZBbFp4b3BEc1UwQmF2b2xFZTR3UHV0RWVwZXFGNWZZc3Njeks3YTUxMm9HbjFuM3ZWcnQ3M2dOTXYxMDBzTFhVLWcxSWN0eHZEeTRHVTRrN0pmRmxidy1GR1FDbEFycEswZGFtbGJxcldONXZFYXM1SWNHSDR4VUdPWXF0Wk5ucWRZeU9DWGtldm96U2QtVzVNcmVfNUlqUmRnTS04dF9SQWxnQmtLNTRuYjZsMmVpVHV1aHFVMDJrUS0zWnJtOWRlUmdvT0lzYnBVQ2EzOWJFTkVnV3drY2syVGNWaHFrUU9FdDBhV2Jacy0zcE5SUDl4TllETnZadg?oc=5"
     },
     {
+      "item_id": "d3f2ce6ec4ce03b9",
+      "published_utc": "2026-12-26 09:22 UTC",
+      "lang": "ar",
+      "source_name": "https://dznews.dz/",
+      "wilaya": "Béjaïa",
+      "fire_type": "Industrial / Warehouse",
+      "status_hint": "Extinguished / Contained",
+      "title": "إخماد حريق بمصنع لإنتاج السكر في بجاية دون خسائر بشرية",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqOXlZQUNNU0dzRjFYZVgyVUV3eHk3UjIwS1pEd2I1QTYwMVUyZVp6RHRvS0xWREFocW5jNGx3OHg2dmJRdFJEb09zcksxUWlFaDQ5RUlTbw?oc=5"
+    },
+    {
       "item_id": "c9f29bf04f0d7bc7",
       "published_utc": "2026-12-26 09:19 UTC",
       "lang": "ar",
@@ -146,6 +201,17 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1SHBMdHkwbERKRlY0ZHppVmgtb3VudHBqS1d1MEhxdlFzTm1NeUhCM2IxbnNabVpfdU5xSU1jWnhYdXJRZGluNTUtZjlZWlVpMFA3N0prblFLZ0QtMy1xYQ?oc=5"
     },
     {
+      "item_id": "282f7fa8467fe92d",
+      "published_utc": "2026-12-26 02:03 UTC",
+      "lang": "ar",
+      "source_name": "أخبار دزاير",
+      "wilaya": "Boumerdès",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "بومرداس : يوم تحسيسي حول مكافحة الحرائق و المحافظة على البيئة",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQTUhiYmctUGt1NGktSW5BVmVZelJqMzBnM1VQQ1VjM0hXSjRsel9WS3hwcThEMkdOR3FVSHB2b2xfUDhsbG1lNXpEQ2I3akVmeGlydTU2VVZWV3VGWmMtYlJLZ0pEalRST0RpRlBZWGdMNG5EdklHUWhqLVpOdnFXVjdtbGRYdXVwQndSSFE4ZndqMElQVHVoc1o1R1ZwMk0xRWdUd0xmV1FVa0lUUEs4eXZLVHRRX0FQdFFTeklJWmZZODRiYzBJSGRQTXpkMXJvUkphQnlBVUZ0c2FvV202TjNfQlpRRGRoYnBpbWJQaFZsbXVzdzhKOW0zdXhPaDMzamlDV285LVdNaGtIZ3JEbWNEeGIwMVFJc2taT0lwNFZOSTNMXy1mTU5JbkhFYVh2dG5EOEdOaTljWk4tRDBZTjFzWQ?oc=5"
+    },
+    {
       "item_id": "6346391cd69689c7",
       "published_utc": "2026-12-25 22:37 UTC",
       "lang": "ar",
@@ -157,6 +223,17 @@
       "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPXzNHY0VacC1IVWhraVlaeThMOC1kNzdhUkNGTGNUQXY5RTNLbW1LQmtBQWZ1MHZDaElPaGtESUhkN284WWFhNFBaTFkzTEx1QXRVTnlUdnhHb1M1aUJTRmpWdG5KbkZUVWY3M0E2amJoQW5HbzRPV1p0N2V6RmNYam1yai1ycng0endVRFZ0MnFPZFlrTExQSEhRQmtGdmFQNVVKSUl0blJyRnN0eWtGcV9LWl9RTmJkQXprUXU2eHAwd3BaRFhCR3U3SldQbkR3TUJvTjZpeXBxdmlSWHZlSFk5eHRjblZEYVVjSWJveVhsc2dVSWJaNkpNWi11YTRlZnJBUERUWWRKXzROWU4wc296dDZreGgzaGh6ZUhYSklOODlobXJGNUtldmp6bmZHVk1wWnAtZURyVzFmWTUwYTlyQXRXck54aFlUZkw1amV4a1dNRndHQUF2SkpUMlhRaTVPUWwwMmxzMXg1ZGJ5eDYzQQ?oc=5"
     },
     {
+      "item_id": "c583abb7302e5812",
+      "published_utc": "2026-12-25 21:30 UTC",
+      "lang": "ar",
+      "source_name": "UrduPoint",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الاتحاد يُلحق بالهلال خسارته الأولى في الدوري الممتاز للكرة الطائرة",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4RFpRSkU2SEJvVUsyeFY1NktiQVRnVHp0QUJyNDZmMVdvOFVMZFJxLVlXby1rTlVPa0ZKeC1udVpxS1A2UlktS3ZWTkVXMHVEaHh3ZEZkUnRmQndzVG1sSw?oc=5"
+    },
+    {
       "item_id": "8f6ed5bd5025abc5",
       "published_utc": "2026-12-25 21:27 UTC",
       "lang": "ar",
@@ -166,6 +243,28 @@
       "status_hint": "Reported",
       "title": "إيران: حرائق واانفجارات داخل ناقلتي نفط إثر اصطدامهما بألغام بحرية شرق مضيق هرمز",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8tWjNoV0xGM25RTVBCeHFHMHFlUmtkN1VyY1ZhSEJyRDROSEFvTWJoYnQ4ZTdaOXpkaGtzbVlHSGpIaGNi?oc=5"
+    },
+    {
+      "item_id": "3e47163ea4aa0559",
+      "published_utc": "2026-12-25 21:20 UTC",
+      "lang": "ar",
+      "source_name": "UrduPoint",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "موسم جدة يستعد لإطلاق فعاليتَي \"ونتر وندرلاند\" و\"فروزن كاردز\"",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53U1RENkFqeS10TFR5SktUVUpDejd0Uy03OS16UHg0c3FiMGx6V09MdWw4U1VTS2hWOFpBMkd1NFlDQ3BBdDNfRjhxOWdENDJkS1haV2NpTEtYLWFrRWp4Qw?oc=5"
+    },
+    {
+      "item_id": "418c6b3c32839c70",
+      "published_utc": "2026-12-25 21:00 UTC",
+      "lang": "ar",
+      "source_name": "UrduPoint",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "6 مواجهات في ختام الجولة الثالثة من دوري السلة",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xZ2NyZ0tWQ1VQYzQ1dVExbG1yZ1VZMm1DZkxhMjNrSTVicHRtQ1Q2aWNVTVpjSWwwd1FNSGphUUdoRG9uOVM2TWk3NjB2TjV2UXhheEI2dms2T2RORE1CUw?oc=5"
     },
     {
       "item_id": "12f9ea6858e725ed",
@@ -287,6 +386,17 @@
       "status_hint": "Reported",
       "title": "مصرع اثنين من \"البايكرز\" إثر حادث على طريق الروبيكي",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ianl0aTBfS2ZMdm1MZnF2RFlDQVA3TnBKY2dacHFmVE5tTHdTaUp3X2ZLSlBYcE5yZlJ2T1R3NEt1SVE0?oc=5"
+    },
+    {
+      "item_id": "229aa60ae697d72e",
+      "published_utc": "2026-12-24 23:19 UTC",
+      "lang": "ar",
+      "source_name": "Attasiaa",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "حرائق الغابات والنينيو صيف ملتهب يضرب أوروبا وشمال إفريقيا",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPVTNpNGdlZm45bFFYdkRUWkFyenBEbTdELURqaXdHOWJ3cnZSYXBsTGJJZUR3Tk1yZVU0d0pCaE8zTFpTeVlnLWZDMUNtNWlQRGlwWHB3U2pQR2pDZlJlYWNSbUdNYkZ1UlcyQ1hVb21CTzlodGZKeV9RTVNTUm4xOG5McVJoNjB1RnBnZXlnV29fSHBKbUNPVUFTc2o1ZG1RZDkzZTdTZkZremVrbi1mWXRsbEppcmUxTUVJbDZjNnJfU2NuRll1OFhEeHY0ZmVDM25mbVlESWk1M29VdmhtclEwTmJ3X0l2M29tdHN5c18yWGxRblEzSkd1WWROZVpZQjBaQ0hwZlNZWjVIU19RRDRhZGl1LVE3dkZMMTRrSjNxR19WUTFYamxLbkUzSTlqbnN5RGlmejJmRFNTeTFDUFhxZmYyZw?oc=5"
     },
     {
       "item_id": "06186c55549ad63f",
@@ -991,116 +1101,6 @@
       "status_hint": "Reported",
       "title": "صحيفة عاجل/هيئة بحرية بريطانية: اندلاع حريق بناقلة الغاز بعد الهجوم عليها جنوب شرقي خورفكان بالإمارات",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByNVRxRDhJVmNqQU9mNnNMdlZsZXROWHlmZ1htWEJZR0RRT293ejFJMURxQXhkUEd3aGJR?oc=5"
-    },
-    {
-      "item_id": "6ffe33f1d83f47ef",
-      "published_utc": "2026-12-22 08:49 UTC",
-      "lang": "ar",
-      "source_name": "الجزيرة نت",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "برشلونة ينتصر على أتلتيكو مدريد في معركة جوليان ألفاريز",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPY25zTkxqUmZYV0NlX0d5dmxWanFmX3BEQ3VPa1ZYMFhMQ0J4R05zVERXM21IeHhHR3ZrbkNQNUkwWVlmY2x5RC1uV2tXVWowRzdZaFpTYk5ibDA0YVBycWh6a0U2TmpiWDNXN2FDYzhSaGN5bFRZWi1ic0RlSzJxZEctMEdXbzhSQUJOcjNyUVVLXzNJdWJoWU5SbU03YVc1WGJzY3hTXzZER0llWDJucW9DUFlhSHUxcTlWd1N4QmpzenFKVkY5TUVlbWJDbjJ5aC1ZY2haQURiek5zSDVzMTVVZmpQNnZJck11bUt2eVlOZ0lOemxpQnpEc3BDTks0MURFVWE5Y1phRElaS2NPWC1jNWpRNmoxeG1RWWF0QWhrYUNnMmFtZXZWU2p0NUt1WHJSbWJMd2tsSDNhTUZWUlFmMS1uWjhPdE1yU1JfbjljSFRGOFBMT0ZiSQ?oc=5"
-    },
-    {
-      "item_id": "1b51022622b4375f",
-      "published_utc": "2026-12-22 07:46 UTC",
-      "lang": "ar",
-      "source_name": "الجزائر اليوم",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "المسابقة الوطنية للصحافة البيئية في طبعتها السادسة.. من هم المُتوّجين؟",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPcnpQckVsZGdWUFZWTkxtMEdzLU51LVFkV0dEZnNxbTR6ZkdmMzdkRVpIRmpLcWZDOUZKVFBaRnVzbTNsbEdDYVFGdENJa1VyUm1rZy1sQmNVLU1rRlRCN0ZtMUZvQ0hsMFBXVW9hYkhTQldTRENxNUtZaTNmaWNZRUtuRDlRVktNSFN1RElfaGljOWlKWkx2TDg5R01OdVhob25waUZlVkl6TnJqTFctSjhtVEpzMzVRdzF1Y1NZM2lTZDA1WmVESUpxZzBuRy1OcWVXMnI1ZE8tbDNqQTZvdlJUdXZ1MXBTUF94SFZJdDdjVzY4c2dzRW9nMVdMVjZBU2NZOS1SUDJsdUpzdm1CYWNONEgxY3JhRlpJTGxSY2UybjJybjNqdnFZWTZxZGJ0M0NxTFA5R3hQbmVjdmNmal9YaTlhMWdva1M1Uw?oc=5"
-    },
-    {
-      "item_id": "ce616b0eabb34da8",
-      "published_utc": "2026-12-22 07:30 UTC",
-      "lang": "ar",
-      "source_name": "النهار أونلاين",
-      "wilaya": "Jijel",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "جيجل.. بيان هام للمتضررين من حرائق أوت 2026",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQNWozaDZaQlZFRVpIcUNISV82Um9BVmdaWTJ4Nk9YWnhwXzZLM2lBd0FXeHItZTJMS2s0QWdxOHJ6RnVPQklXRjhIWng5TWtZVFhkb2lydjlPQWdPbUhadHlaU3NLNmZOZkZiRnduSjZ6VUVjM0JwbkYzRWdFVkVzZTBOb2dHQXhlSldPMnkzOWpNR0FNY0h5Y1JiTDFiVUl5WXU3SDYwd1g1V3IxMlpPUVFkcnpBdUZWOVNOTHpteXotNnAtY3llSWZwXzVCNFA3cVJJZk9aVmZBZ1Y5MjFIMEtmZkNfT1A1MTZKRFhKQ1kzYnVSN0dFM0JVXy1iUTdhd1VOSEJ3Zk1ITFlSSm5ac1VkTUJEeWJVRFZjMENjdGwxMjlyRGYya3ZGMU5Bc2JYMVQ1V3E4QzAtX0FwT18zdm5UVVE?oc=5"
-    },
-    {
-      "item_id": "86aae14207061bfc",
-      "published_utc": "2026-12-22 02:47 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "موبيليس يدعو زبائنه إلى تحميل تطبيق MobilisCare والاستفادة من 6000 MU مكافأة ترحيبية",
-      "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxQTzgxamlOUUNQZ3NVSEM1Y20tRzQwTU9QNW9FcUhfVVEwV2IyVmFId0lDa0I5WFRSVkNESnJsM2pUczRWekJ0ZXhhcGtGNWJTN1ROZ2NUYUxoM0hYMFhuTmt0WWN5d2RtUGFrNW1LYlAzX1A2STNiZWNDMnhucE1Ya0o5UVVJdldLYnNqUXR6SjFSOEItTWpURkROMXc4TWVYZUF4VnJiVTA0a2s2bVFOdURhMzlkN3Y4R1FYYklZblhXeHg5OW0wRmwzNHBuRjFvWWkzajJDdXAxY09NbVMxLVRaQUVZVXI2VWFPUi1KaVljeEtXRVBka0V1d2hUTFpEcHpjMnctZXVLa0FQUzlINkNaUmdYaU9xd3ZDb2xONWlPQ1dfZGJxRHpoeEtWdVRZQk84eWJqZWxUTE5Zck5nNVRBMXRPV2R6b1FOTUJaQXRnYTAzY3pKNFNRbGlhV095bER0cFItMUM0a2VoOWR4Y2x6TFg1bmJRTy1kUXR0NUh0emFMbk5iZXhfdWM3dGNhZE1BRlR5UUF3OG9QVURkQ28tbDFseHZFN0xqSHl2RFV2VFpid09kZnVOY2lpZDkwVDUxdk5teGVpcVJjYVd2Y2NZVmtWQ21hTkVyS3FCY0ZRck50cVBoY0g1V0hqTmpITjdJLUZ3QmcwWXZxbThoYWpfOVRsd1hSUk94aGtrX1RhY3k2WUhSS3l2cU1EaVhhT3U4cHRzaWJVajl6QmpYbU9Ybm5Rb0MtSzNmdmluRjEwQk1temNGV2oxSnUzZWJFYVVFc2MzMWdldFhmTElLeGhTSUxZSjlXaVl0NlAtNldPZ2xCZXVVWFktMVpGcEIxX3h6Zk91TjYzcXhHUkhaZUtyMDZLb1ptcjFMSEFR?oc=5"
-    },
-    {
-      "item_id": "f8198b2c6c47c524",
-      "published_utc": "2026-12-22 01:08 UTC",
-      "lang": "ar",
-      "source_name": "أخبار دزاير",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Extinguished / Contained",
-      "title": "الحماية المدنية تنجح في إخماد جميع الحرائق عبر 6 ولايات",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOVDJyT0FXYkpNQXpYRHhHMEx1NENvS0xPcnRsNXJLQUlkaFM4Ukt3eUt3cjNnaDZya0RPZGdUbGpqMUJFc252U3I2Z3pLa3NFZmxueGo2TEwyOVYwSFJNUWExNENGbWlnaXBuWXIwdUJlMThMZVR1Zldvd1lFcGtONTdUYUdfV3R1bUF5UkVVUGZINS1FNWVqcnZSWUdUbjJwVjlQaFluZ3EzWVk2R2Y4Q3dsSU42RkNWNmxsS2ZYS3RZMjZlaFd1bEpFYU14YXNWejFGNUFFWm5kcGktNTNkOWVkOFJmYkRKSXJKWWwzd1RJVlZQOS03UnJkZ0ZfSkppUkRlUUlEMnhpTGs0bHdWUHlRTDF5Y1Q5NHlkbVppcTNjcVFjSDJNazhoR3ZZbjZsTUVfTDIyU0Q0XzNiLWhzMjg2d3c?oc=5"
-    },
-    {
-      "item_id": "7587eb6dd0e1b3ae",
-      "published_utc": "2026-12-21 23:25 UTC",
-      "lang": "ar",
-      "source_name": "sahafah24.net",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "الحرس الثوري: انفجار ناقلتي نفط قرب مضيق هرمز أخبار العالم",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01aTNicmFvR3dGU0N2R205QzRZRGxtTXJPazM5X1hGaDVTN0M1ZzZZSmwzeVNCOURXeGloXzdmSVpybkFrdWdHUnBTTi12YzZLLWc?oc=5"
-    },
-    {
-      "item_id": "975f66782cbcd5e5",
-      "published_utc": "2026-12-21 23:21 UTC",
-      "lang": "ar",
-      "source_name": "مصادر نت",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "الحرس الثوري: انفجار ناقلتي نفط قرب مضيق هرمز",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92TEpDaU1tNlJNT2N0Y2NVM3MzUVV2WFktbkpTQlNRYnhaN1h0Mi1DVGxxcFlXSnJteFZZSUgwbGVFcmhVd0RBMDdPQVBJZUQyVEo4?oc=5"
-    },
-    {
-      "item_id": "067c1c28734efa0f",
-      "published_utc": "2026-12-21 21:42 UTC",
-      "lang": "ar",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "تكريم الفائزين في الطبعة السادسة للمسابقة الوطنية للصحافة البيئية",
-      "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOenZNVC1mZ3lsTzZtMTlCRFZuMkhhNHJCZUdVdGFCOHM4QUoyekc0M2p4WWNEU0tDak15dUttV1kyWlZtanFBX0xmQ3Bhd2dkdzA3cjhiMzZVQ0FLeWNqNzdHbUhJSk5BdG9lOVNrTmdyZ3JUTEU4eGppOXZ0ZkJjMXcyWkp0djBhWmY2NnA5YUhfNXlmeXVIRkgzOVgtaFhRZzRsUTdfXzY5eHR4NTlxUlV4VVp1TXZxaGg2N3ZDUnJWMTI5WFVaaDJCbnRsMUp1LV9vUjBZRk9fQlNYd0Y3Vkd5c21vVjRRNUIzSjY5X2xnYTUyNWl1TVFQSXlwa0hVZENrUWVGWlh0TnlVLVgwdzlSb1diX05YNTBCcThwX3d3NGIwbUpzUUFlRHhBZHAzYkptOHFPZ0d0bnNTbkxDLVBPS01KRC1yc2xuN1ROekRraGtNQmo3M1BrMnd3aHZ2UlFDazA3bGxQSE9WaWtSVVZzU21jNVBxUXlQdnJ5Tm5MRW9lTTFjSVdSZ180b2gxWEFGclF0YnoyX1AtaGI1aUJhX0d4T0FuU0VUb0h6VjBtMmpsby1RMnhLaUkxRGl0cDV4eFVKOUg2c2lTVXY2WUZKQl9HdHlDRVJuMzBuUDJWNXJ2T0p3Nl9OcVdXU01sX0RXSTY2QnVDbm51c3FEMlJWRENZZWZHNExwSWFhX0xXRVBhSlFKWVVMR01xRk0zRi1ZRm5hcGluazc2VGtGdE5uZ2Rqd0hRbjVBN3pqUjE2czc3T2t3UFVn?oc=5"
-    },
-    {
-      "item_id": "99c5ecf53be4d405",
-      "published_utc": "2026-12-21 21:38 UTC",
-      "lang": "ar",
-      "source_name": "https://www.internews.dz/",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "أنترنيوز يحصد التميز في المسابقة الوطنية للصحافة البيئية (CNJE 2026)",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQaEpTUWJCdU82Wi16V0dTM21VUEhnNkdVb3VFX19WZmxacnE0NVU5VnhxM080Wnp5YXROcnBKTmlrYU5DRkNWN2ltYzNGWTFTX1pFcjE3dmViQmZMMXRkeU1YSEtfTWNFS2ZmdW96eDVSUjcwZ0YzTDViWl8zcVRJUnB1bUFNS2tmUXFCd2VnV2VLc2FjQmpTczJjV0l2bXBacmJmYWE0dG1OWGQxRnh0eS1PeFBBWmV6eHc0dmZCcnMzYkdnS0FTTmZiODZTMzEyRDN2MnZQY1RTcUs5NFRza19nZThEQlN1c2RiTUlaRVNmLUkzVVdMS3NGYzBZaW4wRkJ4ZUpGbHhJNnJXbGlPb1E4c3FQZ1BNbVVMeDlOdUQ1RFBmZmhDNjNUV2QxcG1EVENDTW42ejJWN1V3c0xfOTM0aTFLdw?oc=5"
-    },
-    {
-      "item_id": "94e426cda4a298bc",
-      "published_utc": "2026-12-21 21:35 UTC",
-      "lang": "ar",
-      "source_name": "الإذاعة الجزائرية |",
-      "wilaya": "Bordj Bou Arréridj",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "المسابقة الوطنية للصحافة البيئية: دنداني من إذاعة برج بوعريريج يفوز بالمرتبة الأولى في الصنف الإذاعي",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OOEpvOVBkTE5NWEZ5S3lBR1Fqd19hN2MzX0ltd2FibFc1UnNMOFowNzk1TXgzYk9iYi13Z2VLM2E5UEVKME80Z1k4NUZNTkJvVlpBNDdn?oc=5"
     }
   ]
 }
