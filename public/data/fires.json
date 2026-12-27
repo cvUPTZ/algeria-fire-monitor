@@ -1,7 +1,18 @@
 {
-  "updated_utc": "2026-12-27 14:18 UTC",
+  "updated_utc": "2026-12-27 22:48 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "1f27957e4167f9ae",
+      "published_utc": "2026-12-27 22:33 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "هل تنجح الجزائر في بناء جبهة إقليمية موحدة بدول الساحل؟",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1qSDYwbUhRNXpNcDdJNTVDRU5tSTBuR1EyUy1pUk1WdWJDbWRHREIxM244WjMtbHlWRGRBQXJGZ09seHc?oc=5"
+    },
     {
       "item_id": "2a76aa2544114cc1",
       "published_utc": "2026-12-27 13:31 UTC",
@@ -23,6 +34,17 @@
       "status_hint": "Reported",
       "title": "خنشلة: إطلاق مرتقب لمشاريع فتح خنادق مضادة لحرائق الغابات",
       "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQVlR0R2ZLSzFRMWxtOTRpWngzR0E4TzV3QmhNWTFtbnhidnZOeGtGQTZnR0RDRTlLT3NBWGZpMmoyMlVTUFpVNkpRUDFXWnQ1OE9FVVc2QzduTzgyZzBWb3NlempYemZXbHhYWk5jRnlBMUJHNFBlWnp0MlAtTUVzaFFJQlF3emx5bm11VnNFd0xWelA1UmwxanNHQkdQeHA4RVNsVllZMlNwRGpUVXVIN0ZNaG5BYlkwbW14RUhKM1E4LXNDY25OclhYQms5cW5qdmI4NFJwNW1aclBtSFBCaFNIaVBRdnY3dlhqM3daNUFxb2t1LXU1RFVMNC1rVFhyZHlsaHdKRDg4cTZRWlJtNFlyY05xZ3lYbmtkU2ExLUVHUmM3QjhBWjhiYjU3VjcxMURoT2laSjZkU1JVazh5R1pCZUJWQlJ0Znc?oc=5"
+    },
+    {
+      "item_id": "bdac1acd14cf07db",
+      "published_utc": "2026-12-27 09:15 UTC",
+      "lang": "ar",
+      "source_name": "خبر صح",
+      "wilaya": "Aïn Témouchent",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "عين تموشنت.. وفاة خمسيني تسمما بالغاز",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNdkxtRUVqRlp5dFdBUDMyUDVYYUNXUXl3U2tvbGVUUjk3RndFQk45MldpYjRGWlRoUnM1SGtjY2JEbkV5a1FCLW9JV3gyWkozTmtyblFtQTdydmJRZ0dIOVlGbGNtbDFXc2JzNjZnQzVsZGhwTXZWV1dhbFVHdVRYU1BvdWNIWHFaTUFWcW5uTk9HWlVoUHNKMXJPRDRSM3pxQ2doTHJFZ2JCdkpjOGdMUTVGUFBIM1dtS2lvTnA1SHJMc3JZalJQZkRxMV9aUnpIZXZKMGJ2M1hSSUx0Y1BUbEpydEw5b0hZSzhkVTR4RTJ6VWVnZENSS0dCUkxpOTBFWm1nQk42UmFVQ0JUNFVYMHk5eUdRVjFMelRVckViTVY1TjFIVVhUaWFwUE1sOHBlMmU2TE5Wci1JSkc0WVFoYQ?oc=5"
     },
     {
       "item_id": "b04bcb5aa0e9b40e",
@@ -1079,28 +1101,6 @@
       "status_hint": "Extinguished / Contained",
       "title": "السيطرة على حريق داخل محل في حلوان دون إصابات",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hUGVWQVg0Ty1MYU5rTkRmdW1HcDNiNXdpaFNPUk4zeElWUGphU1JVOHlES2Y4ZEo3N3NqWjdaaVlsTTJp?oc=5"
-    },
-    {
-      "item_id": "d05c96feeaa948f0",
-      "published_utc": "2026-12-22 11:21 UTC",
-      "lang": "ar",
-      "source_name": "El Khabar",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "مسابقة توظيف بوزارة الشؤون الدينية",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQUjEtbFZiaXFjUnlLZ0t5YkJQMFRhMS1KMmM4TFBjMlQ4MV96RmxFRGFlaGFuYXJrNGVhODd0OFl0QmVwYTNfNHZPNmNYVWxmbnRHVnlScVFuZXlZbkJxb3huQ0JvYkRSdXJfRlJITTF4aDMtcVUzdWFNU0pBTGJxMUhRN2NKaHdaNzFUa1JhVGhyRnhOUV9PMFNTQWVkUmFIdEEtbmZCX3dWcXBrbG11MTdHeEZLd19rOVUwOWVEWlpZY01kQllPN0tONmticENfcE9nWEZUU3owM2ptTmtoS3lVaUNSN1M0bXpwWFYxZThabm9iY2VOMDI1OC11ek5FZmFMZ2M0OHNTaW83RXJnMXEzRU9TdndmRzhlMUVSNHFrTm9KdEdQLXVWTWp2aEhjSUpEZkgycGRqYUpENmFoUjVIZHVjV2M?oc=5"
-    },
-    {
-      "item_id": "b7e72425a5ea104a",
-      "published_utc": "2026-12-22 11:19 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Urban / Residential",
-      "status_hint": "Reported",
-      "title": "حريق مأساوي ينهي حياة 3 أطفال أشقاء داخل منزلهم بالدقهلية",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HYkd2WVgwdVZWLU12cUhDVXNqaUNhZ2NEaTVuUVJEaHh0d1Bmakttek9ocTJHTnR5VEJTbkZtZzVDa2c1?oc=5"
     }
   ]
 }
