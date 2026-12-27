@@ -1,7 +1,51 @@
 {
-  "updated_utc": "2026-12-26 22:39 UTC",
+  "updated_utc": "2026-12-27 14:18 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "2a76aa2544114cc1",
+      "published_utc": "2026-12-27 13:31 UTC",
+      "lang": "ar",
+      "source_name": "خبر صح",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "العثور على الشابين المفقودين بتيكجدة",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPMFZtYzV1RW4tQ21CRHBLZm4za2tMN2JsM05nQ3NjY2lRRzdFQVlsblA4MmctMGlSU1BnTGhWWGhXRUNfVU5hRFZ6VXdiaWdBaDFJODNDNVBHN2hqMlZWOWYwaWJfTFhrb2xpanBjV2NDajg0YUVIaFBhcFlJUnVGX2dmb2ZSTXYyc3VSZkFuUldCTUZkWUVhb205VFV0UHBnMF9LeVR4X29VR1dXZnhfX3dpMUtEdElZYkthT2xKcDIxbmc5N3BQSW5tM1R4d1JuYkpvX05jLVYxNHU4bnYtVmNpZzAwdjdPQjMwc3Z1NGhsUFhERWVxVHFBdW5YanYxRm5kZHhzMnJVTGtfcEVtbUJIV2l0S2VCemh6WktPSENPTjVSMXpzSTFzRjhYaXBJOXVWOW51TTlkNGdtc2dfMkxmX1hPa2w4aU8yVFlWaw?oc=5"
+    },
+    {
+      "item_id": "0e22d428484ac390",
+      "published_utc": "2026-12-27 09:31 UTC",
+      "lang": "ar",
+      "source_name": "يومية الاتحاد الجزائرية",
+      "wilaya": "Khenchela",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "خنشلة: إطلاق مرتقب لمشاريع فتح خنادق مضادة لحرائق الغابات",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQVlR0R2ZLSzFRMWxtOTRpWngzR0E4TzV3QmhNWTFtbnhidnZOeGtGQTZnR0RDRTlLT3NBWGZpMmoyMlVTUFpVNkpRUDFXWnQ1OE9FVVc2QzduTzgyZzBWb3NlempYemZXbHhYWk5jRnlBMUJHNFBlWnp0MlAtTUVzaFFJQlF3emx5bm11VnNFd0xWelA1UmwxanNHQkdQeHA4RVNsVllZMlNwRGpUVXVIN0ZNaG5BYlkwbW14RUhKM1E4LXNDY25OclhYQms5cW5qdmI4NFJwNW1aclBtSFBCaFNIaVBRdnY3dlhqM3daNUFxb2t1LXU1RFVMNC1rVFhyZHlsaHdKRDg4cTZRWlJtNFlyY05xZ3lYbmtkU2ExLUVHUmM3QjhBWjhiYjU3VjcxMURoT2laSjZkU1JVazh5R1pCZUJWQlJ0Znc?oc=5"
+    },
+    {
+      "item_id": "b04bcb5aa0e9b40e",
+      "published_utc": "2026-12-27 08:48 UTC",
+      "lang": "ar",
+      "source_name": "خبر صح",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "أمطار رعدية عبر هذه الولايات غدا الاثنين",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNOE1JeGpYMV9zbXZCUGF4LUVlZW52cjVxNkZJS1lRZXo5cmZzUzJuZUsxUXNCR3J2MEFVY0JiN282N1p4UWFxcVJTY2FuZGpoVGo2UUFrWkJ6RXE3QU1QN09ESmFkVC04UmtfdkJiTTlJNnlDMzU3VGk1dW1abEhkbnc5bEFoUDd6NjA5RjlqdzUzalhZWjFXZHJGcjkwamNjUS1jRmU0eGUxbHNBaDBrRk1QcUV1ZGNIU2VuQ1Jxb3RkVlhUYm9zeVhoWVdtTDlaQklVbG9yTVV4WnotQ2dCcXp2VWlnMUxBdTFBNThfU3VhZWZnWVZYdFNlN1NNZmswOUVyLU5KamdoQ1dRaC0zalRkRE8tUVVqWi1SYlhkQV9FSE1ZNEM0UVVWSTR0WTYtSjN5MEVtSGQ2T1pIOGp5a2tfNmdqcDdZSGZwS0pkNTFHNVlHT2dWdTIwWXJ3ZHUxYmc?oc=5"
+    },
+    {
+      "item_id": "d457799de1533e58",
+      "published_utc": "2026-12-27 08:19 UTC",
+      "lang": "ar",
+      "source_name": "الشروق أونلاين",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "بالأرقام والمؤشرات.. هكذا رسّخت الجزائر مسار تحوّلها الاقتصادي في عام 2026",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQdWduc0Eyd0FseHVyam9GeFZnREFQbWxtSVV3bW15OV9LWTg4ZlVWZEZSMUJvRnRXUnQwLURQb1JIVDYxNlZ6cU1lSENVLVpXcEtUakV1V29Va3JmclFMTUtvUDdndXR5dFhXaEVFbGpIQmVPVUxtZGprSGN6OTdkQUlZUEpzMkJ5UVhQMDdQaElMT3JFVUpQUVpWRlhJU0VNOHAtdnROQUNoRUxrN2NYZDJjazdsLUVZQ195MGxTZG9vVFIwdkJxSW5MSXVoMHQ5UUR0d0Zwckd5QTRTLWxkUmdTbzF5QTcwVVk4ZmNYMmZlRkhpdkFHRlp6WWlzTjhFTFE3RjFDVXVlNDZaVDlyUU8taVZndExRTWdLcERDZzZpeU1rdkxZVlhkT0ZQTTFkRmZLLWVQdFBDSWE1YTZaclhrWXNDbDZuZUU0?oc=5"
+    },
     {
       "item_id": "7896d205130a79bb",
       "published_utc": "2026-12-26 18:03 UTC",
@@ -23,6 +67,39 @@
       "status_hint": "Reported",
       "title": "اندلاع حريق كبير قرب مصفاة بيجي النفطية شمالي العراق",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BUl9QVGNFZ0ZPaEVMX20weTNvQVpRbnNKQXVGUHNqQjl6bnVud0t6NEd6aDNlRXZWMGJyT2J0VXpoQkxVdWloS2h0dnltUGpyS1RZ?oc=5"
+    },
+    {
+      "item_id": "e90af1bb1f34a91c",
+      "published_utc": "2026-12-26 17:08 UTC",
+      "lang": "ar",
+      "source_name": "خبر برس",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "حرائق الغابات.. وزارة الشباب تسخّر مؤسساتها لإيواء المتضررين",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPM1Voc2JqcGNnUEttWng4OFNIdzNCVEY2Z0I4RVFNMXF0X1p2UE5Tc19GUmJrb0ZXSnFRQXBoblZHaHV1LTFERHZQbkNSSDZzZnk2eHNjeXJ2UjRsUTZ5SWVtU05zcVZPeHlIWnhGelB1ekpZTl92djZHbzZRZ3BJV01CYjQ4TWtaQnZZaWVtQmJKRzh2cmVNcl9RVjk4Qjl3b3JJQ1Z0aDlBd0w3UmYxaHlmbjFNalllem9zeFRqbGx2c3FKY21sSklMZWZocjJnTTVFOHVkcGdxNHVMUHVjQ1NadTNPby01RFA2TUhDSUZvZ1JDUTM5NmZxakFlSVFMbHR6ZFVrNkpkWVZpX3ZlV21GS0lkWjFxT1BnaEN1UkkyUHlnVUxaZC1zaUZ2cnd0Q1pDcEpkUXBpVnFKeTJuQTdQcVdMdVgzQlN6VlViRmdrMGlfWURuR242bGp6QVdVU2J2VndCMHo3T1NiQW5uV3JxX2tMOVZRTTVpcEZB?oc=5"
+    },
+    {
+      "item_id": "70823a66c23b1317",
+      "published_utc": "2026-12-26 16:22 UTC",
+      "lang": "ar",
+      "source_name": "Nessma TV",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "فرنسا وإسبانيا تسابقان الزمن للسيطرة على الحرائق قبل موجة حر جديدة",
+      "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxOaWRHdkIzZDlFN3dXVklFTHAzOURFSGVlRDhGT25CX0FzY2E4T0VycEUxMkVreUNQa1BudG92S0lIZUR4NGRFUDVEOW94cHJWWmFoeVVFUzVOM1hWQjhITHhCUFkyYUdVdWlSaWNwUXpJVFc1R21ldTQtcU5DWnhFemZyWGIwZHB4UE1kZEVQc29xd2FDN3FvVk1SeWF6azBrS1VOTVBLdWtaN1BuR0N0bko5S21IN3pOenpLY3gxamh6Tl9rSlozNW9sUm5pOVI0V0E0OWxyTTRySEVfNGl4dm14TncxR3hQTzZjRWd5SnZkbUk2cFVoNk9mLTN5MXlncWExMW41MDdtUVNOdkdsMGVWQ0xET3FtaDBnZmY1R3YzRy1rejVHcy1oRjRSanh6aGZxX25nYTBucmFRT3ZNSFhmSlFhaDRtREktdUFMN3V6d2RESHpFbmRzUzRBTDEtdnJ6ZjFDanhKckNKNmw2MlFnMDRYVjlIbFdia2NGN1NjSFRjbXNGU1k1QXhHNW1fQnBFbXlPSE9QeDhsME83YUVTNlVSdEZ4blp1U0U0bGR2bXl0NVlWNHNTV2RMMjlUOFRiaGoyb0s4bmc5VWxwOFB0TVZBNlZXT1BtMGJYWkVkYXVCOGV1R3gzVVpaSzk4NDN6UHZac0NEb2FFenBZMHJhVkpMQXV6OEJpc3BRNFFtd2lZTWFKZTJBS25uNVhaVjBBNXhHRjBXRkVqNVVRdC1IQm40bFpTenEyUHRFUEhlX25vejJPSUIwT1U0TGxQR1UxV19GbnI4d2hkTEJ1dllIV0RnMGRsdGVvajBqTVlsc3pPazhOQXRqYXc0b1VGdWRHQzB30gGLBUFVX3lxTE10Q29mNk1ERW9HVGN6eWgtcGNWZzRXOXV1Y1ZucDJ6ajFyRl9OeFJzX3FrdlY3MEk0LVVfNTY5OXotYmFpTGhNSzVPcC1hWXdoanRyakVtXzRBR29LcmFPRnJOZk5ZZWVqNENuNW8yS0R3c0prZTQ1Q0RJdUpSeGRGVTlVVnR4Nl82YlQ5RjRtVksyNUV4X3hFeVkyTUtrMzBJWXd5S0lqMzRTaGhjOG1JX3ItNDZtR0RYeDFwaHl0QlNMLWF4Vl91Tmprb05zay1ieFNMVjAyTkZ4WWtXZ2NGTVJHUXVNajZzaXowUWd1THRsV3NJeWFJYzhmak1nVGFhSXVLUjlJT0J0T0hZamdOa1BPelZMakJHV0dDWkNtWFAxcENuYXhFd1FEWnhhcjNlUVZCZThxOF9yMmtPdVJqWW9yQVJSYWxtd1prY3dMY2g0RUNLUHpFVDBUMkZldjlaNHRNRzFITkEyd1pnMTg5LXNFaUJ2VXZRUnFINzk0UF8weWVIeTJVN0JFc2hGYU1vQkZBYWdDOVNZSGVlZnNEXzd4WmFhRVRVVmpPN21Xc0lJVlRGWXhvM3JySmx0eVFuXzMweVJTTnEwS2l5dk1zbDdMOUwxVmJKNUdJMDJsbXo3WG5VUmlRdEg3bWo5TXhGTkxFcFFYbk40b1hBcTZvbUpEZ1kxSEhDU0wwRElrQWJLMkxXMzA0R2RGNngyXzhlNmpiMWFBZnIwNEVPTU9sVVV1LUx3bG1BRUNVLVFwclR1TW1jMXNBUTU2ZnV3VTdyeVVCSWt5STVnQkRjS2h0RmllUU1DNF8wZ2NQS2tKLXZkcFJsdFJmcFF3cXl2TFM2OWRUOV93eVdmWQ?oc=5"
+    },
+    {
+      "item_id": "b421e5961e8e3b5a",
+      "published_utc": "2026-12-26 14:36 UTC",
+      "lang": "ar",
+      "source_name": "الشرق الأوسط",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "«العفو الدولية» تدعو الجزائر إلى التخلي عن خطط توسيع حكم الإعدام",
+      "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxQay1qQUt2TF9wLU1Qa0x6dWNBQW14RjJCUlVNeEpjeURkWl90QndRN0JFMElVOWI3Ykh5RjlIaEZBYVpYSE5Mdkxmb1BoRU5jWXl4a2VKOVM4a0t5Sk9iN1Qwd1F5VF8wVl9rV3Zkd1NVVkNLSS14Wmh1NkUtMFFNMHhoWWhVc2x0RzVWR1lGbFRkS1NRLWxPZmNkTnRCem02VjdFalp5M0xta2Z6bXpEXy1xSkhLZ1JkWWFiYVJZekRRZzRBcl9fcEpPYWVZalp0bEFxM3Q0QnlkUlFMd2wyVi1rWFBYWlRNdXdLUHc3ZFBxOXZzaFhicWsyY2lSVHFZamt6VTdBdGVackxsOTQyaExLbDFuelNRZEd3ckM0TjFYZFZaaENsUElpOTJqcXdwVTJOMkJQQnRNV0VJclRObEExNU4xSHBGZTk5RmJPc3RBWF8zTW9VMkh3djYxZEU4UjlrS1FoNEpob3p3WlVWVzFYaGFPeUtpaVhDa0hLRlRBd0NWS1pRQXBhWVlZaGtzTXhNV01QRldoX0FMb2cwRDNuNXA5eUFoX3BmXy1Qd01XM1dTWHNzeUluVkZhT093QThMeERGd1BlYVpIUnhmaDY1djJ5OUhnZC02WjA4LTF3OTJhRTRhaXNJTkszT20waUlZeU5Rb2xGakxYR3RkdnY0VVZ1TWVtcWFtME9JRnBLMWhBdVVRZmdQajJKMlZlaG0wUC1tZTEwSEh0VVNfRWJjWFVWUWlUNmdCckM1Y2hyODUxeTZOVHV2VlhBVlExS2dnTHZ2V28xY3JYMlZHLXJYUVBiYWRMX215Qi1CT2d3V1B1SXlKUTJ1aVRDSE5iVHNfWjNxNTMwT1pxNVJLYWZEMmJxUTdvd1hBX3hBNFhGaUV4YTVLbUwyRQ?oc=5"
     },
     {
       "item_id": "b8958efee0debd48",
@@ -1024,83 +1101,6 @@
       "status_hint": "Reported",
       "title": "حريق مأساوي ينهي حياة 3 أطفال أشقاء داخل منزلهم بالدقهلية",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HYkd2WVgwdVZWLU12cUhDVXNqaUNhZ2NEaTVuUVJEaHh0d1Bmakttek9ocTJHTnR5VEJTbkZtZzVDa2c1?oc=5"
-    },
-    {
-      "item_id": "0f5c7d3b3649e9c8",
-      "published_utc": "2026-12-22 11:02 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "Jijel",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "ولاية جيجل تدعو المتضررين من حرائق أوت 2026 إلى استلام مقرراتهم قبل نهاية ديسمبر",
-      "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxOXzRkcmUtaURxcTVHTmVqcW1nRkNseDd5UG9qQlZjVm9jNzZEN242UVRxWXNKdzZvUTJvaHZmOGktbW41TGYzRGZMTGxQalcwZ0FWUjY2eFAwd2NzdEVVQmZGZUtwMk5nSjFlR3FKRHFGdXNYc1pNUjBtb19fWTA2emtNUUthVHo4bG03aktYQ3F5R3FDWlN0eUVaYnZ2OU1DMnJYT0d0NU1jUlljcnhuMXFucDNHaV95V0QtTmtnQnFqbWltanVwaHBTMVEwLXV6QUZZOENOWlJBdVR2eXpMNk9zRlpQcWx0WlhVTWN5bmFrRktKTmJTUXE3aXVNcUtfcEtnWlJDeEdaRzBXdU5zZ1RkMjNVT0hteUVyckQ1bU5wOWtrdWdJU1hBT1pXSXcxU1VXMUswWW5XbzhzWm9ydkFzWnRQR25XTGh1UEIwRC1CamdEdHdOR3hNNi0wN1JodzI4YXRrOU1tUzdGeWVXN21paVRzdWpxOFVZUGFuWVNRSXdSaUZKTy11RGhCLXhIV0NmYVNDQnR4eDZ6MWhuVlQ5bWFNVi1PaEtGanZQaUl5cUNIc3BCWjNqRXpQc1pNZjlLaHd0VnhzSDJsUk9FZGVkUHpudVdhM2JOSFVPWHBzaDYzVTY1WDFsV1pZdzdFdFhVVEw1Unh5S3pjTkVsWXREa200bnJXTU9lUERhWWdvNFFDRTlyWHU1cWZSZzRIVUxtVnYyQW9hNks2YU9hRTlWOG9LMDNSYnp6MmRjRGZEUjc3VWpFQS1UdjRtYXRVLUxRbER6NENqWmJoc09uTQ?oc=5"
-    },
-    {
-      "item_id": "6b2306bb6b6f5577",
-      "published_utc": "2026-12-22 10:51 UTC",
-      "lang": "ar",
-      "source_name": "أوراس",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "تتويج 11 صحفيا في المسابقة الوطنية للصحافة البيئية: طموح إفريقي ورهان ضد التمويه الأخضر",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPTXUxcTdsOFcwVWNqQ041b0RodkxDcTBZSFV2VUdRVU1lSXpKZHFwUkVRUnhfUkVDdFExemVjVTdnY2hwZm5WUXpaUW84c2dYclA5a0I4R040Vk1VclJIdUZvcmp1dEp0QnVxd0VJY3JzWHZTb3NXc3NWbVI3SjlMLWhJQlN6R1VtamU3MVI4WkFHbzl4M195ei1jYlVrMkFQU3U2NHVqajRuSm1rSVk3MTcxYzZhaXJ2dGhZYWFqQmx1V2ZSN0NfSE1jYXc1MVgtVGg2bFl1OTFWV2ZfVkpNZ3dMOU03VS1tQ2Q0Tm1uS2g5UzBVdDVRT3ZWcnhuQ2gydkU3aWt3dnRmekgtTklVOFhEV3BKc1FyRDVSamVKd3NvMzNZWHlENTZpMDBtTzlXbGg0YWJGeTZ6NHA5emhJcUw0TWR2Zw?oc=5"
-    },
-    {
-      "item_id": "1ca7a1cb89b84dd4",
-      "published_utc": "2026-12-22 10:45 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "Algiers",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "الطاقة: افتتاح الملتقى الوطني الأول لمهنيي الاتصال المؤسساتي بالجزائر العاصمة - الوطني : البلاد",
-      "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxNNzdFcTBPVEtKdEZrbldBdG1HeWdzVnNVMkZrZjd5d1JEMDByOUItUXczM2lzdVFTR2FGVVZ1YncyU0NyWElmQlBLX1ZMa25uQ05kNDdqTGg5aTVuaGxsVk83X0pKeDV4TlMyTHlVdHlKM0N0U1RISGJnbHRaUV81QzdGWjNjeFFjX3lqZmlZN25NTU1xS3dYdmxpVHRaWnVvN0JuMEswbWp5bVVqMTNvM2xJSHMwS2F0XzctQlJJYjlnV0RSY1lEd3hUazBUeFMzSTZHTTdrY2kySWpvZkM3RU1BY0J6YVgtZ2xTUFhUNXYzVWpRaEVYa2lXR0V6X2FZMVRtbE9meFRBazVJSm1LeDZ4SzdGaEJBSzJ4UmQwNWo4Wll0aFN2WkFMazRHNUh6aXU4elg5MUNGbmVhVkNxdmRBczVoQ1d1dndYalN4dUFlcUprMzBjbkMwdm9pS2Z4Mjgwd1hPa1prV095eXYzOE9KYUN4QmpXWXI2dmIxMGhvYVBtMWtNVUZJeU5NMU83RHlqb1gybTF4czhTeGhnQlVIZ21KdDQyLW45VHJ0cjI5aENaV29aMWFYOXVFOTdsSldZRVE3WkFBOTIyNzVnZ2hhaGYtZjNYZzZOanFWN2FudnZUb2h5UmxWTkpWNG5LWGpkdFFoRnRaX0xUbDZ4OHJmempENkZPM18wMVRuUVd4Zk9JS0lySklaLXQtNWk1NnRBUWpyc2NvcGFRU1hIMUowdUFkQ3NfN0lZaUJuMWtpbVBKcEJRYlJrUDN2RXlZRVNDclRTY1BDUnZJVm10X1JuYzFHV28wMk9sZk5IUTZwODlPRGc?oc=5"
-    },
-    {
-      "item_id": "19d25bcb3eddc6fb",
-      "published_utc": "2026-12-22 10:30 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "Adrar",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "أدرار: اختتام الطبعة الثامنة للمهرجان الدولي للسياحة الصحراوية بتكريم أبرز المشاركين",
-      "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxOUU5WSXVqVmpUd2dobGdLT3VZY3RhOGdLczhRLXFTUmNoZXR2MFVBVC1wZXlHbmpfZVRvZjZRRkxCMUJ0UWw2aGF2Umkzbmh5bHl6YWpBQk9YZkRwa0IzWGpHYnU3ZUtyZXRnT2xReEdPTkJrNWtHQnpmSVA1SVN5bGU2djBjY25TWWhocUt0WktvR2NoeVlmbnRUY2FCWFk3ODNUT1VQVnMzSWdmSlNEc2lJdmNwRWVQSGZGWFJCSlBKdkVWR2pGQXQxOWluMWM3cHYyZkFnQVlwSm1wd0pSc19kc2xEbFFZUy1SQ1BlZlRRQWhHcHZFTGdRYUU1T2trX3ZpeTZHZXVMeVdPZE9pY0RPLWVMODlnb2RCWUNpTzNBc1V5VjA4TXpwN2I3bW5kakdiZzJPdzVXS0MwbXVpZ0k1eFVfUUhEU21TMFR2ME00LUFLOUVJeVpCM1dKQmI2LWlRY2FpZ3RpY0kzQzJhOHNaUGxwcWtDckZPODNmLVlRX3lzell5TGZvRl9YcHhTU1dCeVAxZ3pRRGFVZXlxZkVUeHY0SkRaeVhMRl9XVzRwMG91VEFrOEV6SWNha1VTV0d3VXhPZ2oydGRPSHF0ZXFrT3ZtS1llWEVER3UzMGlSX0hLdW1XSzJuWjlEcXlyOE5wckhPa3E3YWlqTndLVW5nelo5X1otUVJ4cUlmeFFRa3ZsVEt1UE1iLXJrMzVPbUFKYTFUbE5IbndSSGoxOENsSE4wUzZkNHJnSlZTWWVaUm5sYlRITllrcGJvaEtuZEdrdU9NRG4yd29PWTBGcXQtSGxWQmR4MnpsYWczQl9LNzJvTVhTc3NieC1vVE5JdERMLVhWVWJoeDR0WTdiQlhoM3hWemhyemktRThHTWZnd05RMm9r?oc=5"
-    },
-    {
-      "item_id": "f786adf38858d469",
-      "published_utc": "2026-12-22 10:18 UTC",
-      "lang": "ar",
-      "source_name": "El Khabar",
-      "wilaya": "Jijel",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "بلاغ لفائدة المتضررين من الحرائق بجيجل",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQUjI5RVdCTHFjX2ZQUC1BN0xOaG9HamRXbUVlNmpLWXExYnBUTTdobnNlZzJFVWpITVEwemJ4Ym9KZUpraFVTdzdMLW9xb1ZIM2h6QWFsbmxxc2ROcVdRb3d6YkUxekF3SjZrWWt5MmZaaHJ6TGJOWm4zb05nOTE1MDBUMGZGOTcxMkVQZjlVMVQycjZJZFZZc1lpQ3VSZUZ4c1NaX0R6TlZXcHNsX0RPSHVWa1ZteUxwVTlQREFwNWNXb1dLWW9VbEhzbDhyeHdKODcxNHJ6WXpaZUQ4M0I0WmhlZkNZVlV1SVRkNFFiN1Buc1VWMGd2Q3gwaGt3bS1Oc0xDSDRMZEZxRWo3dDVjUWlTandKVVkwVHJYS0l6elZnLTBNQlJhc0MtWXVCaVZHVnBpTE4yLW5yV3NnT0hvbGJ0RU45ZXZHdkV1dldsek05RC1zMmNNcmU3WHlfZFJo?oc=5"
-    },
-    {
-      "item_id": "13f66f6e4035e1fd",
-      "published_utc": "2026-12-22 10:08 UTC",
-      "lang": "ar",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "وفاة 48 شخصا وإصابة 1807 آخرين خلال أسبوع",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNWXNSdlJUR0U2OUZtc0YyV3dkbVByQzZOZXBETmdrTVljUlBTNlQyZTR3anJfRVVCTE16WG5XdVFVUTk2dXJjUlQtelRYWlhDYUtUN0U5WlFjdWZsaEcyYlhKZjZ2Z0dzUFhDRXhKaTJYOTJGanR2NU03cHMtV09hbFNhcEl2clZoTjhjWWdHeTFCeDVuUUQyQ1BidkxhRGkySTVhOVJyclRuZENKeWtuajVQbnhXMDhGVTdFWTloUVZjel9INWgydC10V0xNekxDamNjLXV2NTJ6WUFKZlBna1ZVdGhQLWJTZTNWOV8yaW9feURZUkR1WkIyZm5WdjNhenlqalltZDg4U0ZuM21KOFlmVXp3UzZpNVlpRDJpZmsxaTV2dUU1MkhSNkFMSmwwM3BrRlJUOUYzemZ2U1c3ekIzSzZMVVRXX0NqdG1nV3ZTYkxUU1U5SEVEQXU0TlJs?oc=5"
-    },
-    {
-      "item_id": "c8c0988a435ad7d4",
-      "published_utc": "2026-12-22 09:40 UTC",
-      "lang": "ar",
-      "source_name": "Howl.link",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "صحيفة عاجل/هيئة بحرية بريطانية: اندلاع حريق بناقلة الغاز بعد الهجوم عليها جنوب شرقي خورفكان بالإمارات",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByNVRxRDhJVmNqQU9mNnNMdlZsZXROWHlmZ1htWEJZR0RRT293ejFJMURxQXhkUEd3aGJR?oc=5"
     }
   ]
 }
