@@ -1,7 +1,29 @@
 {
-  "updated_utc": "2026-12-29 02:14 UTC",
+  "updated_utc": "2026-12-29 15:40 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "2acf536e0f390c56",
+      "published_utc": "2026-12-29 10:03 UTC",
+      "lang": "ar",
+      "source_name": "النهار أونلاين",
+      "wilaya": "Algiers",
+      "fire_type": "Urban / Residential",
+      "status_hint": "Reported",
+      "title": "العاصمة.. 5 مصابين إثر نشوب حريق في بناية بعين البنيان",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOYWtseWk5NE5ObWJLRU1qSTR5d2M4V1pZZENMQ0ZMckZES2Z3NThMZWZBM0QzXzI4cXlmZHhCREFSd3ZRRDZBOEIyZWoxQjRIRXlvcjljS2NtdmNOZFE2bTlITFEzbFFkQ19NU3RoWXZ2OTNpS21NcmxqUDlab0l0bS13X3hDaHQydDJmeVJhd1JrNUVlWEhpc3ZKWHM1UWp5ZWpkbkhIaHhma3lZeWN6S0plWGZnano0ZFZrYW1mZWp2NzRtNDUzMjNZckQtZkRtelBiX0hOZ1pwdkNEc1R3ZVhnWHJMNDF5c0IxM3RyQ3pjSW9qR2x2T05UdFFKd1pKR0xab3lsSjFRSW9vTV9Qb19TWm1vMG04WHRXUXItUUtLTllrR0l0MFZJU3NyTmFfQlN3anpwakUwb0liRkFINnA5eFFCMnZY?oc=5"
+    },
+    {
+      "item_id": "872550d0be3b2117",
+      "published_utc": "2026-12-28 18:14 UTC",
+      "lang": "ar",
+      "source_name": "الشروق أونلاين",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "وزارة الصحة تعتمد الملف الطبي الإلكتروني لتحويل المرضى بين المستشفيات",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPdWhjc0JHdmNRM29odzdLZlF4TVVzSk9JN0RHS0x2WXRUSWVLdXh0MVZsR0EwSjlRMlJBVkhNNmNkUzVWTFBEU19SNFN1WVp2d0VlN1prS2gyYnRBQzI1ek5yR2VhbG43TXhlb3VfZVBMaVRkWXdBcnVoZVdSLUtDbDlZVXFXS010TGpNWlhsM01VYVNtcUQ5RnRPWXpWeGVnZzRtbjdtdi1zc3hXV1c2YXNiTXlxTjFuR09jeFBrenVybUhrSkFrQ09KNHFNTGFhTHZ1a01MTmJvUEE1R0FreEJ2Y0tTR0pzSkl1MzcwVnlSUnZDbVhsdU95VFJodWlPUnhMRVdWeWZTWTVORVREbmFCSUUxUndDaTV5dHRycWs5T2plZ2RmZUhnYXJ3b2xyWDFRa2RybWpYN2pGaVlJbjBiWW1ZdVM0S0ZKXw?oc=5"
+    },
     {
       "item_id": "609a52480ed6dd5a",
       "published_utc": "2026-12-28 17:48 UTC",
@@ -1079,28 +1101,6 @@
       "status_hint": "Extinguished / Contained",
       "title": "دون خسائر بشرية.. إخماد حريق اندلع داخل منزل بمنشأة القناطر",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBQYTlIczRNQjgyN3pLeFRZTUt1T3Z0Q0VsSjNPb2owRlpPSUpWZVAwM1dnWFBIZl9vUlJyY29lY2lQdmgz?oc=5"
-    },
-    {
-      "item_id": "b0a3d443849a0358",
-      "published_utc": "2026-12-24 11:20 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Urban / Residential",
-      "status_hint": "Reported",
-      "title": "الحماية المدنية تسيطر على حريق داخل شقة سكنية فى دار السلام",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE15bnM0VGROSm5xcHBMcXdpRnBYWUd5amtMUkt2aXNqT0Y5eW8wS2J3ZXN2bjJmTm9iV08tNWtvVnNjUkpP?oc=5"
-    },
-    {
-      "item_id": "216e31c8de586742",
-      "published_utc": "2026-12-24 11:17 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "استهداف سفن قبالة سلطنة عمان يُفاقم مخاطر الملاحة في المنطقة",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE95aFNBMUk2YXhIRXk1YzlQQmdGU0I2LVRKS011bnpfWG42TVRZNDBOeXpWZ1pUdmpUV2hDZXUtQTlVcUxY?oc=5"
     }
   ]
 }
