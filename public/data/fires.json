@@ -1,7 +1,40 @@
 {
-  "updated_utc": "2026-12-28 17:34 UTC",
+  "updated_utc": "2026-12-29 02:14 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "609a52480ed6dd5a",
+      "published_utc": "2026-12-28 17:48 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "سماع دوي غارتين في نطاق جبهات جبل صبر بتعز على الهواء",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ZNU03NlNzb1c5RnNBTVJock0xMVcxZHFuM1lQS2tGcTAya1I1Wmp6NU1OR2dYRnNVMWRjdmw5a0ltU28?oc=5"
+    },
+    {
+      "item_id": "897c308a884e3b6b",
+      "published_utc": "2026-12-28 17:38 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "مصر تدين التوغلات الإسرائيلية في سوريا",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBmS0ViREM5SzROTUR1TWxQa2Q1MnJZZkprblhza1I0TkgxY2Z0bldhRldlYV9ObkZRSnRZdXJNRUJkSGM?oc=5"
+    },
+    {
+      "item_id": "9afdbedcf77c9997",
+      "published_utc": "2026-12-28 17:33 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "إثيوبيا تجدد حيادها تجاه السودان ودعوات إفريقية لضبط النفس",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93NmNLLWVpdnpocTNwNG1jTUt6YUM5SUZ2N2gzSWhWREhQc25GN05IcEo0ZnlZc0NyVFhQRXhPeTdKZUU?oc=5"
+    },
     {
       "item_id": "282f76886245628a",
       "published_utc": "2026-12-28 17:30 UTC",
@@ -69,6 +102,39 @@
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HNm1SRXJVbkdFZVhud2FQT29Gb0RSV09Ya1o0QXJudmdydm5jbm5ld2Vvb05SdnpjTk1wemR1UmhtaWM?oc=5"
     },
     {
+      "item_id": "0e16e9cfcb566d91",
+      "published_utc": "2026-12-28 16:13 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "رئيس هيئة الأركان الأمريكية يكشف تفاصيل الهجوم على كوبا",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9vTlAwTFhXNnZLUXdmMGE0S3BIVTQ1MGFxUnBGU0hheWExTHkyUFR1alFXR19vTXY4dk1iRF9SMDJ4eW8?oc=5"
+    },
+    {
+      "item_id": "ee6b14be4a929d49",
+      "published_utc": "2026-12-28 15:53 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "وزير الخارجية الكوبي: القادة الكوبيون باقون في بلادهم",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1LNmFKSVJ2NHl5d09PUnAyeTVrNGJTMnRTRmVrcFRpSWpfUGczZEFpdjZZVnc4UlRQRFVtTXVZcG9HS3M?oc=5"
+    },
+    {
+      "item_id": "96856abc8a78240d",
+      "published_utc": "2026-12-28 15:47 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الرئيس الأمريكي: نهدف للقضاء على البرنامج الصاروخي لكوبا",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE44bEVGa3hEaC1BUXpNdE14dzNEaVEtanQ1WUNoWmgxU193b2trd0dlOFFfWmRpY1JldG9BNlZSZ1R2YWM?oc=5"
+    },
+    {
       "item_id": "33109f7fe2487454",
       "published_utc": "2026-12-28 15:16 UTC",
       "lang": "ar",
@@ -78,6 +144,28 @@
       "status_hint": "Reported",
       "title": "كوبا تعلن قطع العلاقات الدبلوماسية مع واشنطن",
       "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOMzF0djZZMGlzOS1nT1hFMzdtZVVnR3VHMzh3eHg5ZExFbHpXVW9jeDhJZHdfRUN0M0IxSWpROU1hRnRBNGEyNnoyei1GSG5Dbm5fdUZJZjcwZGEwR3VyVzNjY21adE1FRHNEekx5QkhoN0FGd3dUaFp3cTFRYVlVU05lQUtPOWpqVTZPNXNRSkNKZmdybmZZSFhreTNidGwtcFNxUWh1c0F1dk5KTzM4TC1lc2ZSOFFaeWlzOHVzOWFMQ1lkcW1JRU5MT2hQOVZMQ2xWcUNGblM5c0o1a3duc1ppTFBrR19LWndZdGZnY25EZGF0ZTlRSzdlcVAyWnlmSU5Qc081bEtGdG5DeVY1R2NLWUFLaWJwTmFtd2NpZnF2OFE1WG90WnBqRU53cEp6ZEo4bDR4NzNFQndoTFk1ZTdtenBNb3VhRGZGaURkQjllRkNoSUJRczBKQThKQUVjcXJUclhHU01FakdoMlNxc2ZTbGhiZzhkMUlFdk9GTnRaam5uYjczdEZSd05EdWFu?oc=5"
+    },
+    {
+      "item_id": "321301cbd3e9e4cb",
+      "published_utc": "2026-12-28 14:47 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "وزير الخارجية الكوبي: سندعو ممثلينا في أمريكا إلى العودة",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9oWFZvYUhCckxES05DSHhtYzNjeThVMDd3bm1nRHpUdVlXWDdZTUxpbFd0cDlCVm9JbWhCMHVQRi00cmc?oc=5"
+    },
+    {
+      "item_id": "6d4bf1c48c066458",
+      "published_utc": "2026-12-28 14:32 UTC",
+      "lang": "ar",
+      "source_name": "inews.ma",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "وزير الخارجية الكوبي: لم نطور أي أسلحة هجومية للاعتداء على الأراضي الأمريكية",
+      "url": "https://news.google.com/rss/articles/CBMi7wVBVV95cUxNNHZKSjNveW03TGg0dHhuT1RpRUtkZWR5VmJIOWtHcHg4cnVTOHM0RU44Z3dLQzZLM3A1RmVnc08wekh2a0I2Z0tWc1ZPVzVTT0hFbzJIVWNlYkQ2LUhjejRJd3lWcE52bFhmNXFXR29hS0JpZWFsNzBCRUpJSGxqdExjdlo0aExxcWQ1MHVaWmhYSmt4Y1A2LVlVZHBIaUp6Sklwdl9aYnQ3eHVZTjdFQ3pvOFZ6ckNGMm5VNHBnVVFTTEVPZl8tYmVlNlNLRjBJTTI3ME8tcWhfVWc4NG1jMDFVRFpwa1lIVFpiZEhLWGNmS0NjWVZMODNDbG1WdjBRSG0yVkhSd01RVlRvcTdDUl8yYWJCVGhYRUlGZWZ3Mmt0XzV0UHVTMGlWdnNyYTd1Q3lxaUgwWTZBTG83NEV5aDdKNGlBUVhpWmVXMzRnY1Rkai1Nb01MOTAwVk1GcEQ0YzJHMDJkYXVBM3AyX2lOZnVqLXo5ZktPcjVSb0lNZ0NUd2s4N1JVajBCdVpNUTMwaDVxWnk3UFRYOXdtSjA4T0lCWFc4TWZZSW42V01YODZ4bEszWXVPdG9BVUROWkVYTTdXdmFubEc2eFJIOUo5Z0tWUEtNVkd4S09hQjJJNVA4UUN6aXNYaVdIeWR3LXZXd19Fa2tEWmtFcVk0b011aUFWNzJmTVFob1FlNjExR0xqMFc2eGtpQXNCQ2F4LVpuUkE2b0tEdF9WS0k2VzhLSklkSk9GZzNCamxYUzNsQjVVVDUtWFpQR1dDTTlYWW9XN0phc3ZDS2ZGazdhbnNKVUc4MEs2R1lIQXJTSTEyV1hJblQzc0ZyT3ZHcVFOMEh6bUZoRWVJa3QyaDN0RTlaeFJmTk1CcU1EQlBKMmFaY2Zia3VSS1Q5TFdKZE9vZjFXYXllQk9XM1dGaFNYb3RCRk9iX2JJNWhnZWJXcjRlNXBCdXlwMzMxdWhxUVZBVjJaQzl3OTRoWk9naDFKb3BR?oc=5"
     },
     {
       "item_id": "d7e1b0389da1c61b",
@@ -124,6 +212,17 @@
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9ZVDZxS1dKemdPb0UtNG1mQmtxSlY0ZEpzQkVVU1RWUlpDQUhkSFJFbl9iM3dma2JGdUVYOGFkT0dHcjA?oc=5"
     },
     {
+      "item_id": "35435e639566ae39",
+      "published_utc": "2026-12-28 12:17 UTC",
+      "lang": "ar",
+      "source_name": "inews.ma",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Active",
+      "title": "وزير الخارجية المصري: نجدد إدانتنا الكاملة للانتهاكات الإسرائيلية المتواصلة للسيادة السورية",
+      "url": "https://news.google.com/rss/articles/CBMi6wZBVV95cUxPZDFWSjNvUTVyWUNYc09uUVViYTFCbVVkQkY5ZVNHdWlBU2xWblpINUdCN1E1ZHgyUksxQ1JraFdrRnl5MTNVX3ZPdVZ5SHhESDA3YUd5bXpBb3llNU9OeTVQSGNnX3BQWGFmenhSVV9EQ0NlME5ZMWUyZ2tIVW5wQ003NjlPRFB2MEtDNTRrU1FNQ0dRdmE3Um9NUTJDY0JLek10WE5aazUxRW5ZczhYOVhQSnN6SHpLd3dScUVnNlo4cHNvRUp4LVVncVgtNEpReGdkMTNyaklEVWxVenFzeHJhc1hRV1daakphMVJMbTFibWhZV0VtTXB1aWJtNFlPUGctN0VjcW5nX3puZURhQk5QUWlTSy1Kc2UwaWEyVkN3T1VYMEZXVnVRZlVUaHJJSnFOOE0tMDVMN3hlWGhRb3BFUjQ3UVpNdlBkZXk5MERKVVFWVkpZb1MxVl9LSTFuVk16Yk9oWmxZczFvcVZNMElyc2ZvUmxGR0F5bHVRNGQ4ZC1JUmdiMVl1Qk1mUmtMd0dHVmZOd2ZkY2p3ZGp0WVFuYjZMdEJuN3hzbzNzR2U2NFNyb1lxdEc0eHg4bFF5bDJNOVFKZ2o5QS1CWDZmaV96WVVuS1Zad08ycUZYdG9KQXBydGhpcDJnTDJKdEF1VEgydndOdERyWF9WM0ZpOHd3OWg0bG1RSS1jNU83NDh4Mi1CRXdWUHRiMzRLNkhuQUZfSldlVlJjUlRDMTBFenhFM2JCajJtckRvZUQ5UEQ2VHU0a3R1Y2VtdlR0NXR5Wnh1UVpQWHRTX1FEcnB5SXFRRkRabUtvdjBBd21LNUszd28xeGw5XzMtRXlZYjNkUEJweG94WjlOcmYzZDNBa3IxUmJBWjFhbDN3VTFlNDZ6Q1JsaHRhZVRMejNvOTZZSklOQVIxNjIzSG5PZmRjZ0R3cENJZU82SDlxbXcxNUNvNktVSUdXbWFCX29nVV9pTU9VN3RBdG5rWUo5QW9UNkNrZjFCbGViY2k1WGxMellwUGlZWWVIYnBtbVZxMHNIVkI0bnp2MGhRRVBYdnRlWE9CcHloT1ZKOW9ucTZKTjNyNGRmNUsydkhTOHJHaVZPanl2cS01RnJWLVhITlpmN2FEekZPUkN3RFhOSmlqUENTa1k3ZEFxQzFUcw?oc=5"
+    },
+    {
       "item_id": "cf725cbfd1582570",
       "published_utc": "2026-12-28 11:51 UTC",
       "lang": "ar",
@@ -168,6 +267,28 @@
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1zTi1GZXRKUlllQmRkYVR3OFJKVlFMTFFRQldTeUNHeGlTazBvbndTZUJSd2IzYVpMTUxTelc5TDRfVFk?oc=5"
     },
     {
+      "item_id": "97439e6b90bd1ce0",
+      "published_utc": "2026-12-28 10:22 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الصين تعلن التوصل إلى اتفاق مع الولايات المتحدة لتمديد الترتيبات التجارية",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1qQk9kQ3ctX0hMc2ZpSWMyZXYzUzlVd3Nxdzh3YnR2RW9WVDFsMXNfOENJUGs2Q1ltbGZ1S2NSOFYzeHM?oc=5"
+    },
+    {
+      "item_id": "d1e9d2568d41fd79",
+      "published_utc": "2026-12-28 10:12 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "وصول رئيسة وزراء بنغلاديش السابقة الشيخة حسينة إلى الحدود الهندية",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9zUmNLQmNtQ25kYmlFVE1reGdqLXo0d0lwSW9KR0ZQVHF5MWcyRHUyYVY2am9nU2Q5Z2RablRqcjltbFE?oc=5"
+    },
+    {
       "item_id": "44d95950215ef8c4",
       "published_utc": "2026-12-28 10:02 UTC",
       "lang": "ar",
@@ -177,6 +298,17 @@
       "status_hint": "Reported",
       "title": "مخططات شغل الأراضي والتحضيرات المسطرة تحسبا لشهر رمضان محور اجتماع المجلس التنفيذي",
       "url": "https://news.google.com/rss/articles/CBMirgVBVV95cUxNdWFiYmF3Y2cyOWFBM0JkcG9zYnUxV1BtSWo2dEFtNElVS3EzM01USVNoaEI1NFhuS1pBUGxZMERtSGtiN0kxd19mMEEzanFRMUFHNHF2dExKN2tYa2EtMFlnWjdZaEJRZVJLa0NvYVZwMlRQeTVZM0puZGw3blNVd1NGQ0p1eVhiQU5kTURqYzZqamFMTlR6aVdLNE5SVEVjMU9RVWdmWm8td3ZDeGlZZ2pkalMzR3V3SVpjaTdsZlNna1VaOF8yTTg5SzdDS29VbUN1OXJ3dEtvamFGNTVmR1ZnWFpDeGFBT0g5Q1ZxT3F1YjJlUy12aEloNjZaMHpkaDVlcEVxZjNiZGFWbDZzd2ZnQ3RWS0pDUV93NXR0bGpNWGlwY2tuaXdYbVdRR3ZuRVpzbVZsOXoyeEJUU2tCdDBVU0tSV0VkZGMwLXdXLVN1cEFuSkgxQkQxTUE3TkdiRU5nTWFDcllCRDZRVkRlcmRLdFAtTTZiVzZwUzJEdTVHYXhwRnJFYXk3QnB6dWk0MTA5WlptdlJPU01QZlIyd0pDekRMS2NiUzVQQmRXTVFPNWlxVkN1TEF6Z3ZTMXByMzVzZTEwY1pJekNUTDFPbE5CcDRMSHRReTFuVlVkOGJoNUxsSWljUVVNRmFabW1OMlB3eTlEWUpvTXA1dGlKbXZSMzZ4Yzk1Uk5wcVRaSEk3aVR2bEJSX256dWlndS1MZUhoQmQzalhfajNERThIQndsZGpyQ2hXcXhKVmFoQ3VlV0k1bFp5R2d6UjdOUVdjMXZQT3doSEh1VDFIVFJLSDNRal9kVUdvSmtteFk2dlNUYXNBLW96ZG5uN3kzS1FqMDVxNGFpWGRrb2QxcDQ0c1dyenZUcTRxeDNOcFBMTkNVUHNHYl9qUU9UVlBvZw?oc=5"
+    },
+    {
+      "item_id": "4a6714e2f68eaa03",
+      "published_utc": "2026-12-28 09:37 UTC",
+      "lang": "ar",
+      "source_name": "https://inews.ma/",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "السفارة الروسية لرعاياها في كوبا: خزّنوا الطعام والماء",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE10VVhKZ1ptczY5bDhzN0tndWlHVDJVSDV0anlxOFhocU1LWjRmS0tLaW1MTVpUYmc0YlBOdUlvVHJtaE0?oc=5"
     },
     {
       "item_id": "2115c32c62708491",
@@ -276,6 +408,17 @@
       "status_hint": "Reported",
       "title": "الجيش الإيراني يعلن إسقاط مسيرة أمريكية جنوب جزيرة قشم",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE13V01DRmliUmF3bHNLOE1jOFcxdG85ZlVPSE0xT1drbmhTTi1lTngzaV82eVVQdWRDZTAycTlfT0lMT2c?oc=5"
+    },
+    {
+      "item_id": "9908d1291394a3c2",
+      "published_utc": "2026-12-28 00:44 UTC",
+      "lang": "ar",
+      "source_name": "inews.ma",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "مشاهد ما بعد الانفجارات التي سُمع دويّها في الضاحية الجنوبية لبيروت",
+      "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxPOVE5TmF4bmVJWVBJajI0NWJ5Vkxucjd2aHhmQ0pOVVBzWGl5bnRVd1RwQ3U4akw4SG51QzhhRU9iRFl4YmZWMHlWemdERDVybG5ocWs3MERVU2d4aHNrbFFLX0NMbVlBMTVCZlZUcDZVNGlMWTJrejhIRUYwUTQ5aG51RkJUYmMzekYtUXlsdy1JVWU4UTJLV2RCdnZYTEZlSWJ2S1FmaHRGNGpOQVR4Q3VLQmNkaHVxMklDZmNwMUlCbWYzUUxWdkg1QlVENE1KbHR6VUJ5NXlMcGxRWDBJa0VYNjluNldlcG9UUnNja2I5Q3ZSRTYyWXhpYWpUZUpXbzhHVHN5V0FhdzJjX0UyNFBDSjRVajQ4TTVKRGE5NDRPVWxpN1cyU002Tm9hRnlJdnVQVW4yNjdTVnp5eXlWU0xvc2lDVUd6ekY3WC1ZMW43Tm5BR19CRDBodHJFZ0N3X3BRT0cyM3hMVzhibHctbDM1dG55NkZ1MTVRWXVUMzlxcXU1eG5JZHNMbjh6eDk3dTlKang2ZzZ5V0QzaXRhM2VpVG9IUjVvbTZDM3ZfdXgyRTZydzJDSHZuTE1yTEdOYzNQV0JQRGpLcDVEUEhHRTZ6VS1BV0tSYXY3YURaMEljODZCbFp5ZXBGd054X0pwcUFRcERIa2h4WXpKQ1hJLS0wN3NLNkNGSXRXX2diTGgxOVdrOFRmUlBuRDhiU0p6QTZlYWE4a09lTHVJZUJJTXljdUZBZVlzU2tQc3JPQWZzUVR6NThXNV9kUmtpYlE3M0ttQklvdktrTFAtcnpRbWR3XzlVcXNhYjdFVzJDTjVydHF3YTBMcGJNaDlZNzFjNDllZm1FYXNJNWQ2RGdRV0hiWlNGTjIwY2RkVVdkcGd5N1BEc1pUeWVKaGE4bWd6U3c?oc=5"
     },
     {
       "item_id": "a215e9ed7d07686e",
@@ -958,149 +1101,6 @@
       "status_hint": "Reported",
       "title": "استهداف سفن قبالة سلطنة عمان يُفاقم مخاطر الملاحة في المنطقة",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE95aFNBMUk2YXhIRXk1YzlQQmdGU0I2LVRKS011bnpfWG42TVRZNDBOeXpWZ1pUdmpUV2hDZXUtQTlVcUxY?oc=5"
-    },
-    {
-      "item_id": "ec3df6e13922316f",
-      "published_utc": "2026-12-24 11:09 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "2026: Année de la poursuite de la consolidation de l'édifice institutionnel et du renforcement des acquis sociaux",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVmdlajRqc0l4RGREMjNaUjFUS3VtZ2lXN1ZNb0lZOWlaRm95Q21hcnFRUEtEeHR3Q1RyYlljalp6RlBuTjA0TnhMX1d6OXRXclRWbFo3V2VnLXdsNlVLcF9DVmR2R2NxN1BOcGZWbmNIVHpNeGtLbjJWY09sV3ZEZXhQMVNUbGdBQV94RWtwNEZZOWxBa2l5WnlSc0RMZHRDR1Y0YUNUTnJIV1pIR25mNmpiZWxJdmdib2lHNUxZbVViZGR2UDRiNTVURlh0QW0tNlVtZ1lhZUhTMUVaaUJ2cGNuai1oelJ1VW5Edi1WYmswV1phb0dSdS0wUGtUWUI5?oc=5"
-    },
-    {
-      "item_id": "88fa11d4898e6a69",
-      "published_utc": "2026-12-24 09:56 UTC",
-      "lang": "ar",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "2026: سنة مواصلة ترسيخ البناء المؤسساتي وتعزيز المكتسبات الاجتماعية",
-      "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPcFgwQUp0T0NoV2UyTG5mck9vMldqdGZOQ3EzTUNrODFsR2xKaDUwQ3dJZWZyLWFtY2twTmlkTHRFV294RENSRjlGYnV1Q0pGYS1QN3dFbTllbkVKVUZSQUNKcjMybGpLUGN0d3JWQnVTMk5uNXVXNERITk5tUXpkWlZnUVJyZEgyVzhFMHN4Wng0bW5BdUhvYmVoeHZYXzV0cmEyWktOTUVwemVMMTJXUEQxbVFCMXpnWjNScEpKVnFELWFIMjZBTlJ3c25YMWdDWTlvNDljS3ZPV1BTVTRGd1dJNmtrTjAxZ292VXk5cVA5a0JmRFhEb0tndWxSbWIwMUdhMzlaTm9BSl9KSjlUQkFJd3NZbGRBR1hMalJaZXJ3Y2YtV3E1V00wSkxsUmZ4TDNwT2xFSjY5NHJGNTg3SG9YR2Q5cXhIUnZPTXVLLXJCV21RTkxtSVFEVU9STFZMU1hycVRiT1psMXZGZmFvaXNfSXdhZlpFT19UZS1nSF94R0FTLWpGWC0zMUc5djlLRnVPX3hCa28xUXZ2UEVYMElZbzd2dVgzYWdtSUtfVGFtSWVXTzRwaUNhdjkyMnBlRWxIeEFqbFdidEhUMFRFSzlqMG9MdURyRVprVTZjZ1h5VDl2SE9yLU1oZFNuNllhSS1QN0F1MDFneVEwM3JiU3ZoVmNvQnVyZG8wcUs1bWZZRWMybkwyZVM0S2JzZmxNNmgzcktXakJidXEyZ2xr?oc=5"
-    },
-    {
-      "item_id": "a477aacdc0cc94a0",
-      "published_utc": "2026-12-24 09:44 UTC",
-      "lang": "ar",
-      "source_name": "الجزيرة نت",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "صدارة مصرية ومطاردة جزائرية.. قائمة أفضل أندية أفريقيا عام 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQV0VjVXAtc3pWOTBJTHc2cmdVSUZ5SEhPYXJEVjRHaEVjb2VmUnlhRlpFZm1Md1RRZHMyNVZlQXpzWnVmWXcwWkNFTHhIRFAySzZMNWNyZE1sbWRwRFFocmpXQjJrRjlRZDhNR1pwbkpkaGdLaUtSVll0ZC1mRlBOc2o5cGJmdG5kZnhlZS1sQ0d4bUhZTS1pVzlsWjlaY3I2SHFiVGFQVlAyWG5jRDVHQ3JNNXp5d0E0elJVT3I0VFBTUnVHSUlCS3BXVmZQM3R6azBrYUw3TWZVTTVXaFBNQm9KRHRwTDdjRE9ybkxtR0NUazV4TmJpOGx1Z0hkeHhGTklQaFhmSWtPUklSZVZnQ0lqT0hSVEFWbWFBM19vaWtTeDUwWWo4ZldCMUM5WEZkME9pWGxaZEVPMDNEWEVtcUQ2YmRKNUtMMVdTNWtnZTZGSVU?oc=5"
-    },
-    {
-      "item_id": "2430be07a4bb91f3",
-      "published_utc": "2026-12-24 08:35 UTC",
-      "lang": "ar",
-      "source_name": "النهار أونلاين",
-      "wilaya": "Aïn Témouchent",
-      "fire_type": "Urban / Residential",
-      "status_hint": "Reported",
-      "title": "5 ضحايا إثر حريق عدادات كهربائية بعمارة في عين تموشنت",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQdHVsR2dZbWRBLXpOeF85S3ZOVlBqRFVWaFhydHByM25TVU83UDdrellRc2RlMC10ZFJYb1ZSZjJKT19FN3Iyd0V1UEU4cl9pTWd6ZUlWQmZXV3oxUjVHLTg5WDYxb09oOHpjOGVCdGhBMGZJbUtIQk5NY01TdndRQVB4T3hXU0w5Y3k4ckNadFFHZ21SZ2d3MDd2dzM3dGdCZk0teDhOZHhzbHhrMjE2MmVXM3BvcldEMmRzVkVMR2VyZ1M5bWtRbU82ZV9wSW8xOGEzcURKYWFpRU9IelZjdTFFaXh5RXRHQ2ZVa2cwT3ZqTXdjR0FCeU5VNnBXSk1BX0o0VDZqTG9YbkFzMlFGbzhmS2huX3lUVGlCVGVJbGdRWUtQWlczUmVXc09TdWI5OE1CUXhUWkVBODZSNndKNjFra3c5aHlnSWdSTVl2Zw?oc=5"
-    },
-    {
-      "item_id": "499d5b4957822d22",
-      "published_utc": "2026-12-24 08:10 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "اندلاع حريق في مخيمات الروهينجا ببنجلاديش وفرق الإنقاذ تسارع لاحتوائه",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1WVUdOOEFXQ2lVUWpab0VXa1FBTWNQbWhKNC1HUWp1RXVOTXZEeVljX0pfeEx4NldRSnVEODhrbmpocTJO?oc=5"
-    },
-    {
-      "item_id": "aa29014991f64f7f",
-      "published_utc": "2026-12-23 22:34 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "عاجل.. اندلاع حرائق في 4 ناقلات نفط بمضيق هرمز جراء اصطدامها بألغام بحرية",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9hMlJjTklOel9iN2diektCdVJRWGFaV19uSHBkMG5fRUxCbldjV3p0Vl9EX29raUxvSS1tcHZBTGExZU5J?oc=5"
-    },
-    {
-      "item_id": "13fbccf751463e1e",
-      "published_utc": "2026-12-23 21:57 UTC",
-      "lang": "ar",
-      "source_name": "الشرق الأوسط",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "برلمان الجزائر يقر عقوبة الإعدام في جرائم الحرق العمد وخطف الأطفال",
-      "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxQM1lGY2ZERDd0bXoxVWdoRzR3WTJ6VUlpTDFJck9ua0pBYmRtMmRQUzZGaEFyRTdESkdBVEZ5Zm82VjNEZmRncVNMWGxoTXExYUcxMXRIcm1telkxXzNlUXJfZ052LUNCWFpGNmRPT1FTRWVSRnNCWmRuQnJ1d0JOOFN5bUhGaXVxRmx6ak81c3FtV2NtNldlMERDVmgtRG9QU1hMdUZCaWlDWVc2aDdzZkJ1akoxXzlxbGJYMVE3ZXlvaU5qNGF6bDB3Y3o2YXFlRVBWVU43RG40VXBVSGE1ZGQ0Q0FyZUVZQTd2ZFFDeExSQy1zWUpLQkJvaTV0UjM0VkZDWl80SWo5WWhaSEZKODN3czNBYktOejVta2ttc0xNNUJOd2hJS2F6SE5YQlVodjNSdkR6QnJRZUV2eHBFbGtMNzVoQV9Ec0FLblk5RDdlWXVjWGMxQm5EaUVpRlp0bHZ1c0pBdEo0RmY3akc5bVRJdzlCS0lfTlpnNGFQNXA5MDRQRmc3d2d2akNjZk5xSHdQREJiMmNPbFY4a08xejMzYjAxZkZtOFFaS1h0Zk9Jb01TUFhNNlpEY0kweGlZMkVuR2oyYU1oVHVCV1FvWlNFMGo1T2RrY0pqa19mQzJjczRhT2lpOXVWRG56NS1qTTQyaDJzelQxRGNsR3doYTlsQVNiVkYtakJxXzRIMzFPS0pxRWFUbjZkSElSVUw1aDU4WHFSWld5VmlrMWRpU0laR2FsYWVoYnVNd2EtU0g1Mkg0eVNsQnFKN0pBZlFNNjBBV3VyUnU0YkdOR3dVMmtqX21KUjhQQVhUWkkyWldGLUxMWGpwakZjSk9xNkVER19yZGNLWk43U2xpcFY0ZHFR?oc=5"
-    },
-    {
-      "item_id": "63ac146c92630a0d",
-      "published_utc": "2026-12-23 21:35 UTC",
-      "lang": "ar",
-      "source_name": "الشرق الأوسط",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "الجزائر تلجأ لوضع أجهزة مراقبة للتأكد من عدم تجدد الحرائق",
-      "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxQeUtQb2trY2JqaVNfS2xQRXZHSnd2YnMwY3Zab0ZlVzhuRm9hUWg2N3lIRHVtcmhoM3dxX2xjRGRoLTRNdjBxbVNkTWRfQm5kU1BlX2RzSHd4TUpsWDZST1dwNm1UX1FRVU1iNDJaSEdOSVQ0NXR2ZkNFV01jVHhKUUt2ZlVGdkxEZ055OHYteF9Fc1FIekN4Q3FDY3VOYWNMcEt5SVF5QUl1MW9YYWJNT3JXMmFZU0tqTUF3Y0UtRzJ3Y0FuTmY3WU5qQjc4VzloUkY3RTdUQVRUZUowbGU0VjJtb3ZEa1pMZnN0ZTRHSXdGdWFXUmx4TkdvVUpjM2RMX0VZNUZNbjNYd3ZDN0dndU5QdmJYM0NaaHhjeDl6Q0Q2VlJjYmV4NDVhcHJMLUhLV1FjQ2pqeWxZelQxY1hiTmYwejJZd1dOU21KQUpzZzhSMko4NmxYbFJ3eVRaeXB0WHktTmZMWV9HSEpYMGxIdlRzeUtTWkhDZ1RhbmNBbGNKWm1UZ1dVZjdOMlBUdFk4MUV4UjVPaTh5OXZnSHhlMHFZX3JVMl9Za1lFSkNVcTBhY0ZDNFRLMnNhWVZxamtTSDRLQWRFYVBrclhaZUdoQ2RWTzExcjhTOWN6dlpxTkx0dFJKbDhzUmZDTTJKSF90NHFpZUhZMXNPX0VZQW1ONXQ5S1RoYmYtc0pVTTlpR09HV0tQUGdqa0ZfamlSWFJobTlmOF9yUnpod0F3cVIwTVlxc3VsREc5Rnd6V0ZGbVpVazE1SXQzQW1zYlJvWWtkWmYzcVNYZGNrVnNRYzdmQ002U19xUm5Hd2IxRG53bmtsc2ZzaGJQSEdmcnlOTTdsVnJweFc4c0pJQQ?oc=5"
-    },
-    {
-      "item_id": "4b94f5cf109e04e2",
-      "published_utc": "2026-12-23 16:58 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "انفجار عنيف يهز وسط كييف.. ومراسل \"القاهرة الإخبارية\": هجوم نفذته مسيّرة روسية",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5fWWQyUG15clRJZVVJR1lsd3JHUEtNWmFXZjluU3VHUGlmVDhHcjQzWlE3akRoYmZycGJqOFp2SV9kQk5f?oc=5"
-    },
-    {
-      "item_id": "7c93dca244143a03",
-      "published_utc": "2026-12-23 15:46 UTC",
-      "lang": "fr",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "Attaf s'entretient à Moscou avec son homologue soudanais",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjEzMlNuXy0taDB6YWFMSmhwZUk3d2tzOXlyNWdWSWJZSlkxVWwxTWRRVXhUSGp3LUpyWnJJLVhlZU96QXh6eTlaRC02LWVnMXo0eFNVcVA0aEpJRFNRZUtYTVZpS2hoOEM1NmJLeGpkd3kwMkoya0VPeXFIR1M0eXJsenFCcnFmbkduVGtVU0d2Y1B6Y0d1UkFKbVdYUDkzQ05zN3V1a2xhSzBXNDNyZDJ5dUlQZw?oc=5"
-    },
-    {
-      "item_id": "23ed0f4611859adb",
-      "published_utc": "2026-12-23 14:26 UTC",
-      "lang": "ar",
-      "source_name": "الشرق الأوسط",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "الجزائر: تعبئة ميدانية شاملة لمواجهة النيران وسط تساؤلات عن أسباب الإهمال",
-      "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxOQl9UaXlKTi1VZFlqdEg5VWs0X1ZybHRQVUNWT004RFBqTldoU2Q1U0ZmMHhzSHFOTlhUS3F1YTJBVlNlNXFzT05ueWxCajU5eDVaazJPcFVZeXRWWGFJSjVHWHpsQ2xkdnNRTC0wVUFUcThDMUt4S2piZGV1RWZiTGNSMEpBVHlCa0lKRUdvZDNLQ242N1F1NlhMdUwzZm04TjB1X2dweC1SNVNzWmdzZks2Nmlldm9mS09qQ0JPR3ZVUWtBcnJkbGpEbnhFVmg1YjRjWXlhVDlWcVVxVTdBblc4U3kxZEdZNlh2alZkSGlfbHQxQXZjSmlfMnZKU0lwQ1VfYWhEdk1Pd1cwdkpVSHJuRnlzOGVYSE5vYVJtTThDbTJtUXRpekJKOE1jUEx5dF9YS1F0ZmgtX09tTW9EOHpJdF80NHppOHpxdV80Mjc3cnFBQ1g5S2ZYUklzVUxqVU5KY3NxSmJXX19UQ0tzQ0tlb2Z6Q0xkV0FxYlM3Y0t4aVpQSGRLVW81VUl3Mm00Rkx4VVU3cHRGYlFlQUdXczVHRUx2SlBKRjhlU0tyS2lEMlM0RTFpeUdQN3hVSDctem43cllmbDdpZkVlemM5bGExbnVSYlRmbklDb3BRdjVPSlp4SWt2WUhDUnJvNDhjeEVQUUVDbzlrcWlaT25DN3A3RGhlOWxndDF5b193ekowcDRHZU5SbnpiMFk4N0M3Y1NQcVFnQ1BfRS0xVUFaMGJtVDJQaFdLQTVYVEJTN29MZmJWb3JLQjQ4djdwVU9MUG9oYlZJUi1JdWJqcTBETEtBQUlQaEt6cXpHWmpEeXFNN1R5WmdMcGF6YkxZdjFuWmNPZEVYUk55R0l1TjMyeFktRlRHdG5aa00xM0JNdEoyNTREajM1SHFFRE1NR1Noc3p3MGZaWnFkSlhFVjctWnZR?oc=5"
-    },
-    {
-      "item_id": "13cd40c09828380d",
-      "published_utc": "2026-12-23 13:33 UTC",
-      "lang": "ar",
-      "source_name": "مصادر نت",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Vehicle / Transport",
-      "status_hint": "Reported",
-      "title": "مالي.. مقتل 18 شخصا وإصابة 22 آخرين نتيجة اندلاع حريق في حافلة",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FRHhlNWVrc0MzMWlxZzg5REdzRHBjZUp1am9OdXdaT3FJTG1hZXJnazFCbjRPV1p4UmkwOEZTeUE3Yms3QWtlaHFfSjhPeTJuQWxn?oc=5"
-    },
-    {
-      "item_id": "bc7469b7be106ff2",
-      "published_utc": "2026-12-23 12:38 UTC",
-      "lang": "ar",
-      "source_name": "جريدة الدستور",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "انقطاع المياه بقرية بولاق بالوادى الجديد بسبب حريق محول كهرباء محطة الشربفي",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBmXzBTNTZhdDlMYjBoS2ZUZGlVWWdzcWhrcEpScnVHa0RSU0dFWENOY0pWMWl1MFJndldDXy13OXdJVV83?oc=5"
     }
   ]
 }
