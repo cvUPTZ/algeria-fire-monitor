@@ -1,7 +1,150 @@
 {
-  "updated_utc": "2027-01-01 00:06 UTC",
+  "updated_utc": "2027-01-01 15:40 UTC",
   "feeds_checked": 5,
   "incidents": [
+    {
+      "item_id": "a76ef8666e45dfb2",
+      "published_utc": "2027-01-01 14:41 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "فنربخشة وغالطة سراي يراقبان أمين شياخة",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxORjVESHRBYXh5bFVMbGxZbHZFLWdXc2lRTnF5dzJfOGdJdjdVRHI1Nko0eVdIN2I5TDUxZDY0QlpaUXlFUlRPM3BweXlJY2dWc0w1bkN3OUpLOU56YTNxaGVmM1NtZ0VxZ0xtVkl6dnprWmxGNElTZGZqV3F3MjdxN2hYX1RGOVRhcWwzcWJnYXEwYzF0R1M0SXFCbHZ2QXpOV2MtSkdkQTBTQkxSdGM3S3RoSUpEdjdlcHl5WXVWS244T2FRUHVham9wcUNJdVR6UU9iXzJwaC1PaUtWcmRyX2ZsbzdwdW4zYXNVMklTVUxDU1BTWmxKUWhmOVQ2bklremYyVk12VFctMm1td2tKN0lqSE9pSU5TQUJERGI0T0NMWFl0VXNMa3BJSS01b0NwQ0tMUVloWHRSNkNsWUkw?oc=5"
+    },
+    {
+      "item_id": "7c75c631a45082b8",
+      "published_utc": "2027-01-01 14:40 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "إطلاق الدفعة الثانية من التكوين المتخصص في الربو والحساسية والمناعة السريرية",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNN0hGMWF5V2RDS2dEc3NkemIzdjNkVjVCUF9fNXZLSXh4NTlwcUdYNWdJb1BzY1hmM3BWUUpQMDMtZXYxcjBTNFBEU1ljbUdXTHZVZWFfbG5fSnRiV0N4ank2YlVPY3Jza1VPOUtwQ0dobi1mM0N3S1BKbi15SFBPNUc4aFgtdlhuN0FFZjk2RTBGLU9jM05DRDF2X2xnUkI4V2lkTHM2S1RBRklxVnAzckNwLWNUT05RbjN6bm1Xd09LOUhVdklHelk4TklfbjZIOVA1cGxkMzhoTkd6WThoaTUtS091enlTNzMzOXdqSWVibkdTQ2kwM0tucmNCbHMxZHR1LTZLeGFKN013RWpBRzNGSVYzRjkza0VYb3NoWFlMVUxwY3dmcVdoTHhhV1VSVlhUWGVJdEpGbmVZbWE4?oc=5"
+    },
+    {
+      "item_id": "90d49bfc530f532c",
+      "published_utc": "2027-01-01 14:11 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "صدور قانون المالية لسنة 2027 في الجريدة الرسمية",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOZkxsd2w5eWJ4Y282OWp2SXJleEp6clE1THR4SGx3cEdTR0V4cU9KS041S1p0RTJqUUFybWs4LUNqR0VRSFF4bkhxUzlSNHdQMzEtYlJRMjR6N0NRMXNBMVNEdXdEaW00UXNWZUJDaWJYbEJNdmJxQ0hZVHdOTTV3ZXBTVlhpZnVIajNnRTNYM25PSGEya21XaEo3bGVMVF9MVXBpdVE0YXducGJ0QlNIQzd0aTZvT2xBNjFKel95djdXLWxLVmg4MEFlZVJCM1c1QzM0S2RZcjV1Z1hLaTBoNm5UV2I3SVU1QVhwcFIwNFBhWng5bmN3Tkh1RkJtYlpEc3oxbER6QzNFb1Y3ckR3bDM4TWQxYUlkWnY4RWZnaVQyb3FUYnhLY1FrUWZEenhNOWk2MWZYa2FWX3RKSmFZ?oc=5"
+    },
+    {
+      "item_id": "2ebd4b7362e9fb0c",
+      "published_utc": "2027-01-01 13:50 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "وزارة التعليم العالي تمدد آجال تنظيم الدورة الـ55 للجنة الجامعية الوطنية",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNeDJwVXduclZRakthNFk2bGpDVGc0OXd5ckxsVVFybm5TZ0U5TmJsdWh3WnFTdFp4MnBDTkpCanRoSlJiRFF6VE1sSmtWQW1ySGx3Z3F3UG5LeDFiR1BsZFd6Q1NEdklvTk5aNTlYaUxYOHdUNEN0SDZuQXVzZWEyeFdIcHJJVEw0V3FieENOY2plTXF3enM2elo3VTUtUVhmUDM2ejNBektDM25SWTJMR1FBaV9DUU5PMzNpOVhSQ01yWXA4WWF1WU4xeXotQUVXbEFWaDhNb0s3ZEFmUDFmQVZLam9jb0JET0VBWldldVVibjZRa0Y3RXNBbUZ6NlBCcTg1c2tBNkozTldOZUV3X2tzMXV6T0czS2dwVHF0RzZhSEU2ZDNuRzN4bS1NZXNpVlphbkkyaW81MkRZRVRRVA?oc=5"
+    },
+    {
+      "item_id": "389be85d067cb694",
+      "published_utc": "2027-01-01 13:25 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "سوناطراك تحسم رهانات 2031.. الاحتياطيات تتجدد والثروة تتجه نحو التحويل",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPRE1YS0FZaHJlVWpRQVhjbDBqNHpjYzlmam5LMHMwQWhxbWdoSkZleVgzdmtFWXNqV25pWFJiektPeGpXTEhpTjU2RzE4TVVPdWtKQnlzbjBPYzhlNTJQU3c0cjBoXzU4Z3ZleHJpVnZrZjNORGdDbnZSM3JUNDM3WVBVQ3liMnE4bi0zdndvX0VpLXZrcGd4WnU4dUJ1RW5MMFV6R1h2bElMcEozTVY4b3RDME9aLXh0NEc1ZmhfTjY1M1p4SldveFYyUEdNT2Q0UlVzcnpzOWRZcXJhdEVlOFRDaElGbno2MVFUWXdWU1RNbFA0bEdtcWtqZkM3TjdUY3dIYjZtRDFNZHRSdW1Xc0NFaHk2cTJnaGtIMkQxM193SGRSZ0N6Tk5xb1pSUks1RUxpQVZfVWtIcFNS?oc=5"
+    },
+    {
+      "item_id": "4cf4e143f5773baf",
+      "published_utc": "2027-01-01 12:40 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "انطلاق بيع تذاكر داربي المولودية وشباب بلوزداد",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPMWVyeC1WOTdmajJJNFN5cWZBLWxNM3hZa1poc3k5VUN3Z004SzZwZWw2OGR1UHYyQ0hldmF2Yy1mRkNOa055NDRuT3ZzRmhVV09TbGtPd1pHX05yR1J1T3ZobDIxVDZhcGdwdzVPSWRDQ0xQWDIxdEdlREVZa2hYZThzWGNlb2ZfUUtCcldiV216VTlRbDFWOEZ0UzVEaEw1X2E0MHUyM3l1U3dRdDFGZXJuYzdqYlhSaXc3SlFGbTdydDBfUjJyNUVFM0lLcHhvRmcxMms4RGYxSnYtUi1PQnhNZkNIZ0gtQkNhTGFpZXhkNm53al9PLTlBM0JCMmZoZWhaMjN3U3NKaVM3TTNScnhMb0VsUkhycTZrcEh0Y216YmowNHg5Ul91Y3R1b1VGM0huTDZWSmNyV09fWlln?oc=5"
+    },
+    {
+      "item_id": "b4b7c4b344d76012",
+      "published_utc": "2027-01-01 12:33 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "بوداوي يتجه إلى إكمال الموسم مع نيس",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNNW1ZOC1ERXRmaklqUXVpYlFnQUdVY2JkWkVGZkxvR3VNcnZ5TV9QZUlsTWFNREhJSlVoZ01ENDZyUl9VbFhKbXRiYU5EUGo2SWNrSU1wTFhoaXpYalJSclgxazdMYzdfZ2NZWEttSzJpdU1jUkpBZ29tcDNNSHZvb1NVSjBhd28tQlp2dVEwZ0Q4N3lMekJjZUR0N1NicjlYb09JS2ZVUl9BdjFEb01xMlZ4Q3JUdUs4NmJvRk5TSTdMeUMxdFY4TlJPLTFoNEpHRTBOaDFzdTZ1TUZRQ2RiNjhxd282WUQ1dlhOMzN6MW9LdkpadG1jZ09ZRTd1bktudE9qZlFCTUJrQXZZWFVjMHZuSlJ3bm02VmdOSHNlRUhlam1XWGs2bQ?oc=5"
+    },
+    {
+      "item_id": "b3d37ca13e6bc50d",
+      "published_utc": "2027-01-01 11:05 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "هل أنت المبدع القادم؟ جائزة \"علي معاشي\" تفتح أبواب المنافسة",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQS1Q4RTdKdXNUX2t5WXEzMEo2cmJ5ZTFnVnNoazdoZnZYY1JCdklyMmVRR3pWVkdkUDVEVG5PX3BqZGpnek5oaFBhbENBRDZsVGVpbDVjYXAwUjZOZ2pWbGhLeEV1TlBpN1BOMDdvNV91dUhMX00tN21UYl9zVC1DMVg1NnNUYXZsTjI3RURVdmpFRmVvNzJlNzFWSl82QUtfTG4xZ3l3ZnBkRVZCMC1ITDFxaG8zNTRhTXJGRW5wZUpFNk9WVGtCaEt5VnBiMWIya0JIM2JVRDd2R2RhQ3BpY3JBZHRqMlRjaDlsVnFIN2ZaNjhvd3M4Z2tBMTBFRjBYM19xdVhOSmZ6Z0szbGpKVUdaaUJTTkVnQlZzV0VMNHJyMkMwNUx1QkQ2czNyc2pGdFc5TV9COTl3ZXRwM1cw?oc=5"
+    },
+    {
+      "item_id": "79fd78b25a74a79c",
+      "published_utc": "2027-01-01 11:05 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "موبيليس تعزز تغطية الخط المنجمي الغربي بأكثر من 200 محطة قاعدية",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNOTk5aDVRVVFNc2EyZ2VpeExIYzN1ZmluZlAwRmtVQmhXSkNESEUxM2xydHNqTmxMSDMwQ0M3NnlXODNXSG1BR0h6cndLRk9NdUxNbjI3NlN4SnY3WlFOQXpIdDJUbTdEQWVTeC0wWGJIY003S2wtbi1GOHdtQ3NueHFiWVpqZW5nN0V3c1dIaWFfQ01BZHNWM19EYnJBVWM3NzFLNHQyX1huUjBGLXJLRFdXdzVQZ1ZJNzdLM1lFVUJfVlIwQnp6XzJrM0dyNG5rQ0Y5ejFWQnJ1cnZocVF0U1JDSTVNTmRYRnZSb3diU1hBZHZFeE5BMFhVblNYd2V4YklOZFY0T1k2QnJFbDJVMmZZRXA4ZzU4ZkE2b3Y1Q2k3dDBCR01LMlRpYXdjVmdtdEVuZ2FILWhNR1BpMzNn?oc=5"
+    },
+    {
+      "item_id": "7e72f4128cb2f6f2",
+      "published_utc": "2027-01-01 10:14 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "وزارة الخارجية تعمم إجراء الأبوستيل على جميع القطاعات الوزارية",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOOE4yMTNZenFlX051cFk3My03dm9xQ3dVb3drU0tNSVJTazJ3SFNFWFUxR3d2dWE5aEl1M3I0cDlIM2VOWTd1b3BaWnBmRkxlcklUYjhNRFRRclJiWVlvMnFTcXMwQ3BnVWVrVXRzSTNFRWxfSVhjcExxZktwN3puVWhWaFhlVmppclZvZ1Yxb2tXUVdORFhRMlJQZ2tWSnFWR3dTRXU1S2xYc0M3NmpXSXpfald6UEk0ejJLd2lDRXZKRV93RU9CR2tMOVlGdTIyekVTRy1yQTNaeFlXcjVkQ05PMk1Bb3lYemJvODM1LW0yWFU5MGYwWTZMRmxNMG5NUEtoaExBZk9nZ3FSQ1I0U1Z4T2U2YW5sMmZldVYwUDdVV1ZZQldubGptQnB2R004T0xWNmtWZHlaWHRzS25Z?oc=5"
+    },
+    {
+      "item_id": "83825e2bb0109d2f",
+      "published_utc": "2027-01-01 09:43 UTC",
+      "lang": "ar",
+      "source_name": "النهار أونلاين",
+      "wilaya": "Sétif",
+      "fire_type": "Urban / Residential",
+      "status_hint": "Reported",
+      "title": "سطيف.. انفجار للغاز يتسبب في إنهيار منزل بعين أزال",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQN29rUmxNZFRfc3Z0eU5Hb3BEUmR1ZTUxZzZRc3pCRVdjOUNRVEFoR0JEX3dhalpjS0NlZVFPckZtc2hfLTdqaGNEX1UyelV1VGQ3QjUwT1A4anU4WDB6R3VxOG9SRDNaeF9feU1oY29yQzNieEY4R2haSEhwcHNYeGpBNEdubXdmTU8xLWpPWk9MTzAzcDV1OTlaaVpiUGVUb3pXb1V5dUUwc3FCMzktN1FFR3QyZlFDdjlMT05ScnRfWGZuODFlSGdHenJkUHIxZmw0MXBuM283RGhyaVM2dk96d2Y2VkI3eTA5R2k4bkJ0Umx1VEhyVEdHRzN0YUxvREZMLWNIU1IteU5rNDQxNlZmZVhtZ1NweTl6cGJYY3hDX1dKMm5rYXEzQkR1RWxMYzRYaHpXOU1kbW1CQ3JMRHlFSFFkSzU4TW9FOGh3?oc=5"
+    },
+    {
+      "item_id": "9aca508347cc982e",
+      "published_utc": "2027-01-01 09:35 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "Annaba",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "ميناء عنابة يستعد لاستلام أول رصيف منجمي نهاية مارس 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbDVxcmFqQ3JBUDdicURZdjhXRkM5QnZiVU5kd29mQTdKN2FyQWh3bUpBdVdpWFBqaEtCQmNvZXhtNExxbHhIS01PdjBkTEczUU5LLW9Vel9UbEp3bTdXWVA5SHdrdVFqY1pwRnhNZG5tOUNtVzlmdnlZTEppVnNDTWtEMHVURFFveUhsNmwzVy1WczkzcnRRd0wwVldJdnlXX0ZwdEh2R1p1Qmxla1BNTlBjX3RiN3BzOXdZdThabzBVTzJnUHhJcnQ3TmNvMjhzcElseEdPSkFoSWMtUkNGNjdlSS1wU191V0ZfZDdoVjN3amVKbzA3Yl9LZERhUGxfQXdWVkFRU0kzY0hCY2JPX2I0WVE1aG9sbTJQbjNKeGx1Rlo2VE5uQmw4UVg2bENpVHZmSjFkUWxWbGp4NEpZSw?oc=5"
+    },
+    {
+      "item_id": "f2ad6e7c5f166337",
+      "published_utc": "2027-01-01 09:30 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "انطلاق الطبعة الـ”22″ لجائزة الجزائر الدولية لحفظ القرآن الكريم غدا السبت",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNZ01yNUlmV2c3STVFeEtEREl3STdVZUNlQzJkNlptbk1OVmpCVU1JR19PSmUyMEFtbVVxaVBLRVFwYVhlVW5zZlh6S1ZmT2k0TGV3LTR2bkptTm44X2lneTNVQmRaMEFER3dkaGdxYU1qRDJoM1ROU3E2MU5SalVMOWRYSDlIVmY4LXVsTmtpM2ZEdjFNb3cyOFRWVHRZQ1g2ZU4xX01XcG93NVpzOHNzTUtPdjdiMFpMRDhSWGdMcFBoYzlzTW1nZlFiX25pNDI1d1ZTd2h6WFhEQUVhTTlTeEVVSXNmQVhvdVlPSTVGY0IwNDVRMHdsdVQzTkhIeWpkRGV1RTdzZmJxQ1NJWFZzaTU5S2RWWF9EMGo4UmM5d2VQUU9xeFJkc1ZvNmJUSk0yRFcxUUp5bkVGdw?oc=5"
+    },
     {
       "item_id": "11996ad671a36d11",
       "published_utc": "2026-12-31 22:29 UTC",
@@ -23,6 +166,17 @@
       "status_hint": "Reported",
       "title": "تمويل سبعة مشاريع طلابية مبتكرة وتحويلها إلى مؤسسات ناشئة",
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQUm04UTV6WHZRWDZkZ0dlb2hEWnlxX2QyWWYxMTB0aDQ5T1FIeUFsVUJkd01hS0VMR3BTNWRSM0pJRzhQZktqU3cyTDBwU3d2d0wyb3VnZnh2cmlLMnZJbkpReHJOeVZ0OHo4ZUtzUGMwTGxGOElITVBDQVl6RkF5ak96UE5ab0phcm1Ec3VXODV4MzdjQVBtejFSY1AzM0JtQ19yYzV2NFR3UnNua0tuTmctakdaZ1M3Ti1uQ2J5T3RJdDNrUTZ1Wk9BU0w1ZzlYVUJYMzNrLWZscjZ4ZkpsbTN2TGV0TWhscUdBeHQ5cmwybGRlNFV4dmV0UmNnVHhQcVFhaTZCeXdHSmFya1d4QlVwRjA3NkRSdzRRaDl1X3c5OHQ5RHk0TzlpSG0xeG1oSGs0enVzV1BNZDlyVVkw?oc=5"
+    },
+    {
+      "item_id": "3933a653854ce8cf",
+      "published_utc": "2026-12-31 20:47 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "Annaba, Oran",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "من وهران إلى عنابة.. شبكات تهريب الإكستازي والقهوة في قبضة الجمارك",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOdVp0eWhxYVpPaUtiV29PU2RSa0pHMnE0SWM5RjY1a3ZadF84dEI1WUlRV0w2TXBkNWc1ODJoUzIybXJYdVh2b0hSa20waVVpYnF1NGVSWm8wS283bk9fLUNHUThSRUFpeF8tM0tYaTBYNE1kMFZPeXB4M0NybmVYN2E2S3FfQ2FtZ1E2MWxqNkJtbnVXS2VSNlZrZllaQUZQU2RIX0Y4eHR6THphZTIyV3pkdTZ4ZEhfUHVnVUt4ZU1ySkUzUHZaTUVQYUl3MHJ5TVcyYzlkYnZ0Q3R5LTg2RC1rSVNhbFlwVkRpbkNLMHVtTVdwbHJQLUVnSmFiWWtPb0VNNXhaUkM2WUYwcFhYSk52NGtCaGxnRk9fRmJ0VUxPYUZ4S1M0MWFLSXU0REFRcnVSbE1jX3NBTzM5OV9OcA?oc=5"
     },
     {
       "item_id": "3979297687cf5768",
@@ -56,6 +210,17 @@
       "status_hint": "Reported",
       "title": "رئيس الجمهورية يجري مكالمة هاتفية مع نظيره التونسي",
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPT1pPQ0RMSTRheGhJSXprZnR4bDkwUVVQOEhLSWNGdjZYTUFpNXJFTlNUejBWdjVZY0d2c2ZMbEl5Z0o3cWNwMG9ZSnN2elFvZ3JOZmZ0czc0STdDRVY4Ni1NcG5ET19JbkxfM2NXTDdFRlQxTmpvX3piMDEzVEJ2QWQta3JpWjBpUEpEQVpkTGFQZWlIY0h1aktrMHJZV3ZObktOcDUzQ3NiRTNNcFJ0dFBrdzdsNENoLTNac0FqSTdNQktnMjBwWk9lRFJ3V1lOUnUxZm9sdzV2d0xjRE9WNVJtamxqaWp6ZlFEVzZLSnVNckVpNDFMa0I4Q2x2cWJFcURGQWpIY1E0dzBib1VDOHpaRDA5OXBab3piamlOZFgteXkxajhTV3lJVGk4ZUw5YjRERXkzVnB0TlpwU1ZDZmsxdw?oc=5"
+    },
+    {
+      "item_id": "23687b1dedcc2519",
+      "published_utc": "2026-12-31 20:37 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "سيلتا فيغو يستهدف منصف بقرار على سبيل الإعارة",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPT01BR0hHcWwxbXFLb2s1Qi1Tb3paRUJvUXBVZFZzbXRDUGdKNVhyVmFibkNQTUJlUlhfQUpwS19ZVWlLRF9LQTFYSzZKS21ha2VqZV9ieDE3WDFLRWpyZ19nbUtzRml4cGM2SmlOM291N3pmQUJhaUVXdUktUGRDc2pqbVZDeXRlRDIxOW1IenlJMkJvRUtrT0VRMmZwTjRRUkRpX2ItcHY3bVNQRDFQZzJtMTZCSGRONDctOS1CVTN4UjRuZE1lajRmU0Q4UUZxVDJYUkl5cllGSU1vME42MFpET1U5bGFrZTBZc0hyZ0V5cEV0M2pJazd2WHptX2hhNGtMSVNVV1lLd3pISW9SRHFzeEloTU4yN2JHZXpINjFjZkdiYnNSV19QTGFYenZkVG05VWNDTVRuLUV4SEJjc193?oc=5"
     },
     {
       "item_id": "1f18065a4b98806a",
@@ -111,6 +276,39 @@
       "status_hint": "Reported",
       "title": "تهنئة الفريق أول شنقريحة الوزير المنتدب لدى وزير الدفاع الوطني رئيس أركان الجيش الوطني الشعبي بمناسبة حلول السنة الميلادية الجديدة \"2027\"",
       "url": "https://news.google.com/rss/articles/CBMi6gdBVV95cUxPWjVBT1BtLW1MNWJJNG9qbU01d0kwMDlMVkpqeTBCQnY5Ny1MWDNqRjZiRW1sUDZoM25KdTBaVUlNaWZmOGxFRjlSelNzN0NLZzA3YnlEYUd1bHZoRHZqYlRYXy1MWW9GaGExU2U1dmVtTkl4cU5nZkFDWDFjSEt2MkE3blZJdjZIcUVBd3A5LUowaXpxamkwSTFOWEs5TzE5NlB2U2dCQTFac3dJVlM2aHo5cmVha2xyYWJKcm85TmE5b1ZwQzlTTHJySHdPTWRlQlBJWk1WRkRrR05qd1MtenJUcm1kWmxuUTN4ZmpFa3BkcTBncEN3THVsWHE4M3VkX3BIVHJWY2pxb29jTjVlUG1VdjUzZ0lQWlNlUks1VGpUMVJvMkNZUzFJc0p1b0dFNFlUWF9KZnRPbTV0SDB6bmRBcE5uUGxWSDczQ1kwd05aVElBYnhJVklHRDJFSmVHNUZrMEc5LXRGdlo4RFcwYVJIX0JOY3V4cGprc1pvTFcyLTlMdHQ5azYzOExhSWRvZm1ma2lsWWRuaE9TWnk0VXRVSkR1SDhPYXlpNmxIWFkzYmZLVVpUWTB5YzU0UXZkZ2dTaV9SNGRROXQ1MHI2ODNkSlN6YVhSdzJBN3NKMFVqVDMtN2wxVS10MjNFMF83OGdFQWJDM3F2WnhrOXRRS05PMzNDTXRsVUdqZEtyOUd1REt6V3M0UWI5dngyN0s4RmRGZHdZTFA1UVRQSVZaN3hnRG9WUmhvd2toTktYcFNuay1MN2ZGOFpwRGl3VHdIV3R0SjNXaHpoZ2Q0QzFBVlE2VkVkcEgzVWgyS1RlRDRGa2JKTzdseTRWTTBNTG03Yk5xMXBtZWlQZm5LVC15cVJ5bW1zV21NenRwaFZxakE4NUNWQkk0MXpnU2l1bkg1TUdGZDNlSUgxOE12VThfNWlvakZ2WUhvZml3NzhmNTlhbl9zT0Z5NGQxU2dkbklqRU5fLU9HLXJ4VnNwel92MjMwd2VrWVJENTk1RTE4Y0dPYUJLNXNtbFFLcWFWY2xiNUlucU9maE8yYWFmOEt6dDc0aDdOY0hiR3o0SUVfR20xS3pUY3A4andYNWVhN3h5QWVWTnpyb3dmNjQ2Y05ZTVB0R2ZyckM3R3J5NmZLdFFHTFUtcTNWN1BSMzJpRHZRR3Q1Z3dweEExZ1RsNkR0RVVnWG4tT0t1SjhKWE4xOUpQVDJQNDA1Y1dlT1QzdktGUmN5OFVYcUVwODhPMW9DRlUxd2JyTTNfM3VuX3ZOR1dnc0NyWmNrQzgwVXZMenZjVkx4RTN5X0YxclE3TGZmN2d1MUZlMEw2OFE?oc=5"
+    },
+    {
+      "item_id": "1986e73cca1ac9df",
+      "published_utc": "2026-12-31 19:47 UTC",
+      "lang": "ar",
+      "source_name": "ElBilad",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الجزائر تدعو كفاءاتها للمنافسة على جائزة اليونسكو الدولية",
+      "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxOckFKWmp1UURNdldycldaMzhSaDkxOV96TG1FcG5mS2R0cVMwTHByOE1YSl9HaHJKemhpa3dMbExMZy1NSV9yMEtyMHFKZ3Z4eEVKZXlwUXlONE5BNVlndnRUeUdzNWZTZnJCbzAzM0ZKSGU0dFRBcFdrN0o4Q3hhbDdsVkI0bjdPZ0Fyb3J1b3VMNTJ0azFRVFh2b3dYeFZSdVZvTFJVWHFKbDE4Ny1BZVd3SzhyNTRTMW90NVN2ZFFXaThwN0Q1bFdDeU5tSndha1gyQjBKQ3QtM05nMnY3alpFQmI2YjZDU1F0VzItYlk5dTJYS0N1ZDlnZWF2UUxaQWRvaklndzJLVjVzU2ZQZm94aEhpREVJeUFxRjlSWU1VbjNoM3l3TWYzZS0tNGR0NTJEVWJNZHNUQUVsUGNVTEFpVDRKdjV5SGs5Y2x6eXA3NVU4NlhsRGhsUUswSVNzX2FfdHFJRnJoY3g0VnktTDNLSFBmSHJlZVVfb21FZERXdU9nTUQ2WFZvLWtmV1p5NGEzUlhyaGkwcllGSUszTlViVHF5U01UaEJPQmxUcTRRQlFOWU1uT0VlT3dFVl93NVBudGJyTEZMSXNHcEdEYXNSdzNrUGFRaS1iRVNVNERYZ2tHeDRsTmE1dw?oc=5"
+    },
+    {
+      "item_id": "a0f138440bdc33a5",
+      "published_utc": "2026-12-31 19:04 UTC",
+      "lang": "ar",
+      "source_name": "النهار أونلاين",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "الرئيس تبون يهنئ الشعب الجزائري بمناسبة حلول السنة الجديدة",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOWmhFaXdWa3FGQ3lfWlI1YnZnMDJocWlicFJMQ3BFVjBMR1Z0SGY1dmNrSHU5dWJoNnFpOFdKSVdZZXJoMDk0WFFKTEdGTlpnVi1rZElMVTVzei1jemI3TThPbnFENFhkQ1ZyWmxUOURpelNPY1gxa01nUEVGZWI0UldQdEdCT2JmSjNjaG9RbU1pZHVjQ0NJQU5FUG1FanZxV3NpMjBxMjdkZ3psTUxSMlBNUVVnaVVhQUthSW1PbjRJTm9SbzB4Ym52OGxWa3dKdnpJb1NUTUZwOURTZW9OY2p1Y1JyT3U3a3F3Y28tS2pIVzUtM2MtYURYVTNHZTV3Y19YcUpqV1pmdWlCQmlUWjhlUG9XcXZ1Q2lLWk02eGNSMEVuVk1qQmZWbjNEcnAxRzhYU1ZqZjc3RHAtLW5VRFVWZ3hHdjFic3k2RWt1Yw?oc=5"
+    },
+    {
+      "item_id": "8401e16c466b60e9",
+      "published_utc": "2026-12-31 19:02 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "تبون ورئيس النيجر يتفقان على لقاء قريب بالجزائر.. إليك التفاصيل",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPc3JXTzRwQkRoM1hnektmeENOSVB6d2xsX0lnUFI4UzlGSm42dU9jNTdtYmhlNF9sM2NmTHJnYXJzX1d3OFczRm4wbzRwRWV4UDVPNjJKTG81UW1kd2RGbmdUd1VGWFhYU3JkTDhqNTEwYjF1WXRJaEZIMDB6dkk1eFlZSlY2LWVhWXpUei00RnRpbzdtUEpZOUs0QlA4OXFTNFdsRDJTcGJ1OHJTajFjQzdtZk5BWllwQ05ESmNPeWV6X2drQ29hYzdvWFlndUVyRW84WDhsRVF1bEQzR183bl9jVXBYNHh3c0hidEpWVjZIcWo4dlRvbDZyRVFoa05wMGtmajVXVzlacngzRnVMbVpPdTZpLTB5aTByZnVBWG40YkxOUUhRQ1YyU2I4Mk9XMVV3QmlncjBGcFJDWHpxaw?oc=5"
     },
     {
       "item_id": "1a43c02c59f29881",
@@ -300,6 +498,17 @@
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPc29sVjZFSDNWbWNCYkc1akdUc0Q0TF9kU3g3dW42SGRfdUoxbW1lcVR1ZThKdjlzNmUtN1hWcXJlYUlZcFZIZ0VNTTRUSTBRaEh1NHhXd0s4bVVpOHN5a0F0Q2w4WXFlLWs0blZzbkg4alg0aUFuX245cVpUNFRBSGhWZ3hiZkhRUnFpUGxBYzVLWHZmMVJva2JRRUNvTHhkZ21LZUNhbHNreDJGUTdUVloxNm1iRFRyeUpseTJkczhiUFRweTJVTXZQemo4cElYX1ByVGxTZ2liVkIzbG14N0JST2RtamRLS0RZZGRnU2FVWFNSSHk2YTN3MkRsS0xwQ0xCRWVDTU92Qy03UHVOUDJuME9qcXI2eUI0WkJZRG95RGl6M2FJYzFjNXNDWG1BQ2VZUFY3OWxzSDZyLThR?oc=5"
     },
     {
+      "item_id": "f5460d59fbc76e91",
+      "published_utc": "2026-12-31 14:33 UTC",
+      "lang": "ar",
+      "source_name": "وكالة الانباء الاردنية",
+      "wilaya": "National / Unspecified",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Extinguished / Contained",
+      "title": "الجزائر تعلن إخماد حرائق الغابات بنسبة 80%",
+      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQQmowZC1DQkl4clh2YnFDcldsVFpFUmstMEZKSWFJZFlON3BxSzNDYmxmMmdmdDVnakZxcHpKcVF1QzVLcFEzcWMxUUFwYUdZQTNub3F2XzIzenpuUFFWS1FySS02cVRmVHl1LUluRjVZQ0FjYktxbVlfTnpOZTVDMm96Sm5jbUFNYjBqNUZwZnNDVU5tRUItUXRFbkxrVGNjUnJFbk5pYUluTldQdUJQaUdRVDlVVjhPZDlEb3BJUkIxS2hKWnFKQk4yVTNFV0dyZGcyOFVkMkMta2RjcS1pVmFrejVlQWJUb09Id241NjVrZnlLaHRSNDB5Wms4djJkSXA2QzlhaVZHS0JaLTN4dUdla2RxTGduTGEzdmdmenZxQXFLSkdidi1IN2xwRVBHTWdqTkdOV25Xb0Q3bVdQczdORTM4R1NUdFZvSEhEdEtWZU9zQXlKcEZvODg0YW5YNUgyLW1mV0htNDVPajI2aTFtY3NkQVhN?oc=5"
+    },
+    {
       "item_id": "fb86b443fd290e5e",
       "published_utc": "2026-12-31 14:31 UTC",
       "lang": "ar",
@@ -333,6 +542,17 @@
       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxONk1hV2p6T3FtTlNkT1NleVNFOVg4b3Q0aFp4RlI3TFRKdDNka1F3NloxTWdHQWlzMkR1YzU0cmNIbWJ5dXVBQ3N6UFc2eVNJR1FNRWI3Sk9PbkljbWthalJKUHI1eExsTDlIaVBVeGpNVmtjUkM0Z0hNcElKNEJsMkNfd3YyejlVc1l4YzlHc0lCTktSZm5VVEpremJHbDFZX01xQXRMVnlDWUlDVGJPczJPOHhmcV9qOUhIQ1pBeVlWdGVyS0VHc1RWREFRamEtUnVCeW9SSmVrczNPcmZsa1NpMzVxSWhGUkhNRVpOekFONzRwMEQ3MTJiMkJneTlEeE4tOFY4WjVuNlFHc1F2NDgwUXRkOXFGVkI4bW1tTzcybUQwVko0cWEwbUh1SFpoSFpYUmphRXFXUXBNa1RpU3RR?oc=5"
     },
     {
+      "item_id": "eb642c8b83c860e1",
+      "published_utc": "2026-12-31 13:47 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "Tindouf",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "وزير الري يتابع تقدم دراسة مشروع التحويل المائي \"جنوب–جنوب\" نحو تندوف",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPeUZGQVRabkhzM1RZQmVPVWQzWHZoRXVtSGtrMG9kTFM3U3Q1LU1RY3FMX1lTbURwcXhlSy0wQnNTS1hiNkN3WjJKMTNzczRQbkNSU3JWMlltbFVhYTdSelBMdUdDbUV4Z3F4VlFXQk1OajRaS2JodC1BMzQtaWhkWkZxajJEblVOQlRlWWtja0JvbzNDVXN1anNQM25MczJINDRjcUpya2dieElkUnVSazd6UTI1bTFhRXRuLTd6VW81N0hYenc5bThDSU9ZQ2FRajFvVDYzVWNKbzJNbDFBczNjaUF1eEtWZkIwd0o1SkVqMV9LaVVUM1Y2ckJua3N6NFQ1LVR2UmNJbWFpX1RLOTNwUlRWUXEzY2hJeWp5VmJIX3lZWVE5MFdSMlRHZkxfc3V5eFB1TmU3RzIyQlFxOA?oc=5"
+    },
+    {
       "item_id": "b0b17eb49806dbbf",
       "published_utc": "2026-12-31 13:09 UTC",
       "lang": "ar",
@@ -342,6 +562,17 @@
       "status_hint": "Reported",
       "title": "جامعة سيدي بلعباس تبحث مع \"هواوي الجزائر\" إنجاز مركز بيانات متطور",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPRjV1dTZwY1FlT041WFlYTTdVRC1GdUctc2Vrek11R0ZlUWNjWl9ZQk5yUHE5WDg1SjRydmtaMnk3NnNmelNvc1dVczNaTDk4cnFJSElfcUpvczFJenJ1NFlBbDNlbG1HOUpIOXlNX0Fod3RkamV4UW5WUjljQVFHTEsyNzVXbXdyVlVTWWRBSEcwM29GNzVHUmp1M242c0h0LUNDYi14STJTUnZwX3FRSTFqWUcyVmt1c2JFTVRNQTlvaTZ0YXhzbk52QTFFZExQMWZ3OGJwOU5SMm9acDlxclpJRERMOFhmT21ZbFdWNjItR0RmWmxUUnl3bXRCM1JOSlJfQ3ctOFpjN2RRWmlrWjc1WWpfYjBET3ZiRFJ2VzlCbDhzdEU5a0VKT3lySVZmelV2djh0bGhnekNScURNYw?oc=5"
+    },
+    {
+      "item_id": "aa64a38d82b0fc4a",
+      "published_utc": "2026-12-31 12:28 UTC",
+      "lang": "ar",
+      "source_name": "الأيام نيوز",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "السياحة الحموية في الجزائر.. من ينابيع الاستشفاء إلى صناعة الثروة وتنويع الاقتصاد",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNMUllSGVlZ05ibUphb3E2T1lSR2lJak5VQmp3MTVmcHlSTTB5TnU3bWlMTHRxdUZMWVVlXzlNZjRHQ1IyOVE4ZjV3UUw0LWRXNlRSaWZFbjJIalpkcnd3WG5CaHg3NjR0LTVjb1hueEY3Tk5rTWZzNXhIVEZFSklkZm9OLW9OZjM5RTV6eWYzWHBBS3hMWE1YXzlfS01MdkJZSmJiakVuWnFoN0JEUWNGeHdXQ010UVhlUU5VOTU2a044dVpzbDBLNkJCQU9TVHE3VWxNUkVPZWM4SkJWQUhORHBpcUhBbTRUNEdtZWNpT2xHamFXR081cUJWak5fY2Q4d2R3a09sNi1ORF9Eb1BfNktCMldXUUtCSHFiWGtCMDh4LVZ6STFJU0dLUkFTbm9zb0NkcUhOLXZud09GSFJCNw?oc=5"
     },
     {
       "item_id": "523710afa805b9fd",
@@ -685,6 +916,17 @@
       "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPc1BJd1RMZkNlTGZFUDRoREVrdHdRRE1pRTVUQmU2MTlHanBpTUZKaEl4NldGaDBWdUNwN1doemw4ZXZORlBVdnhHZG42SEZCeFowRFpQM1lUek44dHZURGR6clZtdW96Y2FvbjloV05MWVg0bTFvaUFfYzdfcGt3YmxsMWVGQy1aMEJuZ2s2Qm5CeHhYZW92UVhFUWU5TFM1MHM2UnVzaUk0RXVyZDN2a1picFdFNjd3UkVRRndiMlFZeTRlMFZOUVZyQWRWQWM3OU5tazNNUXFNenZkMmxZT2g3a1IyX3RwMS1xbVl0VUFzSDRxTDl1VUsxdmJoRGZIVExYWmNKRThCQlpmN01tMWZGTGl6dEV1c1JweVR0WURnRzdicll4NF80TmpkZ21VME1ObXoxbDBpTzJsMHd2NXh1Qk9iZVgtSDEyUllxVDczLUtLZXBrcGI2UGlBVF9tUjRwZ1NyYVYzeURNS1dqNlJnSTM?oc=5"
     },
     {
+      "item_id": "ff1680e00c7bd3b0",
+      "published_utc": "2026-12-30 18:26 UTC",
+      "lang": "ar",
+      "source_name": "ElBilad",
+      "wilaya": "National / Unspecified",
+      "fire_type": "General / Unspecified Fire",
+      "status_hint": "Reported",
+      "title": "مجمع \"سربور\" ينظم يوماً تحسيسياً حول الأمن السيبراني والصمود المينائي في عصر الذكاء الاصطناعي",
+      "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxPMkJTOHNIWksyMndnYjhRYkFNblFJN2JJWDFaM25ZakxQTmNudjZhdjhPUXhtLWJFX2ZkZWZieXhQZzhNeUJCWnU5d2k5ZzR4d29hVVBDN3o3ZnJYaVJvZmEyOUVqVVY0azBGeDdiRXZpaFc1WDJ2Q3cyMG02SWtmOU1nX2lGbFpQUzM1Wi1hb242NVh0MzVWZmpnWC10anFiOWh6WW9PV0hqbXhmSnZUaWRiYmh3R3B6QmpNY1JiYkJqVXktTGpoM2F0U3Vfc2FOZnJ0UENkaVU3NUxvQzBCNFZIVnZybkZmNlhtVHQtWDgwbV9PUlRROWF0UXByMzFISFA1RW5NdmRQMFZ3d3FRQ0l2Q19BWkpKaVByQ3VOWC1TM0QwdTg3NWdtSFA5cnBfUVh3NGY4ZG9FNGhGWGFJamNOWkFJUHNKSnhibDNuMUlRdlNHQTl1dmFKQVUtU3lXSlI2NE9HRjY5YWs1T0VGZnVYNEpwRUZCZFZPX2lUUldHaERTWEdYeVZPcWRoUWRBYXJTTDI4TDdSXzQtSEowbVJ1ZWR2YzBtbkk4UmhwbV9UbnFMR2tGNldhMmxYTmZCaUJ6UUNmRW5yR0JkVkdHdmxfQjhFenY2blNJX0pOWVRiZm5DTW9BenVDSmJMcFk4RFBFZUNFSURkaDYyS1V0ODAta2RKcm9BUUN1aXVkcDAyLXhKMWpaVEtXZ3FmcmVxWEZuMi1NMndnXzh5NXhPdmdhc2F5emw0R3FCeEVURERZbG81dHYtUjBDUGRyNnpsc1h2eUdORTMxbUZwaHFjX3VMV2ZIbVdsdVhlN3dOREZyeGlTYmhGUng3UjlkMDNMb1NtOV9VTUtfMUNfa1JPQkpWb0hPemZMUDd4Uk9SU1BzcG9LX0hsZWpaLVBoZm5QU2w4YUhfc25PbWp6dWtBWXNyamxpUQ?oc=5"
+    },
+    {
       "item_id": "73cf147a78ac480e",
       "published_utc": "2026-12-30 17:12 UTC",
       "lang": "ar",
@@ -859,248 +1101,6 @@
       "status_hint": "Reported",
       "title": "وفق خريطة «5GMARK».. موبيليس تتصدر الترتيب الوطني في سرعات التحميل وشمولية التغطية",
       "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxQeGxldDRtY2poODE1RXBPcmlyejJSVkF0NEpvRTJzcXJ4d2I5NzVqa3FwR3JiN1psTjVrWlE4SWU2bVgzd0hWVkhfdWxRTkJMTFJ4aERWbXFhbzFaaUc2S2gyMTZaQ0VrbTM2emlBVTVPd3drM2VSODdLYS1XLXU1aHRtTFZBSWo1ZkZ2eVQwRXN0Q3NINWQwM2s0T01TYnMyb3lXSC03TWt3a0pmTWhqaG1waWJYVGVVUUdmYm4xSEYwMWZWNG4zS0pvQjVkb01OREExbGF2RTZsQ1Zsdm9EbFdaZHBTeGRXSVdJTkNPb3NkNEZxaWlNZTdkcXZHam4yMUZGeFdJaGtLVFNUM2tLRXRIY2tuZ1prRTRtZXJCVHRIOVdEbWFMd0kzMmFXRi1Td1Vic2d2NS1zczAtbG54RXVMcU1Ha0t0azJXczE4bTNIRVhNR0pSWG5KZGItTzZ5dk5XTFJOZ2xGT2lESmlVNGw5dG1Ja1Q4cjd2d01RMkxjM3BnSEpEQlFhbl8tQ0ZEMTNwZWdKSmxwZjdHUHdYaFZBRWlzZldlLV9OUXFfaW1VcGowRlhydFhpOUlPWjBSQlZ3ZlRBOHI2a2dJSG5oODJuVDdCa1I5cHFMU3RycVIxbE5vZUF1VDRCa3ktTW5pc0EweGR6aU5QTFdLdGlpSmtFODBEN1Fpbk5oT3c0U0dvcUlRTkhqNWZmY3VJVXV1R1JoS1JuZVoxQ3lEQWNFN2JIdkdzbkdkV0RmVUVxTXlpV0phTzliOTFBSHBnRndQ?oc=5"
-    },
-    {
-      "item_id": "d608868755094304",
-      "published_utc": "2026-12-30 12:51 UTC",
-      "lang": "ar",
-      "source_name": "شرشال نيوز",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "الباحثة أمنية بوقراس لـ”شرشال نيوز” : الجزائر تنتهج دبلوماسية قائمة على المبادئ وحماية المصالح الوطنية",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNTkkwMGF5OTdPWHQtWlZRQjhBMktNb1BoYjRZZTd0cUtuT0ZmTDRfVWNsUUUzZ25ha3pMSHh5SUF1eWtFdXVfTmZ3X295VkZIRnZ1Mmc0Sk53U1JReEg2R3M4YzdER1R2cHVETmFmSUttb09DaG84S1FfQzJBLVVfTk1sV2pnNDNFTDY0VmhwalQwdUtDS0hxRl81R2RpcUdkVUZqWGRTcXRVR05pOHlQaTlyRTFaTFZsVTJNbnA0WHpXbElKUGNxNUlmQzV3TVlYcVA3ZEktbjJsR0FwYW1yWUVaOThGTDgtWVppalpIamh0OXc0cm5XY2VOTHFfczlrUWJmYTVyTHhwQ3RldS0tdmlYbDI4MUlHbjRZd0lrcWZWZ2RoNWE5QnJjUGw0QUtnNXNTV3BQbmRsYVNoM1VrZlNLMnNURnFrTnc?oc=5"
-    },
-    {
-      "item_id": "05241e7e7af8452a",
-      "published_utc": "2026-12-30 12:49 UTC",
-      "lang": "ar",
-      "source_name": "يومية الاتحاد الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "اجتماع الحكومة: دراسة ملفات تتعلق بعدة قطاعات",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPVnRuSk9JRjJvNmRIWHk3Z0o4bkJvUm83VFBRYWxYdnBDeVZlN2xHSmxtMHByajlYbUlVcXdnS01lX2NwWkpmTS1kN2tMbHJaQUxSaFRxZGZ4bXJUVGlkdjQ2QUlWLTg2S2hucDVmT0xfRzZUNVNfT2VIYXFuNVBaei0tdVpzVVZOVmZ6dTFJSkptc3dfNXZhUi1IRzY5WnpBa1M1SWpLckZScUpyOTJ4MjVIeExZc3BGMER4NW5DWkwxS1ZnMkZocFExWTlNdTFVTnlCbUtnbWR1ek1nSkNsa09Nal9EVERXVHZra1FQc1IxQUhpM3UtYkRHbExRQXlfeWNaRUFHWFNJSU1nY3hDUnhaVEFvLUYtNS05WWRHVU5xcXpGVXAzcS01ZENlRWMxVXEzSFQtS3NwOVREM0R4blpDSlFxTDRT?oc=5"
-    },
-    {
-      "item_id": "52e0adc6ad0ebcb0",
-      "published_utc": "2026-12-30 12:43 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "وزارة الدفاع الوطني: إحباط محاولات إدخال أكثر من 782 ألف قرص مهلوس و5 قناطير من الكيف المعالج",
-      "url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxQM29KZ3FibkotMkZwbjdsNGFXSWx2Z0hDQmdMOFV0VmR3TU5MbnphMnlGSWx1VE9KWGlQazZkU04xQ2tDZjJmYWx5ejFSTGlFbnVSc21vbDB4ZFZzdDZVZkNFNDRaV0lQZDNKSnBuTmp2WE5MdGVPcWVPUlk1SEhraEtQdDdKaWZ2a0V6Rzh0a1QxRFJsOWE3eEp5cGZ3d3VfRG4yS3RiMEFudmY5cm9BalM3dmQ0b1JzREh1bkJFb2pjYVJYY3hzSVRzTzBVcVpyN1VLSTFsOWczejRRaXI2UXBybHFZZjRfcU1zVEs5ZEp1WTZ6TER5Tnk0V2pzV3ZlZWlhS29yUGI1VkFUcE13bXNETDZPOGhPanQwdjFjcV9LMXF0Z3BtU0FvZlFnNi1BVVo3OVVwZ2ZZb09ZX2tnb2lqOHkxVGxqamtwcURVRkRoYmNJaUZiX21OWF9MbnNQTDVKblhnSGhXc0pLcXdFMVp4dnp2YmEzQWZsUXdSUmY2TWRaV1RfLVo0WGFPZi1tcklKVUV6eFhUSmR1R3Z3S2NGNXNJVnJJT3ZVVy10ekJvaEMwYWxpTldXYnlmWjI0NDRoUFRQTlJPekotREZlcU11b2l3ZFhqYlhZa0ExSDNLZGhFZEVIT25xbS1ocmFBNDdCUTVSS3JfeWY5cjZ6OTZPSi1Lazd0Y0k5MWowN1NKSmI2bkxfNTJ5d1ZNZ2VjRmpDZ2tTV185TGU2WWpxYlc0VzRmeW55NXZ5LWVpOTU2VnBUaGRqMUxwVVhCZlF0QXEwQXRkbk1yQXQyb3FoUGQwQk13VjNLc0QxVi0tZWM2c1lyTFYxNUpTTlRWQjAxXzh4bDk1M2F5TS1hZ1BCd1hzMkZ1YTdNSDJLRTNjVzZQUWwzTGE2NnpPLXY?oc=5"
-    },
-    {
-      "item_id": "a7dbcdb76c469885",
-      "published_utc": "2026-12-30 12:42 UTC",
-      "lang": "ar",
-      "source_name": "El Moudjahid",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "الحكومة تدرس التحضيرات لموسم حرائق الغابات 2027 وتدابير ضمان تموين السوق خلال رمضان",
-      "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxPNHk4ZlJWdFJmTElEallpeDNjWUtIaUhmWEx0LUs3NFdTanpxVzlvX1VYZjVFazJabUxsWlBjNW14dlVCOE5kNnFweVlZUHBxb0l4ZU1xSzVFN0d3dVZIMFV6SkZWNk9URlZCV0lxd3lSRHRld1Vlbk03bFVUZlVIMF9mbTFjV0N3bW4zbk5XaXBhME5tbXBRM3Fkd25rbzJ2T2U1MW5wT1NpZTJpWmoycE9iWHdDQXZGalZhVTB0b25IYS1TY1YwLVd5R2ctdkU5VGszV005NElmMkFDbTBYT1U0T1p2ay1kNmkzN0JFbDVIS3F6bEtRWmRNQmxsOTB5S1hnY29VYkpwS3I5TGYwVnhCdjVGRXZ2SzNQQWhiLVhfaUxROVJjOFp5U1RiWkhmR3FST0JBbmtkNDF1UjBCN1NMcXBzVU5JTl9nbmlXbF96SnZFX19jUExmeWJMSGxJaTdmR0dsbEVacmhQVmxLY0ZJajNFZk5XSG9FcUpkbDl2cC1uSXNfUHE2LVZMUXNEak8yOTJaN0prQTR2ZWNkdVYzQnhpMG4wWlJkTXN0TFZ0ZDFmc3QxdDZHazlMYjdJMnNpVkJWY2tPLWVybDFVdnVrN09uMFo0MzJteUM1NWFtOWhjUDdkZE5XZ01iMUg1cy03TjFLelV4eWxsXzFUeVdvSHc4cWRjS3paZEFoZ190UklwWTFud1VGdDRvWXNUWUVFSF9fbzhEUFJCLUg1RlpPWVRnWXRva3A3WnpwcHRrSjhRUnItaFpkRlUyb29JNGVBdy1KYnllLXdvcG04cFpoM3ZZVHA2c1JpQk1mNTNJdXpqTTNmSWNNQWhFX2pRenBtOHl3?oc=5"
-    },
-    {
-      "item_id": "1f2d8ccd2291ecca",
-      "published_utc": "2026-12-30 12:33 UTC",
-      "lang": "ar",
-      "source_name": "الشعب أونلاين",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "تدابير استباقية للوقاية ومكافحة حرائق الغابات",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxORUl1S0JyTnBlb0hGZkU3SWNRbHI3Q0Q1WkxVUTJsNnJfMWhHUmg3R24yTWplREpaLVptRndETzktWkR4QTgzQV9IVjMwcmlnOVhuTkFUZzNaTGN0Ry13TDB6X2E4bS00Y0ptY3NGcGxrck9lR2YwQWFxWGVVTzJzQlQyQkVhRWZ6dFVPXzBnYWRVSUduWEZmTDdabkRlam5iTEZwc3dKbndnb1RwMDdsZnk1T2NRNTZ5c0M1bzJwZVhfQmJsS3Z0NEp4Zy0wRmlHd3NuNnRyeWNuRkw1UjVVUVZ2VnlVV181VHZqM2p0d3psZWFvRVIxa1Q3NHNxa0thODVTTUtsNkN1WXRtOU1rUDZwb2VaNHZOZkJ4aXFmNW1SODdJclc4WHk0aFlzM0JINWFCV0hYVjdhZll5cmJWeU5ocTF2SnZPTEF6b2xOWQ?oc=5"
-    },
-    {
-      "item_id": "610344bdd7fa760a",
-      "published_utc": "2026-12-30 12:33 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "شي وترامب يتفقان على \"التعاون\" في مجال الرقائق الإلكترونية",
-      "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQNGJnXzlOcGpjbWp6U1ZTYkxVb2ExTlR4UERoZ3VqNkRJQlpITlBwckVONXpOYUxKRmUyaVAtczZCVG11OUl0ek56bzJzdWowbVRQSUViREF1cV8yWWZWSjNMV1I2bG5QclkwSUt4bkdNX0VVS01PdDlXTjRJU0xrUXY1R0pBVHc1MDNNWE9NUzU3R0NjY3dLV1dVWU9MLTNEeU5nZEwydldIQ3ZScGRUalhLV0dhbEFZcS12X1V1YnpzUTJwcThsV2VvNmRySWpaaC1zOFROanZOWkNpNGxKaVpEX3d6OEhCNkhlcEl5Zmlia3hSV1ZDck42XzNSdERHNVB1RnVUdjN6WHFGcExFRGc2eTVUOTRhLWNRVUM4aG56ZXZoMGhRSHNCOEdEWjUtT2tqZGlPdTYyUlZlejhhLUoxVHprOHNvdWE3cksyZHJjR203TDluY0I0RENBR3UxMWVyZ0pZMzhrQk1UYmVWNkktVWxXMFFkU0NLM0h0bkU0V2xJOV9kQk50ZUd1cWdKOUp2bmVBRURDZENuVVI3aVRUTjVmYUN3dFJibWdHOU9MZUs0MVNmV3I2cHNocW11X3NJNk1BbGMzQW5zVU02c19XSG9RZkJBYTMzSlhZNTduVm8?oc=5"
-    },
-    {
-      "item_id": "db81cfa21cf20317",
-      "published_utc": "2026-12-30 12:30 UTC",
-      "lang": "ar",
-      "source_name": "وكالة الأنباء الجزائرية",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "دراسة ملفات تتعلق بعدة قطاعات",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTXBMYTh2WnU5MGxuMGpnWVZ3QjlnUV9MWlNRVDR0NkdRdHpTQURPZmZRcW9XVjVQR2VVcGNDa2tZdnJ2VUtxclV2cVpWZ0I1MUhQZUx2Yjk3NENOOEtxaGNGdVZ5NlJnVUhQc056Skl0NEJrUmJ1NTJGWFc4SlZMWExHbzFFX1huT2ktN2ZxT01HUzAwbGFSVFhIUXBOWjFWMHdoS3ltaUlaMFR3S1dOdEVPcEpMZFZRMk8tUF9sZ2VfZU1oZ0RhYkYtR3hnVUhJaDFIWElJbi1xYWphUldvcm1DQkNqUS14ZzNvcS1xNHNoUzhVemMzeUJicmZBaGJVYkxBY3JHb0dFQVZST2NmbElyYkFmTmxfdUFFRlFTZmpDamNJcGt3RUxvT0JBNVY3ZkhqTw?oc=5"
-    },
-    {
-      "item_id": "51822491c0804fc4",
-      "published_utc": "2026-12-30 12:27 UTC",
-      "lang": "ar",
-      "source_name": "Elmoudjaz",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "الحكومة تدرس مخطط مكافحة حرائق الغابات وتدابير تموين الأسواق خلال رمضان",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmExbDktcGVQcGp5d3ZKTFRLSXNEU2FHTmFXTDgxUjN4N3FKcEF3cFR3OHQ3NjA5U1Z1V3BGU2tsRzBNRmxacDIwN1lmT2ZoTk9NR0p2TndJbWVSY0tiOVQ4ZVRxb0Z4VFdueG1LT3Z0OEl0Q2Y1bFdXT2Y5UzFfUzB3U2kwQlFMSmp5bmNKY0dBSk41VlB0eVVaMnBKTDJ0?oc=5"
-    },
-    {
-      "item_id": "3536ad84e968dce9",
-      "published_utc": "2026-12-30 12:22 UTC",
-      "lang": "ar",
-      "source_name": "الأيام نيوز",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "من أوروبا إلى آسيا وإفريقيا.. الجزائر تعزز ثقلها في معادلة الطاقة العالمية",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOeDZxMktNYXhQQU5fV0JVTm5tTkFZa0JtZzhMV1lxOFBWSXpnaWxpMmNmZGhsZDdBS2d2bENZQ3FSRkdoRGozZEVJekw4NWRmVERYX0JiOWZQRHhHbXVPM1RraXNHcnRfc3owVFVDcnFSdlM0T2FMakd5YVltSGtzdWFTQkNZZ2d0STVFMVJfUWVKMkd3UjAxa1VaT3ZkN0J5Y05mRUlpeGRnb0FNb29iOXlYOU9kaml2amFGWEJqRTIyYlowUnY1ME5hdEZjcjFnRXM3NGlrVFR6RFZsN0FSTzRfWXI1MUtId2JiSEUtMW5KakFidXktckQ5LXd5RmtnT0RkS05ubjNYZU01ekRzS0U4bGhvaEpFZEVuT3BOeUhGUzFKZnVUbElERkhHTWVpdG9sYko2WHA4MVBMSElkNA?oc=5"
-    },
-    {
-      "item_id": "48d712ace93b5ba5",
-      "published_utc": "2026-12-30 12:20 UTC",
-      "lang": "ar",
-      "source_name": "الجزائر الآن",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "اجتماع الحكومة: متابعة وتيرة تنفيذ قرارات مجلس الوزراء واستعدادات مبكرة لشهر رمضان",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaVBIUVdvS2trbXFocGFCdDJ3eGtoZE55bjJqdnpZLVhFOWN3RVVDRWhtUFdVWHlFcnJQU3dhdzBtODdON0pGcDVkUXBZZ1FkbkNWWFNCcXozRnBpalQ5ZWZHSWttYnhSQTVpWmRXREdoVFZZU09oejRkeWpuU2U3eTdJZHNDblpEcW1NTkhBOUtBaUJzUU4xZkJCRXdLV1ZQV1k1akdnbFZlSVZRVEVJU29vb2h6bV9hUHVVRA?oc=5"
-    },
-    {
-      "item_id": "0fe9c6682ecf6861",
-      "published_utc": "2026-12-30 12:17 UTC",
-      "lang": "ar",
-      "source_name": "https://dznews.dz/",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "اجتماع الحكومة: تحضيرات لمكافحة حرائق الغابات واستقبال رمضان 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOV1VpcTdTZmJncy00TFNSMnlhU19wUjZMcHI2YlNoSWVIOWw4VkI4NW5pZXVzTFVNUzNKendtREwxQVdNZWUwUkFpMWVSa25TdHpEb1BUZDEzTU9kTHBuaGpsT25Td0QwanpaejIwWTJDclZMMzUzSjBfakF2VDBiYTdWdFVPQktEaHRRZlVFSlFFSTFwSFNBR1pseTF0LVdpUXpDazZzWkEyZTBkR1hHejZJSVI4eGUxODlkcXM3YW9UNThMRGFlTFVjLTdmcWcwamJDQ01IdzAzYkl0QmpOY0N5ZlQwWUd4UFR0TElPTnZxZEpGNWJmT2pVZkROM3VfQWNfVUlzNjQ5Q18tT2xCMlgybjVhYUYzSzdZOHE5Nkd2aUwyN21kcDFjbXo1N1VoMDJsYkhFaTYtLTA?oc=5"
-    },
-    {
-      "item_id": "15bc9a88841ccb82",
-      "published_utc": "2026-12-30 12:15 UTC",
-      "lang": "ar",
-      "source_name": "أخبار دزاير",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "سيفي غريب يترأس اجتماعا هاما للحكومة",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQV2JnMVU4Tko5NEJQVFVjTkpDUDZyemRJZEtrVF9mWnJVaUpzTnVPYi1UNzdFb0RIb3htRmVKRFl4ODllYnRlNFlVTXE3dEcwdzE1Z09UYkVqLV9ncHBUVFZhN2MySlhkMmlQN3dIeEw3QnFNOXI0OXcySGdBaWpzMEEyS2tmcmtLUjZXWDE4S2xrTFdFOWZaa0NYSXZZN3JRVHBnbFFwclN4aGM5Q3ZWRTlaTUZxbGlEZUw2TGR2OTBhSHRvWlYzd3k1YTVjeVBsX0VZR3ZQUUxaby1TeDVtWUNhTV94MlhibER4WnB1bVVRMUszRThLcGFUUWNNb3QwbmhIdEpfQ1dOeWxpSzFQTWxIaF8zdmp4aF84ODJ3Um5NOFQ4SHdqcC1KdkxZNmhwcFJtV3JnRzVPSTFzcHFR?oc=5"
-    },
-    {
-      "item_id": "0b2caf367bc47702",
-      "published_utc": "2026-12-30 12:14 UTC",
-      "lang": "ar",
-      "source_name": "https://dznews.dz/",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "التحضيرات لمكافحة حرائق الغابات واستقبال رمضان على طاولة اجتماع الحكومة",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOV1VpcTdTZmJncy00TFNSMnlhU19wUjZMcHI2YlNoSWVIOWw4VkI4NW5pZXVzTFVNUzNKendtREwxQVdNZWUwUkFpMWVSa25TdHpEb1BUZDEzTU9kTHBuaGpsT25Td0QwanpaejIwWTJDclZMMzUzSjBfakF2VDBiYTdWdFVPQktEaHRRZlVFSlFFSTFwSFNBR1pseTF0LVdpUXpDazZzWkEyZTBkR1hHejZJSVI4eGUxODlkcXM3YW9UNThMRGFlTFVjLTdmcWcwamJDQ01IdzAzYkl0QmpOY0N5ZlQwWUd4UFR0TElPTnZxZEpGNWJmT2pVZkROM3VfQWNfVUlzNjQ5Q18tT2xCMlgybjVhYUYzSzdZOHE5Nkd2aUwyN21kcDFjbXo1N1VoMDJsYkhFaTYtLTA?oc=5"
-    },
-    {
-      "item_id": "990cadb1b77b4f2c",
-      "published_utc": "2026-12-30 12:12 UTC",
-      "lang": "ar",
-      "source_name": "الجزائر مباشر",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "تموين الأسواق في رمضان والوقاية من حرائق الغابات على طاولة الحكومة",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPWEdnRE9BMTNwd3duTGRFNkFLNEhKc2RBVnFjelUyY2ZtR0I1TTV4aEQxNXY4WVo3T1NBRTcwQUVUUTkyQk12X3MtQzM2RV9Ed3RyOHYxb0h2UWdvUnNGWjBLY2hyaFVLM3FseG5uME05Z2lBWUI0OEN2UXhfdWtXWlRRQnZMWFNfZTREaThpNENXVkk4UUxuNHE1UUtUdEFnWnRtc05oUWhwaUNZOVJfcFZYTktTT0ZaZTBEdmlqUVozTXB6LVVIajlXRTJYRjZ2UDhKbkhldTVKdy1HV1pHejVQZ0JvenoxZFB2Y2dzNU5ZZTFxc1V1V3l5M0lWZ1J5NFR2RG1yREE3M0UxS0xKR1Fjel9mMHRJMUdFVDZBdXhTNUV2Y2prVWFOTGxEX3lReGZzNllCcXpQbkNTd2IyTTVTN1d1REthY1dLWA?oc=5"
-    },
-    {
-      "item_id": "b63633d502b80d00",
-      "published_utc": "2026-12-30 12:09 UTC",
-      "lang": "ar",
-      "source_name": "أوراس",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "الحكومة تستعد لحرائق الغابات.. ما أبرز تدابير موسم 2027؟",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPQTJzS0tIYTBjT0xLTktfd2dIWDI4UmpkOXhPSlZUaGRZR2V4YWNCWlpUSU1oY2VpWkdyUTVHZDNzOUNVcVJFaXB1SHBXdlFNM05Ka0RIOENsb2ZJYWdmZWZIYXVOSFZVSWwwejFTQW5qeUU3S3ZyUzMtYzdfTHp2VzBCeUhqeUU4Yi1Qd3lGTWduV0lEckpOOXlaWmRRa1FVTmpIc2I3ZUJuN01ub1J1YmxTYmp2U0otRmh2VFg5T2ViX2dBajFBTkdsV3Y3ZFM1bFJDcUxBYVk4cFVJYnh1RXA1STQ5ekpRN3R5YnlZM3M3ZGlLdmZUZXBDX3l3bmNoNktsYjRRU3pYVnZCSXlvRXNXZGY5eWRxaXlaOHRuMnVPdGgydklsRUFXWW9FX0xNZXlkT2k3dmlVcGdteWxkaEt2UQ?oc=5"
-    },
-    {
-      "item_id": "24ea2f095b243124",
-      "published_utc": "2026-12-30 12:04 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "ناصري يبحث مع نظيرته البيلاروسية سبل تعزيز التعاون البرلماني بين البلدين",
-      "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNcXdmS2RUS2pTVlotTmEzM3ZyUXBaUWdzSEMyVDNYY0UxZTcyQUIzeGxoZlo1eEZiNmNkSXEtZGpsblFLODlZblloLUdob3dwaTRFWV9pdlhKeHFLd1FMa1laR0xGdGhITGdBTnVLSm0wN3JvZG5Gd2NRX055QU5VNmI3bXlrY1ROZl8yOWhzaklsN180aFZFRGRfbHdHbDF1NHJmZ3F0TzFYVnZYc3hHaC1Mb1NnU0FWOWs5SDNob3JrX0ZvY3plV1NBTmdSNDdIUU1BZ25UYkdSaHl5dXpYLXBFNkwtTGhjdlRuM3pUdnd5WXdRVEdQRHlKV2VQS1JBZllLRVc2T21OY0M5WWt4amVMWHBTRlJ0OThIQ05xeGpTN1VtQU5wenBBYXFTRU9YV0tvNzFtY2J1UExVbTNxTHdhdEdVSUh5LVo5bXJuQ3VzTVhtOTF0Y2dqZXJuQVMxcnJrcFpvTFZWRDBoeVlqWlZmOWh6VUV6ZXFHSjg1ajctakRSZ2x3V2FSWjZNTXMwak03ajkzRV9qX3otdDNwamdaV2MxSmI0V2gxUlZvVEVhWnd6QWRxcllYMHgtdmtrd2hNdV9jRU5KWlgtaUg1RW1hMTdwcDlYYjBLVHhCcEpXRzJ6N0dhQ0g5U1Q3MWZfNWJYcHNOUlB1TGpiMW9qWlZQYXlzdmNtOHU0amM4N243SGNXU2tEd0RKWno5Nk53ZlVYT2pjaDQycXB2RmlvSmxGdzlpYlNlQTdYcjZPV0V1VEc1RWVYMWFhVmdoalk?oc=5"
-    },
-    {
-      "item_id": "57d8e7845587df07",
-      "published_utc": "2026-12-30 12:04 UTC",
-      "lang": "ar",
-      "source_name": "El Khabar",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "هذا ما تناوله اجتماع الحكومة اليوم",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQbDlnWmFsQXBYbnFPWGE3OTlnQWpsU2V4X2JZTE5rOEFpQzZoVDQ4STVFd2otcWtrUzVKSGh1dW5xbjJHenNaOV9ndUdnWmVBbWtwTnVRR0JyR0JodE4zSkxzNXl2eDlnUHlEM2lsQUgtSlBzb1JVVFlOR3c2YUdpN1ptWkV6TTZLUElROWlhdFd0ZWNiVWdCcjZBUXhXTmNOLU0zZUhOTXlKSjhmVUxLREdYUmRQd1VqODQweDl5dkhqbE5KcWNacm0yUXUzVVFndEFZRE1qeGxsOGt2NXY3dnl1LThhaEJVNFpfT3FsM1pvbVUxa2JJY0dXOEhLRDZpVmVEMHFDSUt5bW9WSzlMd1BGbUlFTi1IcUFkM2MtMTdRdzNQYnZ1M1lXZTFyMVotNUhLQ1ZUVk1QWEI2TXhfWEZGVQ?oc=5"
-    },
-    {
-      "item_id": "11bf3c647b0e3f82",
-      "published_utc": "2026-12-30 12:00 UTC",
-      "lang": "ar",
-      "source_name": "الأيام نيوز",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "مكافحة حرائق الغابات وتموين السوق في رمضان على طاولة الحكومة",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxONzZvQXB4TW1TX2sxRnpRb1pFSE5Pby1jTjN3a0dHSWYyNUN4SUdiQnJVYWhhMl9Rd3NvQTZ2MjFNdlVfZlJzajJoR2FNeW8yeHlKUFRPNktPc0stVHA3a3VGaUI3NVMzR0hHM3dWdno5cGZheThSQllWZnhLRXpGZ0lmaTNpaGQxSHRhQS1FcmNWdVhXSzZsYW91VmMyYUhqcnVIZWhwaWljbUZCVFJWNDlJaE5TS3NGeGt0UmhiUFBtOWduMFhLcHEtWGxZY3dVREhRX0s2RTg1YjkyYjVYYUFHaWx5R2dQWVBFUG5nT3U5V1FrdmxUUjRsM0otbHJodnE5SUtGLXhEWWota1hOTGk2Y3pPSTFxdXV2bVVoOHBDNkFiM2FJYzB6NjZ4ZGVNTEFmRHp0NUdqdldXRE8xVQ?oc=5"
-    },
-    {
-      "item_id": "e71311615b70fcd8",
-      "published_utc": "2026-12-30 12:00 UTC",
-      "lang": "ar",
-      "source_name": "الخلاصة نت",
-      "wilaya": "National / Unspecified",
-      "fire_type": "Wildfire / Vegetation",
-      "status_hint": "Reported",
-      "title": "الولايات المتحدة.. حريق غابات يهدد منازل ويجبر السكان على الإخلاء في جزيرة هاواي الكبرى",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12TzBod3A4YUQ5bW1tMzZFbVg1NHY4TlVybXUwVnBKbERpLTJqLUdsYnNzQUdnc2NxTFZWZVBBNmpTNlI1Qm1sdVFpV0JONFExa1E?oc=5"
-    },
-    {
-      "item_id": "8568a66b7abe4734",
-      "published_utc": "2026-12-30 11:50 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "حركية استثمارية لافتة في شعبة تربية المائيات خلال سنة 2026",
-      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxOcmc1TkNwNC1RSDJCWlFsUlZBTjlsWmtnZXpPY2lRUkk3akhzT2tfZE5ST0VZcHRZYWMyTUtHaDhJQ0wtN09pQkY5T1RxUk1SX0ZFZVRzZURfMkJJdTdGckxJM0VicU1lMjIyY1JCdWdtcFFpTmRHTGJ3bkZuX0xjR1BvMVVjdV9Id1pSeWszeW5Xbk9OenJFaUxKeWdBV1pXM0RTRWFnNXRMTXhwUEU5SVhlM3dkME5nc0Rzb3I2Y2hFc19BR2tPQXdfRTdpVUo3cFg4VkRPOGk1Nl96VVBjNE9KT3A5MHJ3Ykt6QnFRNnZIaExqU1N4Z29sSzIya2EwRlJqQTh5cTBiUVZSc21HMEQyZmRoa0ctMTkzcG1xdmlpMnJHRmlmZ1FBRHZtYUpva00yejZaVGxxd2FXV0cwR3h1MmY4dmk0WWJHbFplQU5wSFNkVVl3Z0ZVUHRLZDd5Rkd0Ync0S1RidGJHa1BWWFc0M1VJcEpYS0pEMUhQSHFqeG12dS0zdG5tUUNTRm9SYXI2UWM0bVVhT2tpR0pPQk1qdF9GTWZfLUhwaXNMTkNrVXM0WTNjM3hpRUZGQ2NHTDFPLUtSTEhhVkE?oc=5"
-    },
-    {
-      "item_id": "3a35f170b44e146c",
-      "published_utc": "2026-12-30 11:49 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "توفير المواد واسعة الاستهلاك في رمضان ومكافحة الحرائق على طاولة الحكومة",
-      "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxQOVF0WXhyWVpPeE53Wl9vMEhDQ0liZmtjLWx3RnFnWWFnbFk1U0lTRGk0Q3BEel9aNVJQazhtYmhYMDdZSlBUdlNOMk81VE9wakVqOXJxdGR3SzB0OEIzVUhKNEdJaGN1ekZwa0M3UmlLUkVKVGJWanB3M2JpVVBBMzVTcmhsbml5aDBuYVhwbWF6Z2k0Mnh1b3NFR2Fna0cyVWlaOHFySTV5aldUVlRYUVZiNjlkRlR6UjFlSlhucElBa19IbVpfM3hid0lCYVFzR0V6OHJpYk54Uk1OWnFPbXlSbUNIcFZad3ZFc2YxOUxkLTE3N1NBNGItQktwYUE5OXU2TWdRdUVlSHp1NS1GQXZGb2doaERZT1FOcTJFN2RKMXNDU2I5T0FjRmo5TVNkcnZGaVF2RVBFNWpoVlRtMUs3amlnZllhMHpmT1IxRVFhbkMyeTB0VlFfRzZCNHllazdNdkQ3SGNBS3QwSC11MF9ZUlVWend1QWo0UWhqcHF2ODhLMWtMbUl3QTZpb1A5MXdBNWN3azRrYl9uRXpYOVZrdlVlRlFYZ1U5XzZKVWxrTGVFSGJTSjMtU3V6SkhsZFp1MG5BZm9fY1hxdTgyc0wzeUtlTzIwZng4Y3FEWlQ2T1VvRTJaZHU4cldnQnNkRWk0OWZzSHViVEplZHQyVWZ3c2hlS08xM3Z2TlV1T1FWbWE3VWxKWDB3ZkxpMlQwMEV4R181VUdUekZQU1g5Tk5SUXBuZmlzYzB3dVB2eXA3c0RDRW80?oc=5"
-    },
-    {
-      "item_id": "49f2aaa12fed8832",
-      "published_utc": "2026-12-30 11:48 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "فيديو - 📍#الرئيس_تبون: يجيبونا مثال تاع دولة أخرى تنجز السكنات بالحجم اللي تنجزو الجزائر.. والله ما فيه : البلاد",
-      "url": "https://news.google.com/rss/articles/CBMiwwVBVV95cUxPYldtdE4xY2JzNWJ5YVNWVzdfSWY4b3BTUEt3ODJhZ2J4eWxIRU1ncDJud1pwSUI5VWtFeUkxUzhLVFZuQWx3Q0Qyd3FJQXQ5blZJX1FxMmROd0ZCaGFmM3ptU25FeFpISjFMbDVpeUU3eWo5R2FlWVZ1T1JVcThnTjlSYTJCbV9Fb2MzU3I2bHYySTJ0NjA4bzJqelFORzhNeFBaSFd4RVBLdWprUW4zSnVYZUhDeW5USHB5ODA0bjN0cnlvd2RqQVZwNmwzVzZfbnp1RTdIVFk0YjZyOENXVExpUHZsbGxUcWE3Vl9pdFg1bFJuQ2R1SVl1NTBadHJLbHVGX1VNWWhaQ2NaTGQ4UnpLbTZNVTVjM0RKVldFNlBhNGdMekxCUnZSUkc0Vk5XMXRIR1dXbHBvbzBfd0JPb1lmelRiLUhqcl9FTVR2Q0RFNTFOckNzTEtfZ1FkZjFnVG1XR2RxSzg1cG9sX25RaVlfV3ZtMThDMXZxSXZ2a3hiMmR2dDFwMkVISEk5WGc4MU10QktjQTdQSGpqUXVZTmxJaU9iZWhMV1FpQXZfcU9Ta0lnSzFoYmtWNXZjMEpWR1Uxck03eVMyUHZfaEp5S1JIQXgyWkFod21QNVBqbUJoU01uaWJKRzlXSEJpVzJxS3hBNWJ5R3lfOS1HREpiX2Q2dThnZEVNUnZ5b01ZNWlFV3lUbnFFWjJqZ2ljTkRMem90SmlsNVlQeW5KS3VQTmQzRXpTelBxbGZsekFSWVk2RHdMOVlUOVg0S3pySl8xWTY4VU8tOG9lMGREMlV5RHAxRVloTU9jOG14Ni1UMHE2REtmNXRBXzh1Nzc0STZ1WVRsaExCLWJkTXlQYWZpMzRVQXBGcXZvZFlaVnhILTZ4SnJiczNIWTBCdlRTdWw5TFlJMGtSdW1sTnZkaExJR09jQQ?oc=5"
     }
   ]
 }
