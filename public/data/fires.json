@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01 15:40 UTC",
+  "updated_utc": "2027-01-02 00:31 UTC",
   "feeds_checked": 5,
   "incidents": [
     {
@@ -23,6 +23,17 @@
       "status_hint": "Reported",
       "title": "إطلاق الدفعة الثانية من التكوين المتخصص في الربو والحساسية والمناعة السريرية",
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNN0hGMWF5V2RDS2dEc3NkemIzdjNkVjVCUF9fNXZLSXh4NTlwcUdYNWdJb1BzY1hmM3BWUUpQMDMtZXYxcjBTNFBEU1ljbUdXTHZVZWFfbG5fSnRiV0N4ank2YlVPY3Jza1VPOUtwQ0dobi1mM0N3S1BKbi15SFBPNUc4aFgtdlhuN0FFZjk2RTBGLU9jM05DRDF2X2xnUkI4V2lkTHM2S1RBRklxVnAzckNwLWNUT05RbjN6bm1Xd09LOUhVdklHelk4TklfbjZIOVA1cGxkMzhoTkd6WThoaTUtS091enlTNzMzOXdqSWVibkdTQ2kwM0tucmNCbHMxZHR1LTZLeGFKN013RWpBRzNGSVYzRjkza0VYb3NoWFlMVUxwY3dmcVdoTHhhV1VSVlhUWGVJdEpGbmVZbWE4?oc=5"
+    },
+    {
+      "item_id": "6d899c2f6b0ead66",
+      "published_utc": "2027-01-01 14:12 UTC",
+      "lang": "ar",
+      "source_name": "IQAir",
+      "wilaya": "Ghardaïa",
+      "fire_type": "Wildfire / Vegetation",
+      "status_hint": "Reported",
+      "title": "خريطة حرائق الغابات في Ghardaia",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0a3M0cUpabXhWMDBlMFdNaWxyRHRpVzlRZ0ZxTkJMQmlsZ3ZCM3l4T3lJb3JtdEVzYmYwOTlSX185MUZkaTBlOGUxOERjRGlaV3pUd1BDUWR6dVpYMUJWVjJ4UQ?oc=5"
     },
     {
       "item_id": "90d49bfc530f532c",
@@ -1090,17 +1101,6 @@
       "status_hint": "Reported",
       "title": "المحافظة السامية للأمازيغية.. الكشف عن البرنامج الرسمي لاحتفالات يناير 2977",
       "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQVUY4UGRXVjM5SEpidTE5Mjctb3VaT21HTHprUFA3eEdMS2ZDakVtM1l1ckl1MF85aS10Q29XR3c5SFFHWWFMMGViRkpaNV9XX3o5VGZ4S0lvT25FODZOdmxxTl9GdFVITTUtNEhFUXBNcUtDbm9EVGtaRFhqUlZmeGN2SkVJNk9hS0w1eGxaSGhkcVdCcWQzeDlTX0tzb21kaG9zdkNESE9jWE9VMHE0eXJ2c2cxWE5MRXpTLUdIamhId0NmTTQ1eW9lTHdudEFUT3FTaGRMUHNnX2t0TjI3Q3IxUnVfdUpUWUIxVEpEUEFYWU5fbEc4bW1Rb1ZqVzBqRWk4RHFwMEp0S0Q5RWQ3OXJmUjBTUU8wZWhVMkRpcGtuQ3JSWDZVUVg4MFdFWWF5djQ0Y3JIS3FyYkdjZlpkSXFQRG5TM19l?oc=5"
-    },
-    {
-      "item_id": "9f5e07e4f992052d",
-      "published_utc": "2026-12-30 12:51 UTC",
-      "lang": "ar",
-      "source_name": "ElBilad",
-      "wilaya": "National / Unspecified",
-      "fire_type": "General / Unspecified Fire",
-      "status_hint": "Reported",
-      "title": "وفق خريطة «5GMARK».. موبيليس تتصدر الترتيب الوطني في سرعات التحميل وشمولية التغطية",
-      "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxQeGxldDRtY2poODE1RXBPcmlyejJSVkF0NEpvRTJzcXJ4d2I5NzVqa3FwR3JiN1psTjVrWlE4SWU2bVgzd0hWVkhfdWxRTkJMTFJ4aERWbXFhbzFaaUc2S2gyMTZaQ0VrbTM2emlBVTVPd3drM2VSODdLYS1XLXU1aHRtTFZBSWo1ZkZ2eVQwRXN0Q3NINWQwM2s0T01TYnMyb3lXSC03TWt3a0pmTWhqaG1waWJYVGVVUUdmYm4xSEYwMWZWNG4zS0pvQjVkb01OREExbGF2RTZsQ1Zsdm9EbFdaZHBTeGRXSVdJTkNPb3NkNEZxaWlNZTdkcXZHam4yMUZGeFdJaGtLVFNUM2tLRXRIY2tuZ1prRTRtZXJCVHRIOVdEbWFMd0kzMmFXRi1Td1Vic2d2NS1zczAtbG54RXVMcU1Ha0t0azJXczE4bTNIRVhNR0pSWG5KZGItTzZ5dk5XTFJOZ2xGT2lESmlVNGw5dG1Ja1Q4cjd2d01RMkxjM3BnSEpEQlFhbl8tQ0ZEMTNwZWdKSmxwZjdHUHdYaFZBRWlzZldlLV9OUXFfaW1VcGowRlhydFhpOUlPWjBSQlZ3ZlRBOHI2a2dJSG5oODJuVDdCa1I5cHFMU3RycVIxbE5vZUF1VDRCa3ktTW5pc0EweGR6aU5QTFdLdGlpSmtFODBEN1Fpbk5oT3c0U0dvcUlRTkhqNWZmY3VJVXV1R1JoS1JuZVoxQ3lEQWNFN2JIdkdzbkdkV0RmVUVxTXlpV0phTzliOTFBSHBnRndQ?oc=5"
     }
   ]
 }
